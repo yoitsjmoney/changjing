@@ -1,0 +1,203 @@
+[
+  {
+    "id": "what-time",
+    "chinese": "现在几点？",
+    "pinyin": "Xiànzài jǐ diǎn?",
+    "english": "What time is it now?",
+    "tags": [
+      "numbers-time",
+      "question"
+    ]
+  },
+  {
+    "id": "three-thirty",
+    "chinese": "现在三点半。",
+    "pinyin": "Xiànzài sān diǎn bàn.",
+    "english": "It is three thirty now.",
+    "tags": [
+      "numbers-time",
+      "time"
+    ]
+  },
+  {
+    "id": "quarter-past",
+    "chinese": "现在五点一刻。",
+    "pinyin": "Xiànzài wǔ diǎn yí kè.",
+    "english": "It is quarter past five.",
+    "tags": [
+      "numbers-time",
+      "time"
+    ]
+  },
+  {
+    "id": "quarter-to",
+    "chinese": "现在差一刻六点。",
+    "pinyin": "Xiànzài chà yí kè liù diǎn.",
+    "english": "It is quarter to six.",
+    "tags": [
+      "numbers-time",
+      "time"
+    ]
+  },
+  {
+    "id": "meet-at-two",
+    "chinese": "我们两点见。",
+    "pinyin": "Wǒmen liǎng diǎn jiàn.",
+    "english": "We will meet at two o’clock.",
+    "tags": [
+      "numbers-time",
+      "meeting"
+    ]
+  },
+  {
+    "id": "two-people",
+    "chinese": "我们有两个人。",
+    "pinyin": "Wǒmen yǒu liǎng ge rén.",
+    "english": "There are two of us.",
+    "tags": [
+      "numbers-time",
+      "counting"
+    ]
+  },
+  {
+    "id": "wait-ten-minutes",
+    "chinese": "请等十分钟。",
+    "pinyin": "Qǐng děng shí fēnzhōng.",
+    "english": "Please wait ten minutes.",
+    "tags": [
+      "numbers-time",
+      "waiting"
+    ]
+  },
+  {
+    "id": "arrive-in-hour",
+    "chinese": "我一个小时后到。",
+    "pinyin": "Wǒ yí ge xiǎoshí hòu dào.",
+    "english": "I will arrive in one hour.",
+    "tags": [
+      "numbers-time",
+      "travel"
+    ]
+  },
+  {
+    "id": "phone-number",
+    "chinese": "你的电话号码是多少？",
+    "pinyin": "Nǐ de diànhuà hàomǎ shì duōshǎo?",
+    "english": "What is your phone number?",
+    "tags": [
+      "numbers-time",
+      "contact"
+    ]
+  },
+  {
+    "id": "room-number",
+    "chinese": "我的房间号是八零六。",
+    "pinyin": "Wǒ de fángjiān hào shì bā líng liù.",
+    "english": "My room number is 806.",
+    "tags": [
+      "numbers-time",
+      "hotel"
+    ]
+  },
+  {
+    "id": "price-88",
+    "chinese": "一共八十八块。",
+    "pinyin": "Yígòng bāshíbā kuài.",
+    "english": "Altogether it is 88 yuan.",
+    "tags": [
+      "numbers-time",
+      "payment",
+      "china"
+    ]
+  },
+  {
+    "id": "today-date",
+    "chinese": "今天是五月一号。",
+    "pinyin": "Jīntiān shì wǔ yuè yī hào.",
+    "english": "Today is May first.",
+    "tags": [
+      "numbers-time",
+      "date"
+    ]
+  },
+  {
+    "id": "tomorrow-morning",
+    "chinese": "明天早上八点可以吗？",
+    "pinyin": "Míngtiān zǎoshang bā diǎn kěyǐ ma?",
+    "english": "Is tomorrow morning at eight okay?",
+    "tags": [
+      "numbers-time",
+      "scheduling"
+    ]
+  },
+  {
+    "id": "make-appointment",
+    "chinese": "我想预约下午三点。",
+    "pinyin": "Wǒ xiǎng yùyuē xiàwǔ sān diǎn.",
+    "english": "I want to book an appointment for 3 p.m.",
+    "tags": [
+      "numbers-time",
+      "appointment"
+    ]
+  },
+  {
+    "id": "late-five-minutes",
+    "chinese": "我会晚五分钟。",
+    "pinyin": "Wǒ huì wǎn wǔ fēnzhōng.",
+    "english": "I will be five minutes late.",
+    "tags": [
+      "numbers-time",
+      "delay"
+    ]
+  },
+  {
+    "id": "early-ten-minutes",
+    "chinese": "请提前十分钟到。",
+    "pinyin": "Qǐng tíqián shí fēnzhōng dào.",
+    "english": "Please arrive ten minutes early.",
+    "tags": [
+      "numbers-time",
+      "instruction"
+    ]
+  },
+  {
+    "id": "count-to-ten",
+    "chinese": "请从一数到十。",
+    "pinyin": "Qǐng cóng yī shǔ dào shí.",
+    "english": "Please count from one to ten.",
+    "tags": [
+      "numbers-time",
+      "learning"
+    ]
+  },
+  {
+    "id": "how-many",
+    "chinese": "你要几个？",
+    "pinyin": "Nǐ yào jǐ ge?",
+    "english": "How many do you want?",
+    "tags": [
+      "numbers-time",
+      "shopping"
+    ]
+  },
+  {
+    "id": "need-two-more",
+    "chinese": "我还需要两个。",
+    "pinyin": "Wǒ hái xūyào liǎng ge.",
+    "english": "I still need two more.",
+    "tags": [
+      "numbers-time",
+      "counting"
+    ]
+  },
+  {
+    "id": "every-day-eight",
+    "chinese": "我每天八点起床。",
+    "pinyin": "Wǒ měitiān bā diǎn qǐchuáng.",
+    "english": "I get up at eight every day.",
+    "tags": [
+      "numbers-time",
+      "routine"
+    ]
+  }
+]

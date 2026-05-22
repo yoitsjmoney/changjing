@@ -1,0 +1,202 @@
+[
+  {
+    "id": "going-to-sleep",
+    "chinese": "我要去睡觉了，晚安。",
+    "pinyin": "Wǒ yào qù shuìjiào le, wǎn'ān.",
+    "english": "I'm going to sleep — goodnight.",
+    "tags": [
+      "bedtime",
+      "farewell"
+    ]
+  },
+  {
+    "id": "good-night",
+    "chinese": "晚安，好梦。",
+    "pinyin": "Wǎn'ān, hǎo mèng.",
+    "english": "Goodnight, sweet dreams.",
+    "tags": [
+      "bedtime",
+      "farewell"
+    ]
+  },
+  {
+    "id": "what-time-wake-up",
+    "chinese": "你明天几点起床？",
+    "pinyin": "Nǐ míngtiān jǐ diǎn qǐ chuáng?",
+    "english": "What time are you getting up tomorrow?",
+    "tags": [
+      "question",
+      "planning"
+    ]
+  },
+  {
+    "id": "set-alarm-7",
+    "chinese": "帮我把闹钟定到早上七点。",
+    "pinyin": "Bāng wǒ bǎ nàozhōng dìng dào zǎoshang qī diǎn.",
+    "english": "Set my alarm for seven in the morning.",
+    "tags": [
+      "request",
+      "alarm"
+    ]
+  },
+  {
+    "id": "alarm-going-off",
+    "chinese": "闹钟响了，该起床了。",
+    "pinyin": "Nàozhōng xiǎng le, gāi qǐ chuáng le.",
+    "english": "The alarm's going off — time to get up.",
+    "tags": [
+      "morning",
+      "waking-up"
+    ]
+  },
+  {
+    "id": "five-more-minutes",
+    "chinese": "再睡五分钟。",
+    "pinyin": "Zài shuì wǔ fēnzhōng.",
+    "english": "Five more minutes.",
+    "tags": [
+      "morning",
+      "relatable"
+    ]
+  },
+  {
+    "id": "turn-off-light",
+    "chinese": "关灯吧，我要睡了。",
+    "pinyin": "Guān dēng ba, wǒ yào shuì le.",
+    "english": "Turn off the light — I'm going to sleep.",
+    "tags": [
+      "request",
+      "bedtime"
+    ]
+  },
+  {
+    "id": "close-curtains",
+    "chinese": "把窗帘拉上，太亮了。",
+    "pinyin": "Bǎ chuānglián lā shàng, tài liàng le.",
+    "english": "Close the curtains — it's too bright.",
+    "tags": [
+      "request",
+      "light"
+    ]
+  },
+  {
+    "id": "open-curtains",
+    "chinese": "早上把窗帘拉开透透气。",
+    "pinyin": "Zǎoshang bǎ chuānglián lā kāi tòu tòu qì.",
+    "english": "Open the curtains in the morning to let in some air.",
+    "tags": [
+      "morning",
+      "routine"
+    ]
+  },
+  {
+    "id": "cant-sleep",
+    "chinese": "我睡不着。",
+    "pinyin": "Wǒ shuì bù zháo.",
+    "english": "I can't sleep.",
+    "tags": [
+      "problem",
+      "insomnia"
+    ]
+  },
+  {
+    "id": "had-bad-dream",
+    "chinese": "我昨晚做噩梦了。",
+    "pinyin": "Wǒ zuó wǎn zuò èmèng le.",
+    "english": "I had a nightmare last night.",
+    "tags": [
+      "statement",
+      "sleep"
+    ]
+  },
+  {
+    "id": "slept-well",
+    "chinese": "昨晚睡得好吗？",
+    "pinyin": "Zuó wǎn shuì de hǎo ma?",
+    "english": "Did you sleep well last night?",
+    "tags": [
+      "question",
+      "morning"
+    ]
+  },
+  {
+    "id": "didnt-sleep-well",
+    "chinese": "睡得不好，翻来覆去的。",
+    "pinyin": "Shuì de bù hǎo, fān lái fù qù de.",
+    "english": "Didn't sleep well — kept tossing and turning.",
+    "tags": [
+      "statement",
+      "sleep"
+    ]
+  },
+  {
+    "id": "you-were-snoring",
+    "chinese": "你昨晚打呼噜，太吵了。",
+    "pinyin": "Nǐ zuó wǎn dǎ hūlu, tài chǎo le.",
+    "english": "You were snoring last night — so noisy.",
+    "tags": [
+      "complaint",
+      "sleep"
+    ]
+  },
+  {
+    "id": "i-overslept",
+    "chinese": "完了，我睡过头了！",
+    "pinyin": "Wán le, wǒ shuì guò tóu le!",
+    "english": "Oh no, I overslept!",
+    "tags": [
+      "problem",
+      "urgent"
+    ]
+  },
+  {
+    "id": "change-bedsheets",
+    "chinese": "今天把床单换一下吧。",
+    "pinyin": "Jīntiān bǎ chuángdān huàn yīxià ba.",
+    "english": "Let's change the bedsheets today.",
+    "tags": [
+      "chores",
+      "request"
+    ]
+  },
+  {
+    "id": "phone-almost-dead",
+    "chinese": "手机快没电了，充电器在哪里？",
+    "pinyin": "Shǒujī kuài méi diàn le, chōngdiànqì zài nǎlǐ?",
+    "english": "My phone's almost dead — where's the charger?",
+    "tags": [
+      "question",
+      "tech"
+    ]
+  },
+  {
+    "id": "too-hot-to-sleep",
+    "chinese": "太热了睡不着，开一下空调吧。",
+    "pinyin": "Tài rè le shuì bù zháo, kāi yīxià kōngtiáo ba.",
+    "english": "Too hot to sleep — can you turn on the AC?",
+    "tags": [
+      "comfort",
+      "request"
+    ]
+  },
+  {
+    "id": "dont-use-phone-in-bed",
+    "chinese": "睡前少玩手机，对眼睛不好。",
+    "pinyin": "Shuì qián shǎo wán shǒujī, duì yǎnjīng bù hǎo.",
+    "english": "Don't use your phone so much before bed — it's bad for your eyes.",
+    "tags": [
+      "health",
+      "advice"
+    ]
+  },
+  {
+    "id": "make-the-bed",
+    "chinese": "起床后把床铺好。",
+    "pinyin": "Qǐ chuáng hòu bǎ chuáng pū hǎo.",
+    "english": "Make the bed after getting up.",
+    "tags": [
+      "chores",
+      "routine"
+    ]
+  }
+]

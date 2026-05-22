@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cafe",
+    "chinese": "咖啡馆",
+    "pinyin": "kāfēiguǎn",
+    "english": "café",
+    "type": "noun",
+    "hsk": 3,
+    "image": "cafe.webp",
+    "example": {
+      "chinese": "我在学习“咖啡馆”这个词。",
+      "pinyin": "Wǒ zài xuéxí “咖啡馆” zhège cí.",
+      "english": "I am learning the word “café”."
+    }
+  },
+  {
+    "id": "coffee",
+    "chinese": "咖啡",
+    "pinyin": "kāfēi",
+    "english": "coffee",
+    "type": "noun",
+    "hsk": 2,
+    "image": "coffee.webp",
+    "example": {
+      "chinese": "我在学习“咖啡”这个词。",
+      "pinyin": "Wǒ zài xuéxí “咖啡” zhège cí.",
+      "english": "I am learning the word “coffee”."
+    }
+  },
+  {
+    "id": "tea",
+    "chinese": "茶",
+    "pinyin": "chá",
+    "english": "tea",
+    "type": "noun",
+    "hsk": 1,
+    "image": "tea.webp",
+    "example": {
+      "chinese": "我在学习“茶”这个词。",
+      "pinyin": "Wǒ zài xuéxí “茶” zhège cí.",
+      "english": "I am learning the word “tea”."
+    }
+  },
+  {
+    "id": "milk",
+    "chinese": "牛奶",
+    "pinyin": "niúnǎi",
+    "english": "milk",
+    "type": "noun",
+    "hsk": 1,
+    "image": "milk.webp",
+    "example": {
+      "chinese": "我在学习“牛奶”这个词。",
+      "pinyin": "Wǒ zài xuéxí “牛奶” zhège cí.",
+      "english": "I am learning the word “milk”."
+    }
+  },
+  {
+    "id": "latte",
+    "chinese": "拿铁",
+    "pinyin": "nátiě",
+    "english": "latte",
+    "type": "noun",
+    "hsk": 4,
+    "image": "latte.webp",
+    "example": {
+      "chinese": "我在学习“拿铁”这个词。",
+      "pinyin": "Wǒ zài xuéxí “拿铁” zhège cí.",
+      "english": "I am learning the word “latte”."
+    }
+  },
+  {
+    "id": "americano",
+    "chinese": "美式咖啡",
+    "pinyin": "Měishì kāfēi",
+    "english": "Americano",
+    "type": "noun",
+    "hsk": 5,
+    "image": "americano.webp",
+    "example": {
+      "chinese": "我在学习“美式咖啡”这个词。",
+      "pinyin": "Wǒ zài xuéxí “美式咖啡” zhège cí.",
+      "english": "I am learning the word “Americano”."
+    }
+  },
+  {
+    "id": "cappuccino",
+    "chinese": "卡布奇诺",
+    "pinyin": "kǎbùqínuò",
+    "english": "cappuccino",
+    "type": "noun",
+    "hsk": 5,
+    "image": "cappuccino.webp",
+    "example": {
+      "chinese": "我在学习“卡布奇诺”这个词。",
+      "pinyin": "Wǒ zài xuéxí “卡布奇诺” zhège cí.",
+      "english": "I am learning the word “cappuccino”."
+    }
+  },
+  {
+    "id": "espresso",
+    "chinese": "意式浓缩",
+    "pinyin": "Yìshì nóngsuō",
+    "english": "espresso",
+    "type": "noun",
+    "hsk": 6,
+    "image": "espresso.webp",
+    "example": {
+      "chinese": "我在学习“意式浓缩”这个词。",
+      "pinyin": "Wǒ zài xuéxí “意式浓缩” zhège cí.",
+      "english": "I am learning the word “espresso”."
+    }
+  },
+  {
+    "id": "soy-milk",
+    "chinese": "豆奶",
+    "pinyin": "dòunǎi",
+    "english": "soy milk",
+    "type": "noun",
+    "hsk": 4,
+    "image": "soy-milk.webp",
+    "example": {
+      "chinese": "我在学习“豆奶”这个词。",
+      "pinyin": "Wǒ zài xuéxí “豆奶” zhège cí.",
+      "english": "I am learning the word “soy milk”."
+    }
+  },
+  {
+    "id": "oat-milk",
+    "chinese": "燕麦奶",
+    "pinyin": "yànmài nǎi",
+    "english": "oat milk",
+    "type": "noun",
+    "hsk": 5,
+    "image": "oat-milk.webp",
+    "example": {
+      "chinese": "我在学习“燕麦奶”这个词。",
+      "pinyin": "Wǒ zài xuéxí “燕麦奶” zhège cí.",
+      "english": "I am learning the word “oat milk”."
+    }
+  },
+  {
+    "id": "sugar",
+    "chinese": "糖",
+    "pinyin": "táng",
+    "english": "sugar",
+    "type": "noun",
+    "hsk": 1,
+    "image": "sugar.webp",
+    "example": {
+      "chinese": "我在学习“糖”这个词。",
+      "pinyin": "Wǒ zài xuéxí “糖” zhège cí.",
+      "english": "I am learning the word “sugar”."
+    }
+  },
+  {
+    "id": "ice",
+    "chinese": "冰",
+    "pinyin": "bīng",
+    "english": "ice",
+    "type": "noun",
+    "hsk": 2,
+    "image": "ice.webp",
+    "example": {
+      "chinese": "我在学习“冰”这个词。",
+      "pinyin": "Wǒ zài xuéxí “冰” zhège cí.",
+      "english": "I am learning the word “ice”."
+    }
+  },
+  {
+    "id": "cup",
+    "chinese": "杯子",
+    "pinyin": "bēizi",
+    "english": "cup",
+    "type": "noun",
+    "hsk": 1,
+    "image": "cup.webp",
+    "example": {
+      "chinese": "我在学习“杯子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “杯子” zhège cí.",
+      "english": "I am learning the word “cup”."
+    }
+  },
+  {
+    "id": "straw",
+    "chinese": "吸管",
+    "pinyin": "xīguǎn",
+    "english": "straw",
+    "type": "noun",
+    "hsk": 4,
+    "image": "straw.webp",
+    "example": {
+      "chinese": "我在学习“吸管”这个词。",
+      "pinyin": "Wǒ zài xuéxí “吸管” zhège cí.",
+      "english": "I am learning the word “straw”."
+    }
+  },
+  {
+    "id": "receipt",
+    "chinese": "小票",
+    "pinyin": "xiǎopiào",
+    "english": "receipt",
+    "type": "noun",
+    "hsk": 4,
+    "image": "receipt.webp",
+    "example": {
+      "chinese": "我在学习“小票”这个词。",
+      "pinyin": "Wǒ zài xuéxí “小票” zhège cí.",
+      "english": "I am learning the word “receipt”."
+    }
+  },
+  {
+    "id": "wifi",
+    "chinese": "无线网",
+    "pinyin": "wúxiànwǎng",
+    "english": "Wi-Fi",
+    "type": "noun",
+    "hsk": 4,
+    "image": "wifi.webp",
+    "example": {
+      "chinese": "我在学习“无线网”这个词。",
+      "pinyin": "Wǒ zài xuéxí “无线网” zhège cí.",
+      "english": "I am learning the word “Wi-Fi”."
+    }
+  },
+  {
+    "id": "socket",
+    "chinese": "插座",
+    "pinyin": "chāzuò",
+    "english": "power outlet",
+    "type": "noun",
+    "hsk": 5,
+    "image": "socket.webp",
+    "example": {
+      "chinese": "我在学习“插座”这个词。",
+      "pinyin": "Wǒ zài xuéxí “插座” zhège cí.",
+      "english": "I am learning the word “power outlet”."
+    }
+  },
+  {
+    "id": "barista",
+    "chinese": "咖啡师",
+    "pinyin": "kāfēishī",
+    "english": "barista",
+    "type": "noun",
+    "hsk": 5,
+    "image": "barista.webp",
+    "example": {
+      "chinese": "我在学习“咖啡师”这个词。",
+      "pinyin": "Wǒ zài xuéxí “咖啡师” zhège cí.",
+      "english": "I am learning the word “barista”."
+    }
+  },
+  {
+    "id": "menu",
+    "chinese": "菜单",
+    "pinyin": "càidān",
+    "english": "menu",
+    "type": "noun",
+    "hsk": 2,
+    "image": "menu.webp",
+    "example": {
+      "chinese": "我在学习“菜单”这个词。",
+      "pinyin": "Wǒ zài xuéxí “菜单” zhège cí.",
+      "english": "I am learning the word “menu”."
+    }
+  },
+  {
+    "id": "cake",
+    "chinese": "蛋糕",
+    "pinyin": "dàngāo",
+    "english": "cake",
+    "type": "noun",
+    "hsk": 2,
+    "image": "cake.webp",
+    "example": {
+      "chinese": "我在学习“蛋糕”这个词。",
+      "pinyin": "Wǒ zài xuéxí “蛋糕” zhège cí.",
+      "english": "I am learning the word “cake”."
+    }
+  },
+  {
+    "id": "sandwich",
+    "chinese": "三明治",
+    "pinyin": "sānmíngzhì",
+    "english": "sandwich",
+    "type": "noun",
+    "hsk": 4,
+    "image": "sandwich.webp",
+    "example": {
+      "chinese": "我在学习“三明治”这个词。",
+      "pinyin": "Wǒ zài xuéxí “三明治” zhège cí.",
+      "english": "I am learning the word “sandwich”."
+    }
+  },
+  {
+    "id": "to-order",
+    "chinese": "点",
+    "pinyin": "diǎn",
+    "english": "to order",
+    "type": "verb",
+    "hsk": 2,
+    "image": "to-order.webp",
+    "example": {
+      "chinese": "我在学习“点”这个词。",
+      "pinyin": "Wǒ zài xuéxí “点” zhège cí.",
+      "english": "I am learning the word “to order”."
+    }
+  },
+  {
+    "id": "to-pay",
+    "chinese": "付款",
+    "pinyin": "fùkuǎn",
+    "english": "to pay",
+    "type": "verb",
+    "hsk": 4,
+    "image": "to-pay.webp",
+    "example": {
+      "chinese": "我在学习“付款”这个词。",
+      "pinyin": "Wǒ zài xuéxí “付款” zhège cí.",
+      "english": "I am learning the word “to pay”."
+    }
+  },
+  {
+    "id": "hot",
+    "chinese": "热",
+    "pinyin": "rè",
+    "english": "hot",
+    "type": "adjective",
+    "hsk": 1,
+    "image": "hot.webp",
+    "example": {
+      "chinese": "我在学习“热”这个词。",
+      "pinyin": "Wǒ zài xuéxí “热” zhège cí.",
+      "english": "I am learning the word “hot”."
+    }
+  },
+  {
+    "id": "iced",
+    "chinese": "冰的",
+    "pinyin": "bīng de",
+    "english": "iced / cold",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "iced.webp",
+    "example": {
+      "chinese": "我在学习“冰的”这个词。",
+      "pinyin": "Wǒ zài xuéxí “冰的” zhège cí.",
+      "english": "I am learning the word “iced / cold”."
+    }
+  }
+]

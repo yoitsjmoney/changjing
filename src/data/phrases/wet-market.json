@@ -1,0 +1,250 @@
+[
+  {
+    "id": "how-much-per-jin",
+    "chinese": "这个一斤多少钱？",
+    "pinyin": "Zhège yī jīn duōshao qián?",
+    "english": "How much is this per jin?",
+    "tags": [
+      "question",
+      "price",
+      "essential"
+    ]
+  },
+  {
+    "id": "give-me-one-jin",
+    "chinese": "给我一斤。",
+    "pinyin": "Gěi wǒ yī jīn.",
+    "english": "Give me one jin.",
+    "tags": [
+      "request",
+      "quantity",
+      "essential"
+    ]
+  },
+  {
+    "id": "give-me-half-jin",
+    "chinese": "给我半斤就好。",
+    "pinyin": "Gěi wǒ bàn jīn jiù hǎo.",
+    "english": "Just half a jin, please.",
+    "tags": [
+      "request",
+      "quantity"
+    ]
+  },
+  {
+    "id": "give-me-500g",
+    "chinese": "给我五百克。",
+    "pinyin": "Gěi wǒ wǔbǎi kè.",
+    "english": "Give me 500 grams.",
+    "tags": [
+      "request",
+      "quantity"
+    ]
+  },
+  {
+    "id": "is-this-fresh-today",
+    "chinese": "这个今天新鲜的吗？",
+    "pinyin": "Zhège jīntiān xīnxiān de ma?",
+    "english": "Is this fresh today?",
+    "tags": [
+      "question",
+      "freshness",
+      "essential"
+    ]
+  },
+  {
+    "id": "whats-freshest-today",
+    "chinese": "今天什么最新鲜？",
+    "pinyin": "Jīntiān shénme zuì xīnxiān?",
+    "english": "What's the freshest today?",
+    "tags": [
+      "question",
+      "freshness"
+    ]
+  },
+  {
+    "id": "when-did-this-arrive",
+    "chinese": "这个是什么时候到货的？",
+    "pinyin": "Zhège shì shénme shíhou dào huò de?",
+    "english": "When did this arrive?",
+    "tags": [
+      "question",
+      "freshness"
+    ]
+  },
+  {
+    "id": "a-bit-cheaper-please",
+    "chinese": "便宜一点嘛。",
+    "pinyin": "Piányí yīdiǎn ma.",
+    "english": "A bit cheaper, please.",
+    "tags": [
+      "haggling",
+      "price"
+    ]
+  },
+  {
+    "id": "too-expensive",
+    "chinese": "太贵了，便宜一点吧。",
+    "pinyin": "Tài guì le, piányí yīdiǎn ba.",
+    "english": "Too expensive — can you lower the price?",
+    "tags": [
+      "haggling",
+      "price"
+    ]
+  },
+  {
+    "id": "last-price",
+    "chinese": "最低多少钱？",
+    "pinyin": "Zuì dī duōshao qián?",
+    "english": "What's the lowest price?",
+    "tags": [
+      "haggling",
+      "price"
+    ]
+  },
+  {
+    "id": "ill-take-it-if-cheaper",
+    "chinese": "便宜点我就买。",
+    "pinyin": "Piányí diǎn wǒ jiù mǎi.",
+    "english": "I'll buy it if you lower the price.",
+    "tags": [
+      "haggling",
+      "price"
+    ]
+  },
+  {
+    "id": "weigh-it-please",
+    "chinese": "帮我称一下。",
+    "pinyin": "Bāng wǒ chèng yīxià.",
+    "english": "Weigh it for me, please.",
+    "tags": [
+      "request",
+      "quantity"
+    ]
+  },
+  {
+    "id": "how-heavy",
+    "chinese": "多重？",
+    "pinyin": "Duō zhòng?",
+    "english": "How heavy is it?",
+    "tags": [
+      "question",
+      "quantity"
+    ]
+  },
+  {
+    "id": "can-you-gut-the-fish",
+    "chinese": "能帮我杀一下鱼吗？",
+    "pinyin": "Néng bāng wǒ shā yīxià yú ma?",
+    "english": "Could you gut the fish for me?",
+    "tags": [
+      "request",
+      "fish",
+      "service"
+    ]
+  },
+  {
+    "id": "can-you-mince-the-pork",
+    "chinese": "能帮我把猪肉绞碎吗？",
+    "pinyin": "Néng bāng wǒ bǎ zhūròu jiǎo suì ma?",
+    "english": "Could you mince the pork for me?",
+    "tags": [
+      "request",
+      "meat",
+      "service"
+    ]
+  },
+  {
+    "id": "is-this-ripe",
+    "chinese": "这个熟了吗？",
+    "pinyin": "Zhège shú le ma?",
+    "english": "Is this ripe?",
+    "tags": [
+      "question",
+      "freshness",
+      "fruit"
+    ]
+  },
+  {
+    "id": "sweet-or-sour",
+    "chinese": "这个甜不甜？",
+    "pinyin": "Zhège tián bu tián?",
+    "english": "Is this sweet?",
+    "tags": [
+      "question",
+      "taste",
+      "fruit"
+    ]
+  },
+  {
+    "id": "pick-good-ones-for-me",
+    "chinese": "帮我挑几个好的。",
+    "pinyin": "Bāng wǒ tiāo jǐ gè hǎo de.",
+    "english": "Pick out some good ones for me.",
+    "tags": [
+      "request",
+      "service"
+    ]
+  },
+  {
+    "id": "no-bag-needed",
+    "chinese": "不用袋子了，谢谢。",
+    "pinyin": "Búyòng dàizi le, xièxie.",
+    "english": "No bag needed, thanks.",
+    "tags": [
+      "eco",
+      "checkout"
+    ]
+  },
+  {
+    "id": "do-you-have-X",
+    "chinese": "你这里有……吗？",
+    "pinyin": "Nǐ zhèlǐ yǒu……ma?",
+    "english": "Do you have… here?",
+    "tags": [
+      "question",
+      "stock",
+      "essential"
+    ]
+  },
+  {
+    "id": "ill-take-all-of-it",
+    "chinese": "我全买了。",
+    "pinyin": "Wǒ quán mǎi le.",
+    "english": "I'll take all of it.",
+    "tags": [
+      "buying",
+      "quantity"
+    ]
+  },
+  {
+    "id": "regular-customer",
+    "chinese": "我是老顾客了，算便宜点。",
+    "pinyin": "Wǒ shì lǎo gùkè le, suàn piányí diǎn.",
+    "english": "I'm a regular customer — give me a better price.",
+    "tags": [
+      "haggling",
+      "relationship"
+    ]
+  },
+  {
+    "id": "buy-more-cheaper",
+    "chinese": "买多一点可以便宜吗？",
+    "pinyin": "Mǎi duō yīdiǎn kěyǐ piányí ma?",
+    "english": "Can I get a discount if I buy more?",
+    "tags": [
+      "haggling",
+      "quantity"
+    ]
+  },
+  {
+    "id": "change-please",
+    "chinese": "找我零钱。",
+    "pinyin": "Zhǎo wǒ língqián.",
+    "english": "Give me my change, please.",
+    "tags": [
+      "payment",
+      "cash"
+    ]
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "weather",
+    "chinese": "天气",
+    "pinyin": "tiānqì",
+    "english": "weather",
+    "type": "noun",
+    "hsk": 1,
+    "image": "weather.webp",
+    "example": {
+      "chinese": "我在学习“天气”这个词。",
+      "pinyin": "Wǒ zài xuéxí “天气” zhège cí.",
+      "english": "I am learning the word “weather”."
+    }
+  },
+  {
+    "id": "sun",
+    "chinese": "太阳",
+    "pinyin": "tàiyáng",
+    "english": "sun",
+    "type": "noun",
+    "hsk": 2,
+    "image": "sun.webp",
+    "example": {
+      "chinese": "我在学习“太阳”这个词。",
+      "pinyin": "Wǒ zài xuéxí “太阳” zhège cí.",
+      "english": "I am learning the word “sun”."
+    }
+  },
+  {
+    "id": "rain",
+    "chinese": "雨",
+    "pinyin": "yǔ",
+    "english": "rain",
+    "type": "noun",
+    "hsk": 1,
+    "image": "rain.webp",
+    "example": {
+      "chinese": "我在学习“雨”这个词。",
+      "pinyin": "Wǒ zài xuéxí “雨” zhège cí.",
+      "english": "I am learning the word “rain”."
+    }
+  },
+  {
+    "id": "snow",
+    "chinese": "雪",
+    "pinyin": "xuě",
+    "english": "snow",
+    "type": "noun",
+    "hsk": 2,
+    "image": "snow.webp",
+    "example": {
+      "chinese": "我在学习“雪”这个词。",
+      "pinyin": "Wǒ zài xuéxí “雪” zhège cí.",
+      "english": "I am learning the word “snow”."
+    }
+  },
+  {
+    "id": "wind",
+    "chinese": "风",
+    "pinyin": "fēng",
+    "english": "wind",
+    "type": "noun",
+    "hsk": 2,
+    "image": "wind.webp",
+    "example": {
+      "chinese": "我在学习“风”这个词。",
+      "pinyin": "Wǒ zài xuéxí “风” zhège cí.",
+      "english": "I am learning the word “wind”."
+    }
+  },
+  {
+    "id": "cloud",
+    "chinese": "云",
+    "pinyin": "yún",
+    "english": "cloud",
+    "type": "noun",
+    "hsk": 2,
+    "image": "cloud.webp",
+    "example": {
+      "chinese": "我在学习“云”这个词。",
+      "pinyin": "Wǒ zài xuéxí “云” zhège cí.",
+      "english": "I am learning the word “cloud”."
+    }
+  },
+  {
+    "id": "storm",
+    "chinese": "暴风雨",
+    "pinyin": "bàofēngyǔ",
+    "english": "storm",
+    "type": "noun",
+    "hsk": 5,
+    "image": "storm.webp",
+    "example": {
+      "chinese": "我在学习“暴风雨”这个词。",
+      "pinyin": "Wǒ zài xuéxí “暴风雨” zhège cí.",
+      "english": "I am learning the word “storm”."
+    }
+  },
+  {
+    "id": "typhoon",
+    "chinese": "台风",
+    "pinyin": "táifēng",
+    "english": "typhoon",
+    "type": "noun",
+    "hsk": 5,
+    "image": "typhoon.webp",
+    "example": {
+      "chinese": "我在学习“台风”这个词。",
+      "pinyin": "Wǒ zài xuéxí “台风” zhège cí.",
+      "english": "I am learning the word “typhoon”."
+    }
+  },
+  {
+    "id": "temperature",
+    "chinese": "气温",
+    "pinyin": "qìwēn",
+    "english": "air temperature",
+    "type": "noun",
+    "hsk": 4,
+    "image": "temperature.webp",
+    "example": {
+      "chinese": "我在学习“气温”这个词。",
+      "pinyin": "Wǒ zài xuéxí “气温” zhège cí.",
+      "english": "I am learning the word “air temperature”."
+    }
+  },
+  {
+    "id": "degree",
+    "chinese": "度",
+    "pinyin": "dù",
+    "english": "degree",
+    "type": "noun",
+    "hsk": 2,
+    "image": "degree.webp",
+    "example": {
+      "chinese": "我在学习“度”这个词。",
+      "pinyin": "Wǒ zài xuéxí “度” zhège cí.",
+      "english": "I am learning the word “degree”."
+    }
+  },
+  {
+    "id": "forecast",
+    "chinese": "天气预报",
+    "pinyin": "tiānqì yùbào",
+    "english": "weather forecast",
+    "type": "noun",
+    "hsk": 4,
+    "image": "forecast.webp",
+    "example": {
+      "chinese": "我在学习“天气预报”这个词。",
+      "pinyin": "Wǒ zài xuéxí “天气预报” zhège cí.",
+      "english": "I am learning the word “weather forecast”."
+    }
+  },
+  {
+    "id": "umbrella",
+    "chinese": "雨伞",
+    "pinyin": "yǔsǎn",
+    "english": "umbrella",
+    "type": "noun",
+    "hsk": 3,
+    "image": "umbrella.webp",
+    "example": {
+      "chinese": "我在学习“雨伞”这个词。",
+      "pinyin": "Wǒ zài xuéxí “雨伞” zhège cí.",
+      "english": "I am learning the word “umbrella”."
+    }
+  },
+  {
+    "id": "raincoat",
+    "chinese": "雨衣",
+    "pinyin": "yǔyī",
+    "english": "raincoat",
+    "type": "noun",
+    "hsk": 4,
+    "image": "raincoat.webp",
+    "example": {
+      "chinese": "我在学习“雨衣”这个词。",
+      "pinyin": "Wǒ zài xuéxí “雨衣” zhège cí.",
+      "english": "I am learning the word “raincoat”."
+    }
+  },
+  {
+    "id": "sunblock",
+    "chinese": "防晒霜",
+    "pinyin": "fángshàishuāng",
+    "english": "sunblock",
+    "type": "noun",
+    "hsk": 5,
+    "image": "sunblock.webp",
+    "example": {
+      "chinese": "我在学习“防晒霜”这个词。",
+      "pinyin": "Wǒ zài xuéxí “防晒霜” zhège cí.",
+      "english": "I am learning the word “sunblock”."
+    }
+  },
+  {
+    "id": "humidity",
+    "chinese": "湿度",
+    "pinyin": "shīdù",
+    "english": "humidity",
+    "type": "noun",
+    "hsk": 5,
+    "image": "humidity.webp",
+    "example": {
+      "chinese": "我在学习“湿度”这个词。",
+      "pinyin": "Wǒ zài xuéxí “湿度” zhège cí.",
+      "english": "I am learning the word “humidity”."
+    }
+  },
+  {
+    "id": "air-quality",
+    "chinese": "空气质量",
+    "pinyin": "kōngqì zhìliàng",
+    "english": "air quality",
+    "type": "noun",
+    "hsk": 5,
+    "image": "air-quality.webp",
+    "example": {
+      "chinese": "我在学习“空气质量”这个词。",
+      "pinyin": "Wǒ zài xuéxí “空气质量” zhège cí.",
+      "english": "I am learning the word “air quality”."
+    }
+  },
+  {
+    "id": "pm25",
+    "chinese": "PM2.5",
+    "pinyin": "PM èr diǎn wǔ",
+    "english": "PM2.5 air pollution index",
+    "type": "noun",
+    "hsk": 6,
+    "image": "pm25.webp",
+    "example": {
+      "chinese": "我在学习“PM2.5”这个词。",
+      "pinyin": "Wǒ zài xuéxí “PM2.5” zhège cí.",
+      "english": "I am learning the word “PM2.5 air pollution index”."
+    }
+  },
+  {
+    "id": "fog",
+    "chinese": "雾",
+    "pinyin": "wù",
+    "english": "fog",
+    "type": "noun",
+    "hsk": 4,
+    "image": "fog.webp",
+    "example": {
+      "chinese": "我在学习“雾”这个词。",
+      "pinyin": "Wǒ zài xuéxí “雾” zhège cí.",
+      "english": "I am learning the word “fog”."
+    }
+  },
+  {
+    "id": "haze",
+    "chinese": "雾霾",
+    "pinyin": "wùmái",
+    "english": "smog / haze",
+    "type": "noun",
+    "hsk": 5,
+    "image": "haze.webp",
+    "example": {
+      "chinese": "我在学习“雾霾”这个词。",
+      "pinyin": "Wǒ zài xuéxí “雾霾” zhège cí.",
+      "english": "I am learning the word “smog / haze”."
+    }
+  },
+  {
+    "id": "to-rain",
+    "chinese": "下雨",
+    "pinyin": "xià yǔ",
+    "english": "to rain",
+    "type": "verb",
+    "hsk": 1,
+    "image": "to-rain.webp",
+    "example": {
+      "chinese": "我在学习“下雨”这个词。",
+      "pinyin": "Wǒ zài xuéxí “下雨” zhège cí.",
+      "english": "I am learning the word “to rain”."
+    }
+  },
+  {
+    "id": "to-snow",
+    "chinese": "下雪",
+    "pinyin": "xià xuě",
+    "english": "to snow",
+    "type": "verb",
+    "hsk": 2,
+    "image": "to-snow.webp",
+    "example": {
+      "chinese": "我在学习“下雪”这个词。",
+      "pinyin": "Wǒ zài xuéxí “下雪” zhège cí.",
+      "english": "I am learning the word “to snow”."
+    }
+  },
+  {
+    "id": "clear-up",
+    "chinese": "放晴",
+    "pinyin": "fàngqíng",
+    "english": "to clear up",
+    "type": "verb",
+    "hsk": 5,
+    "image": "clear-up.webp",
+    "example": {
+      "chinese": "我在学习“放晴”这个词。",
+      "pinyin": "Wǒ zài xuéxí “放晴” zhège cí.",
+      "english": "I am learning the word “to clear up”."
+    }
+  },
+  {
+    "id": "hot-weather",
+    "chinese": "热",
+    "pinyin": "rè",
+    "english": "hot",
+    "type": "adjective",
+    "hsk": 1,
+    "image": "hot-weather.webp",
+    "example": {
+      "chinese": "我在学习“热”这个词。",
+      "pinyin": "Wǒ zài xuéxí “热” zhège cí.",
+      "english": "I am learning the word “hot”."
+    }
+  },
+  {
+    "id": "cold-weather",
+    "chinese": "冷",
+    "pinyin": "lěng",
+    "english": "cold",
+    "type": "adjective",
+    "hsk": 1,
+    "image": "cold-weather.webp",
+    "example": {
+      "chinese": "我在学习“冷”这个词。",
+      "pinyin": "Wǒ zài xuéxí “冷” zhège cí.",
+      "english": "I am learning the word “cold”."
+    }
+  },
+  {
+    "id": "humid",
+    "chinese": "潮湿",
+    "pinyin": "cháoshī",
+    "english": "humid",
+    "type": "adjective",
+    "hsk": 5,
+    "image": "humid.webp",
+    "example": {
+      "chinese": "我在学习“潮湿”这个词。",
+      "pinyin": "Wǒ zài xuéxí “潮湿” zhège cí.",
+      "english": "I am learning the word “humid”."
+    }
+  }
+]

@@ -1,0 +1,204 @@
+[
+  {
+    "id": "weather-today",
+    "chinese": "今天天气怎么样？",
+    "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+    "english": "How is the weather today?",
+    "tags": [
+      "weather",
+      "question"
+    ]
+  },
+  {
+    "id": "very-hot",
+    "chinese": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "english": "It is very hot today.",
+    "tags": [
+      "weather",
+      "observation"
+    ]
+  },
+  {
+    "id": "a-bit-cold",
+    "chinese": "今天有点冷。",
+    "pinyin": "Jīntiān yǒudiǎn lěng.",
+    "english": "It is a bit cold today.",
+    "tags": [
+      "weather",
+      "observation"
+    ]
+  },
+  {
+    "id": "will-rain",
+    "chinese": "下午可能会下雨。",
+    "pinyin": "Xiàwǔ kěnéng huì xià yǔ.",
+    "english": "It may rain this afternoon.",
+    "tags": [
+      "weather",
+      "forecast"
+    ]
+  },
+  {
+    "id": "bring-umbrella",
+    "chinese": "出门记得带雨伞。",
+    "pinyin": "Chūmén jìde dài yǔsǎn.",
+    "english": "Remember to bring an umbrella when you go out.",
+    "tags": [
+      "weather",
+      "advice"
+    ]
+  },
+  {
+    "id": "forgot-umbrella",
+    "chinese": "我忘了带伞。",
+    "pinyin": "Wǒ wàng le dài sǎn.",
+    "english": "I forgot to bring an umbrella.",
+    "tags": [
+      "weather",
+      "problem"
+    ]
+  },
+  {
+    "id": "forecast-says",
+    "chinese": "天气预报说明天会下雪。",
+    "pinyin": "Tiānqì yùbào shuō míngtiān huì xià xuě.",
+    "english": "The weather forecast says it will snow tomorrow.",
+    "tags": [
+      "weather",
+      "forecast"
+    ]
+  },
+  {
+    "id": "air-bad",
+    "chinese": "今天空气质量不太好。",
+    "pinyin": "Jīntiān kōngqì zhìliàng bú tài hǎo.",
+    "english": "The air quality is not very good today.",
+    "tags": [
+      "weather",
+      "china",
+      "observation"
+    ]
+  },
+  {
+    "id": "haze-heavy",
+    "chinese": "外面雾霾很重。",
+    "pinyin": "Wàimiàn wùmái hěn zhòng.",
+    "english": "The smog outside is heavy.",
+    "tags": [
+      "weather",
+      "china",
+      "observation"
+    ]
+  },
+  {
+    "id": "temperature-how-many",
+    "chinese": "现在多少度？",
+    "pinyin": "Xiànzài duōshǎo dù?",
+    "english": "What temperature is it now?",
+    "tags": [
+      "weather",
+      "question"
+    ]
+  },
+  {
+    "id": "thirty-degrees",
+    "chinese": "现在三十度。",
+    "pinyin": "Xiànzài sānshí dù.",
+    "english": "It is thirty degrees now.",
+    "tags": [
+      "weather",
+      "temperature"
+    ]
+  },
+  {
+    "id": "wind-strong",
+    "chinese": "今天风很大。",
+    "pinyin": "Jīntiān fēng hěn dà.",
+    "english": "The wind is strong today.",
+    "tags": [
+      "weather",
+      "observation"
+    ]
+  },
+  {
+    "id": "storm-coming",
+    "chinese": "暴风雨快来了。",
+    "pinyin": "Bàofēngyǔ kuài lái le.",
+    "english": "A storm is coming soon.",
+    "tags": [
+      "weather",
+      "warning"
+    ]
+  },
+  {
+    "id": "wear-more",
+    "chinese": "天气冷，多穿一点。",
+    "pinyin": "Tiānqì lěng, duō chuān yìdiǎn.",
+    "english": "It is cold; wear more clothes.",
+    "tags": [
+      "weather",
+      "advice"
+    ]
+  },
+  {
+    "id": "use-sunblock",
+    "chinese": "太阳很大，记得涂防晒霜。",
+    "pinyin": "Tàiyáng hěn dà, jìde tú fángshàishuāng.",
+    "english": "The sun is strong; remember to put on sunblock.",
+    "tags": [
+      "weather",
+      "advice"
+    ]
+  },
+  {
+    "id": "after-rain-clear",
+    "chinese": "雨停以后，天放晴了。",
+    "pinyin": "Yǔ tíng yǐhòu, tiān fàngqíng le.",
+    "english": "After the rain stopped, the sky cleared up.",
+    "tags": [
+      "weather",
+      "observation"
+    ]
+  },
+  {
+    "id": "too-humid",
+    "chinese": "这里太潮湿了。",
+    "pinyin": "Zhèlǐ tài cháoshī le.",
+    "english": "It is too humid here.",
+    "tags": [
+      "weather",
+      "feeling"
+    ]
+  },
+  {
+    "id": "dont-like-rain",
+    "chinese": "我不太喜欢下雨天。",
+    "pinyin": "Wǒ bú tài xǐhuān xià yǔ tiān.",
+    "english": "I do not really like rainy days.",
+    "tags": [
+      "weather",
+      "preference"
+    ]
+  },
+  {
+    "id": "good-for-walk",
+    "chinese": "今天天气很好，适合散步。",
+    "pinyin": "Jīntiān tiānqì hěn hǎo, shìhé sànbù.",
+    "english": "The weather is nice today; it is good for a walk.",
+    "tags": [
+      "weather",
+      "activity"
+    ]
+  },
+  {
+    "id": "typhoon-warning",
+    "chinese": "手机上有台风预警。",
+    "pinyin": "Shǒujī shàng yǒu táifēng yùjǐng.",
+    "english": "There is a typhoon warning on my phone.",
+    "tags": [
+      "weather",
+      "warning"
+    ]
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "classroom",
+    "chinese": "教室",
+    "pinyin": "jiàoshì",
+    "english": "classroom",
+    "type": "noun",
+    "hsk": 2,
+    "image": "classroom.webp",
+    "example": {
+      "chinese": "这个教室很重要。",
+      "pinyin": "Zhège jiàoshì hěn zhòngyào.",
+      "english": "This classroom is important."
+    }
+  },
+  {
+    "id": "teacher",
+    "chinese": "老师",
+    "pinyin": "lǎoshī",
+    "english": "teacher",
+    "type": "noun",
+    "hsk": 1,
+    "image": "teacher.webp",
+    "example": {
+      "chinese": "这个老师很重要。",
+      "pinyin": "Zhège lǎoshī hěn zhòngyào.",
+      "english": "This teacher is important."
+    }
+  },
+  {
+    "id": "student",
+    "chinese": "学生",
+    "pinyin": "xuésheng",
+    "english": "student",
+    "type": "noun",
+    "hsk": 1,
+    "image": "student.webp",
+    "example": {
+      "chinese": "这个学生很重要。",
+      "pinyin": "Zhège xuésheng hěn zhòngyào.",
+      "english": "This student is important."
+    }
+  },
+  {
+    "id": "classmate",
+    "chinese": "同学",
+    "pinyin": "tóngxué",
+    "english": "classmate",
+    "type": "noun",
+    "hsk": 2,
+    "image": "classmate.webp",
+    "example": {
+      "chinese": "这个同学很重要。",
+      "pinyin": "Zhège tóngxué hěn zhòngyào.",
+      "english": "This classmate is important."
+    }
+  },
+  {
+    "id": "desk",
+    "chinese": "桌子",
+    "pinyin": "zhuōzi",
+    "english": "desk; table",
+    "type": "noun",
+    "hsk": 1,
+    "image": "desk.webp",
+    "example": {
+      "chinese": "这个桌子很重要。",
+      "pinyin": "Zhège zhuōzi hěn zhòngyào.",
+      "english": "This desk; table is important."
+    }
+  },
+  {
+    "id": "chair",
+    "chinese": "椅子",
+    "pinyin": "yǐzi",
+    "english": "chair",
+    "type": "noun",
+    "hsk": 2,
+    "image": "chair.webp",
+    "example": {
+      "chinese": "这个椅子很重要。",
+      "pinyin": "Zhège yǐzi hěn zhòngyào.",
+      "english": "This chair is important."
+    }
+  },
+  {
+    "id": "blackboard",
+    "chinese": "黑板",
+    "pinyin": "hēibǎn",
+    "english": "blackboard",
+    "type": "noun",
+    "hsk": 4,
+    "image": "blackboard.webp",
+    "example": {
+      "chinese": "这个黑板很重要。",
+      "pinyin": "Zhège hēibǎn hěn zhòngyào.",
+      "english": "This blackboard is important."
+    }
+  },
+  {
+    "id": "whiteboard",
+    "chinese": "白板",
+    "pinyin": "báibǎn",
+    "english": "whiteboard",
+    "type": "noun",
+    "hsk": 4,
+    "image": "whiteboard.webp",
+    "example": {
+      "chinese": "这个白板很重要。",
+      "pinyin": "Zhège báibǎn hěn zhòngyào.",
+      "english": "This whiteboard is important."
+    }
+  },
+  {
+    "id": "marker",
+    "chinese": "白板笔",
+    "pinyin": "báibǎnbǐ",
+    "english": "whiteboard marker",
+    "type": "noun",
+    "hsk": 5,
+    "image": "marker.webp",
+    "example": {
+      "chinese": "这个白板笔很重要。",
+      "pinyin": "Zhège báibǎnbǐ hěn zhòngyào.",
+      "english": "This whiteboard marker is important."
+    }
+  },
+  {
+    "id": "textbook",
+    "chinese": "课本",
+    "pinyin": "kèběn",
+    "english": "textbook",
+    "type": "noun",
+    "hsk": 4,
+    "image": "textbook.webp",
+    "example": {
+      "chinese": "这个课本很重要。",
+      "pinyin": "Zhège kèběn hěn zhòngyào.",
+      "english": "This textbook is important."
+    }
+  },
+  {
+    "id": "notebook",
+    "chinese": "笔记本",
+    "pinyin": "bǐjìběn",
+    "english": "notebook",
+    "type": "noun",
+    "hsk": 4,
+    "image": "notebook.webp",
+    "example": {
+      "chinese": "这个笔记本很重要。",
+      "pinyin": "Zhège bǐjìběn hěn zhòngyào.",
+      "english": "This notebook is important."
+    }
+  },
+  {
+    "id": "homework",
+    "chinese": "作业",
+    "pinyin": "zuòyè",
+    "english": "homework",
+    "type": "noun",
+    "hsk": 3,
+    "image": "homework.webp",
+    "example": {
+      "chinese": "这个作业很重要。",
+      "pinyin": "Zhège zuòyè hěn zhòngyào.",
+      "english": "This homework is important."
+    }
+  },
+  {
+    "id": "exam",
+    "chinese": "考试",
+    "pinyin": "kǎoshì",
+    "english": "exam",
+    "type": "noun",
+    "hsk": 3,
+    "image": "exam.webp",
+    "example": {
+      "chinese": "这个考试很重要。",
+      "pinyin": "Zhège kǎoshì hěn zhòngyào.",
+      "english": "This exam is important."
+    }
+  },
+  {
+    "id": "question",
+    "chinese": "问题",
+    "pinyin": "wèntí",
+    "english": "question; problem",
+    "type": "noun",
+    "hsk": 2,
+    "image": "question.webp",
+    "example": {
+      "chinese": "这个问题很重要。",
+      "pinyin": "Zhège wèntí hěn zhòngyào.",
+      "english": "This question; problem is important."
+    }
+  },
+  {
+    "id": "answer",
+    "chinese": "答案",
+    "pinyin": "dáàn",
+    "english": "answer",
+    "type": "noun",
+    "hsk": 4,
+    "image": "answer.webp",
+    "example": {
+      "chinese": "这个答案很重要。",
+      "pinyin": "Zhège dáàn hěn zhòngyào.",
+      "english": "This answer is important."
+    }
+  },
+  {
+    "id": "lesson",
+    "chinese": "课",
+    "pinyin": "kè",
+    "english": "lesson; class",
+    "type": "noun",
+    "hsk": 1,
+    "image": "lesson.webp",
+    "example": {
+      "chinese": "这个课很重要。",
+      "pinyin": "Zhège kè hěn zhòngyào.",
+      "english": "This lesson; class is important."
+    }
+  },
+  {
+    "id": "bell",
+    "chinese": "铃",
+    "pinyin": "líng",
+    "english": "bell",
+    "type": "noun",
+    "hsk": 5,
+    "image": "bell.webp",
+    "example": {
+      "chinese": "这个铃很重要。",
+      "pinyin": "Zhège líng hěn zhòngyào.",
+      "english": "This bell is important."
+    }
+  },
+  {
+    "id": "group",
+    "chinese": "小组",
+    "pinyin": "xiǎozǔ",
+    "english": "group",
+    "type": "noun",
+    "hsk": 4,
+    "image": "group.webp",
+    "example": {
+      "chinese": "这个小组很重要。",
+      "pinyin": "Zhège xiǎozǔ hěn zhòngyào.",
+      "english": "This group is important."
+    }
+  },
+  {
+    "id": "raise-hand",
+    "chinese": "举手",
+    "pinyin": "jǔshǒu",
+    "english": "raise hand",
+    "type": "verb",
+    "hsk": 4,
+    "image": "raise-hand.webp",
+    "example": {
+      "chinese": "这个举手很重要。",
+      "pinyin": "Zhège jǔshǒu hěn zhòngyào.",
+      "english": "This raise hand is important."
+    }
+  },
+  {
+    "id": "read-aloud",
+    "chinese": "朗读",
+    "pinyin": "lǎngdú",
+    "english": "read aloud",
+    "type": "verb",
+    "hsk": 5,
+    "image": "read-aloud.webp",
+    "example": {
+      "chinese": "这个朗读很重要。",
+      "pinyin": "Zhège lǎngdú hěn zhòngyào.",
+      "english": "This read aloud is important."
+    }
+  },
+  {
+    "id": "repeat",
+    "chinese": "重复",
+    "pinyin": "chóngfù",
+    "english": "repeat",
+    "type": "verb",
+    "hsk": 4,
+    "image": "repeat.webp",
+    "example": {
+      "chinese": "这个重复很重要。",
+      "pinyin": "Zhège chóngfù hěn zhòngyào.",
+      "english": "This repeat is important."
+    }
+  },
+  {
+    "id": "explain",
+    "chinese": "解释",
+    "pinyin": "jiěshì",
+    "english": "explain",
+    "type": "verb",
+    "hsk": 4,
+    "image": "explain.webp",
+    "example": {
+      "chinese": "这个解释很重要。",
+      "pinyin": "Zhège jiěshì hěn zhòngyào.",
+      "english": "This explain is important."
+    }
+  },
+  {
+    "id": "understand",
+    "chinese": "明白",
+    "pinyin": "míngbai",
+    "english": "understand",
+    "type": "verb",
+    "hsk": 2,
+    "image": "understand.webp",
+    "example": {
+      "chinese": "这个明白很重要。",
+      "pinyin": "Zhège míngbai hěn zhòngyào.",
+      "english": "This understand is important."
+    }
+  },
+  {
+    "id": "pronunciation",
+    "chinese": "发音",
+    "pinyin": "fāyīn",
+    "english": "pronunciation",
+    "type": "noun",
+    "hsk": 4,
+    "image": "pronunciation.webp",
+    "example": {
+      "chinese": "这个发音很重要。",
+      "pinyin": "Zhège fāyīn hěn zhòngyào.",
+      "english": "This pronunciation is important."
+    }
+  },
+  {
+    "id": "grammar",
+    "chinese": "语法",
+    "pinyin": "yǔfǎ",
+    "english": "grammar",
+    "type": "noun",
+    "hsk": 5,
+    "image": "grammar.webp",
+    "example": {
+      "chinese": "这个语法很重要。",
+      "pinyin": "Zhège yǔfǎ hěn zhòngyào.",
+      "english": "This grammar is important."
+    }
+  }
+]

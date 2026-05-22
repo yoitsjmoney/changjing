@@ -1,0 +1,352 @@
+[
+  {
+    "id": "airport",
+    "chinese": "机场",
+    "pinyin": "jīchǎng",
+    "english": "airport",
+    "type": "noun",
+    "hsk": 3,
+    "image": "airport.webp",
+    "example": {
+      "chinese": "这个机场很重要。",
+      "pinyin": "Zhège jīchǎng hěn zhòngyào.",
+      "english": "This airport is important."
+    }
+  },
+  {
+    "id": "passport",
+    "chinese": "护照",
+    "pinyin": "hùzhào",
+    "english": "passport",
+    "type": "noun",
+    "hsk": 5,
+    "image": "passport.webp",
+    "example": {
+      "chinese": "这个护照很重要。",
+      "pinyin": "Zhège hùzhào hěn zhòngyào.",
+      "english": "This passport is important."
+    }
+  },
+  {
+    "id": "ticket",
+    "chinese": "机票",
+    "pinyin": "jīpiào",
+    "english": "plane ticket",
+    "type": "noun",
+    "hsk": 4,
+    "image": "ticket.webp",
+    "example": {
+      "chinese": "这个机票很重要。",
+      "pinyin": "Zhège jīpiào hěn zhòngyào.",
+      "english": "This plane ticket is important."
+    }
+  },
+  {
+    "id": "boarding-pass",
+    "chinese": "登机牌",
+    "pinyin": "dēngjīpái",
+    "english": "boarding pass",
+    "type": "noun",
+    "hsk": 5,
+    "image": "boarding-pass.webp",
+    "example": {
+      "chinese": "这个登机牌很重要。",
+      "pinyin": "Zhège dēngjīpái hěn zhòngyào.",
+      "english": "This boarding pass is important."
+    }
+  },
+  {
+    "id": "flight",
+    "chinese": "航班",
+    "pinyin": "hángbān",
+    "english": "flight",
+    "type": "noun",
+    "hsk": 5,
+    "image": "flight.webp",
+    "example": {
+      "chinese": "这个航班很重要。",
+      "pinyin": "Zhège hángbān hěn zhòngyào.",
+      "english": "This flight is important."
+    }
+  },
+  {
+    "id": "departure",
+    "chinese": "出发",
+    "pinyin": "chūfā",
+    "english": "departure; to depart",
+    "type": "verb",
+    "hsk": 3,
+    "image": "departure.webp",
+    "example": {
+      "chinese": "这个出发很重要。",
+      "pinyin": "Zhège chūfā hěn zhòngyào.",
+      "english": "This departure; to depart is important."
+    }
+  },
+  {
+    "id": "arrival",
+    "chinese": "到达",
+    "pinyin": "dàodá",
+    "english": "arrival; to arrive",
+    "type": "verb",
+    "hsk": 3,
+    "image": "arrival.webp",
+    "example": {
+      "chinese": "这个到达很重要。",
+      "pinyin": "Zhège dàodá hěn zhòngyào.",
+      "english": "This arrival; to arrive is important."
+    }
+  },
+  {
+    "id": "check-in",
+    "chinese": "办理登机",
+    "pinyin": "bànlǐ dēngjī",
+    "english": "check in for flight",
+    "type": "verb",
+    "hsk": 5,
+    "image": "check-in.webp",
+    "example": {
+      "chinese": "这个办理登机很重要。",
+      "pinyin": "Zhège bànlǐ dēngjī hěn zhòngyào.",
+      "english": "This check in for flight is important."
+    }
+  },
+  {
+    "id": "security-check",
+    "chinese": "安检",
+    "pinyin": "ānjiǎn",
+    "english": "security check",
+    "type": "noun",
+    "hsk": 5,
+    "image": "security-check.webp",
+    "example": {
+      "chinese": "这个安检很重要。",
+      "pinyin": "Zhège ānjiǎn hěn zhòngyào.",
+      "english": "This security check is important."
+    }
+  },
+  {
+    "id": "customs",
+    "chinese": "海关",
+    "pinyin": "hǎiguān",
+    "english": "customs",
+    "type": "noun",
+    "hsk": 5,
+    "image": "customs.webp",
+    "example": {
+      "chinese": "这个海关很重要。",
+      "pinyin": "Zhège hǎiguān hěn zhòngyào.",
+      "english": "This customs is important."
+    }
+  },
+  {
+    "id": "immigration",
+    "chinese": "边检",
+    "pinyin": "biānjiǎn",
+    "english": "border inspection",
+    "type": "noun",
+    "hsk": 6,
+    "image": "immigration.webp",
+    "example": {
+      "chinese": "这个边检很重要。",
+      "pinyin": "Zhège biānjiǎn hěn zhòngyào.",
+      "english": "This border inspection is important."
+    }
+  },
+  {
+    "id": "luggage",
+    "chinese": "行李",
+    "pinyin": "xíngli",
+    "english": "luggage",
+    "type": "noun",
+    "hsk": 3,
+    "image": "luggage.webp",
+    "example": {
+      "chinese": "这个行李很重要。",
+      "pinyin": "Zhège xíngli hěn zhòngyào.",
+      "english": "This luggage is important."
+    }
+  },
+  {
+    "id": "carry-on",
+    "chinese": "手提行李",
+    "pinyin": "shǒutí xíngli",
+    "english": "carry-on luggage",
+    "type": "noun",
+    "hsk": 5,
+    "image": "carry-on.webp",
+    "example": {
+      "chinese": "这个手提行李很重要。",
+      "pinyin": "Zhège shǒutí xíngli hěn zhòngyào.",
+      "english": "This carry-on luggage is important."
+    }
+  },
+  {
+    "id": "checked-bag",
+    "chinese": "托运行李",
+    "pinyin": "tuōyùn xíngli",
+    "english": "checked luggage",
+    "type": "noun",
+    "hsk": 5,
+    "image": "checked-bag.webp",
+    "example": {
+      "chinese": "这个托运行李很重要。",
+      "pinyin": "Zhège tuōyùn xíngli hěn zhòngyào.",
+      "english": "This checked luggage is important."
+    }
+  },
+  {
+    "id": "gate",
+    "chinese": "登机口",
+    "pinyin": "dēngjīkǒu",
+    "english": "boarding gate",
+    "type": "noun",
+    "hsk": 5,
+    "image": "gate.webp",
+    "example": {
+      "chinese": "这个登机口很重要。",
+      "pinyin": "Zhège dēngjīkǒu hěn zhòngyào.",
+      "english": "This boarding gate is important."
+    }
+  },
+  {
+    "id": "terminal",
+    "chinese": "航站楼",
+    "pinyin": "hángzhànlóu",
+    "english": "terminal",
+    "type": "noun",
+    "hsk": 6,
+    "image": "terminal.webp",
+    "example": {
+      "chinese": "这个航站楼很重要。",
+      "pinyin": "Zhège hángzhànlóu hěn zhòngyào.",
+      "english": "This terminal is important."
+    }
+  },
+  {
+    "id": "delay",
+    "chinese": "延误",
+    "pinyin": "yánwù",
+    "english": "delay",
+    "type": "verb",
+    "hsk": 5,
+    "image": "delay.webp",
+    "example": {
+      "chinese": "这个延误很重要。",
+      "pinyin": "Zhège yánwù hěn zhòngyào.",
+      "english": "This delay is important."
+    }
+  },
+  {
+    "id": "cancel",
+    "chinese": "取消",
+    "pinyin": "qǔxiāo",
+    "english": "cancel",
+    "type": "verb",
+    "hsk": 4,
+    "image": "cancel.webp",
+    "example": {
+      "chinese": "这个取消很重要。",
+      "pinyin": "Zhège qǔxiāo hěn zhòngyào.",
+      "english": "This cancel is important."
+    }
+  },
+  {
+    "id": "boarding",
+    "chinese": "登机",
+    "pinyin": "dēngjī",
+    "english": "boarding",
+    "type": "verb",
+    "hsk": 5,
+    "image": "boarding.webp",
+    "example": {
+      "chinese": "这个登机很重要。",
+      "pinyin": "Zhège dēngjī hěn zhòngyào.",
+      "english": "This boarding is important."
+    }
+  },
+  {
+    "id": "baggage-claim",
+    "chinese": "行李提取处",
+    "pinyin": "xíngli tíqǔ chù",
+    "english": "baggage claim",
+    "type": "noun",
+    "hsk": 6,
+    "image": "baggage-claim.webp",
+    "example": {
+      "chinese": "这个行李提取处很重要。",
+      "pinyin": "Zhège xíngli tíqǔ chù hěn zhòngyào.",
+      "english": "This baggage claim is important."
+    }
+  },
+  {
+    "id": "visa",
+    "chinese": "签证",
+    "pinyin": "qiānzhèng",
+    "english": "visa",
+    "type": "noun",
+    "hsk": 5,
+    "image": "visa.webp",
+    "example": {
+      "chinese": "这个签证很重要。",
+      "pinyin": "Zhège qiānzhèng hěn zhòngyào.",
+      "english": "This visa is important."
+    }
+  },
+  {
+    "id": "transfer",
+    "chinese": "转机",
+    "pinyin": "zhuǎnjī",
+    "english": "flight transfer",
+    "type": "verb",
+    "hsk": 5,
+    "image": "transfer.webp",
+    "example": {
+      "chinese": "这个转机很重要。",
+      "pinyin": "Zhège zhuǎnjī hěn zhòngyào.",
+      "english": "This flight transfer is important."
+    }
+  },
+  {
+    "id": "aisle-seat",
+    "chinese": "过道座位",
+    "pinyin": "guòdào zuòwèi",
+    "english": "aisle seat",
+    "type": "noun",
+    "hsk": 5,
+    "image": "aisle-seat.webp",
+    "example": {
+      "chinese": "这个过道座位很重要。",
+      "pinyin": "Zhège guòdào zuòwèi hěn zhòngyào.",
+      "english": "This aisle seat is important."
+    }
+  },
+  {
+    "id": "window-seat",
+    "chinese": "靠窗座位",
+    "pinyin": "kào chuāng zuòwèi",
+    "english": "window seat",
+    "type": "noun",
+    "hsk": 5,
+    "image": "window-seat.webp",
+    "example": {
+      "chinese": "这个靠窗座位很重要。",
+      "pinyin": "Zhège kào chuāng zuòwèi hěn zhòngyào.",
+      "english": "This window seat is important."
+    }
+  },
+  {
+    "id": "boarding-time",
+    "chinese": "登机时间",
+    "pinyin": "dēngjī shíjiān",
+    "english": "boarding time",
+    "type": "noun",
+    "hsk": 4,
+    "image": "boarding-time.webp",
+    "example": {
+      "chinese": "这个登机时间很重要。",
+      "pinyin": "Zhège dēngjī shíjiān hěn zhòngyào.",
+      "english": "This boarding time is important."
+    }
+  }
+]

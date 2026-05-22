@@ -1,0 +1,156 @@
+[
+  {
+    "id": "table-for-two-phrase",
+    "chinese": "两位，有位置吗？",
+    "pinyin": "Liǎng wèi, yǒu wèizi ma?",
+    "english": "Two people — do you have a table?",
+    "tags": ["arriving", "seating"]
+  },
+  {
+    "id": "show-menu",
+    "chinese": "请给我们看一下菜单。",
+    "pinyin": "Qǐng gěi wǒmen kàn yīxià càidān.",
+    "english": "Could we see the menu, please?",
+    "tags": ["ordering", "request"]
+  },
+  {
+    "id": "ready-to-order",
+    "chinese": "服务员，我们可以点餐了。",
+    "pinyin": "Fúwùyuán, wǒmen kěyǐ diǎn cān le.",
+    "english": "Waiter, we're ready to order.",
+    "tags": ["ordering", "getting-attention"]
+  },
+  {
+    "id": "what-do-you-recommend",
+    "chinese": "你们有什么推荐的菜？",
+    "pinyin": "Nǐmen yǒu shénme tuījiàn de cài?",
+    "english": "What do you recommend?",
+    "tags": ["ordering", "question"]
+  },
+  {
+    "id": "whats-this-dish",
+    "chinese": "这道菜是什么？",
+    "pinyin": "Zhè dào cài shì shénme?",
+    "english": "What is this dish?",
+    "tags": ["ordering", "question"]
+  },
+  {
+    "id": "make-it-not-spicy",
+    "chinese": "请做不辣的，谢谢。",
+    "pinyin": "Qǐng zuò bú là de, xièxie.",
+    "english": "Please make it not spicy, thank you.",
+    "tags": ["ordering", "dietary", "request"]
+  },
+  {
+    "id": "less-spicy",
+    "chinese": "可以少放点辣吗？",
+    "pinyin": "Kěyǐ shǎo fàng diǎn là ma?",
+    "english": "Can you make it a little less spicy?",
+    "tags": ["ordering", "dietary", "question"]
+  },
+  {
+    "id": "im-allergic",
+    "chinese": "我对……过敏，请不要放。",
+    "pinyin": "Wǒ duì……guòmǐn, qǐng búyào fàng.",
+    "english": "I'm allergic to… — please don't put it in.",
+    "tags": ["ordering", "dietary", "allergy"]
+  },
+  {
+    "id": "no-meat",
+    "chinese": "我不吃肉，有素食菜吗？",
+    "pinyin": "Wǒ bù chī ròu, yǒu sùshí cài ma?",
+    "english": "I don't eat meat — do you have vegetarian dishes?",
+    "tags": ["ordering", "dietary", "vegetarian"]
+  },
+  {
+    "id": "this-and-that",
+    "chinese": "我要这个，还有这个。",
+    "pinyin": "Wǒ yào zhège, hái yǒu zhège.",
+    "english": "I'll have this one, and also this one.",
+    "tags": ["ordering", "pointing"]
+  },
+  {
+    "id": "one-more-minute",
+    "chinese": "我们还需要一点时间。",
+    "pinyin": "Wǒmen hái xūyào yīdiǎn shíjiān.",
+    "english": "We still need a little more time.",
+    "tags": ["ordering", "stalling"]
+  },
+  {
+    "id": "glass-of-water",
+    "chinese": "请给我一杯水。",
+    "pinyin": "Qǐng gěi wǒ yī bēi shuǐ.",
+    "english": "Please bring me a glass of water.",
+    "tags": ["drinks", "request"]
+  },
+  {
+    "id": "two-beers",
+    "chinese": "来两瓶啤酒。",
+    "pinyin": "Lái liǎng píng píjiǔ.",
+    "english": "Bring us two beers.",
+    "tags": ["drinks", "request"]
+  },
+  {
+    "id": "this-is-delicious",
+    "chinese": "这个太好吃了！",
+    "pinyin": "Zhège tài hǎo chī le!",
+    "english": "This is absolutely delicious!",
+    "tags": ["compliment", "eating"]
+  },
+  {
+    "id": "is-this-gluten-free",
+    "chinese": "这个有没有麸质？",
+    "pinyin": "Zhège yǒu méiyǒu fūzhì?",
+    "english": "Does this contain gluten?",
+    "tags": ["dietary", "question"]
+  },
+  {
+    "id": "pack-up-leftovers",
+    "chinese": "剩下的菜可以打包吗？",
+    "pinyin": "Shèng xià de cài kěyǐ dǎ bāo ma?",
+    "english": "Can we get the leftovers packed up?",
+    "tags": ["after-eating", "request"]
+  },
+  {
+    "id": "bill-please",
+    "chinese": "服务员，买单！",
+    "pinyin": "Fúwùyuán, mǎi dān!",
+    "english": "Waiter, the bill please!",
+    "tags": ["paying", "getting-attention"]
+  },
+  {
+    "id": "split-the-bill",
+    "chinese": "我们分开付，可以吗？",
+    "pinyin": "Wǒmen fēnkāi fù, kěyǐ ma?",
+    "english": "Can we split the bill?",
+    "tags": ["paying", "question"]
+  },
+  {
+    "id": "accept-wechat-pay",
+    "chinese": "可以用微信支付吗？",
+    "pinyin": "Kěyǐ yòng Wēixìn zhīfù ma?",
+    "english": "Do you accept WeChat Pay?",
+    "tags": ["paying", "question"]
+  },
+  {
+    "id": "wrong-dish",
+    "chinese": "对不起，这不是我点的菜。",
+    "pinyin": "Duìbuqǐ, zhè bú shì wǒ diǎn de cài.",
+    "english": "Excuse me, this isn't what I ordered.",
+    "tags": ["problem", "assertive"]
+  },
+  {
+    "id": "my-treat",
+    "chinese": "今天我请客。",
+    "pinyin": "Jīntiān wǒ qǐng kè.",
+    "english": "It's my treat today.",
+    "tags": ["paying", "social"]
+  },
+  {
+    "id": "can-i-have-receipt",
+    "chinese": "可以给我发票吗？",
+    "pinyin": "Kěyǐ gěi wǒ fāpiào ma?",
+    "english": "Could I have a receipt?",
+    "tags": ["paying", "request"]
+  }
+]

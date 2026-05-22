@@ -1,0 +1,436 @@
+[
+  {
+    "id": "hand",
+    "chinese": "手",
+    "pinyin": "shǒu",
+    "english": "hand",
+    "type": "noun",
+    "hsk": 1,
+    "image": "hand.webp",
+    "example": {
+      "chinese": "我的手受伤了。",
+      "pinyin": "Wǒ de shǒu shòushāng le.",
+      "english": "My hand is injured."
+    }
+  },
+  {
+    "id": "head",
+    "chinese": "头",
+    "pinyin": "tóu",
+    "english": "head",
+    "type": "noun",
+    "hsk": 1,
+    "image": "head.webp",
+    "example": {
+      "chinese": "我头很痛。",
+      "pinyin": "Wǒ tóu hěn tòng.",
+      "english": "My head hurts a lot."
+    }
+  },
+  {
+    "id": "eye",
+    "chinese": "眼睛",
+    "pinyin": "yǎnjīng",
+    "english": "eye",
+    "type": "noun",
+    "hsk": 2,
+    "image": "eye.webp",
+    "example": {
+      "chinese": "我的眼睛很干。",
+      "pinyin": "Wǒ de yǎnjīng hěn gān.",
+      "english": "My eyes are very dry."
+    }
+  },
+  {
+    "id": "ear",
+    "chinese": "耳朵",
+    "pinyin": "ěrduo",
+    "english": "ear",
+    "type": "noun",
+    "hsk": 2,
+    "image": "ear.webp",
+    "example": {
+      "chinese": "我的右耳朵有点痛。",
+      "pinyin": "Wǒ de yòu ěrduo yǒudiǎn tòng.",
+      "english": "My right ear hurts a bit."
+    }
+  },
+  {
+    "id": "nose",
+    "chinese": "鼻子",
+    "pinyin": "bízi",
+    "english": "nose",
+    "type": "noun",
+    "hsk": 2,
+    "image": "nose.webp",
+    "example": {
+      "chinese": "我鼻子不通气。",
+      "pinyin": "Wǒ bízi bù tōng qì.",
+      "english": "My nose is blocked."
+    }
+  },
+  {
+    "id": "mouth",
+    "chinese": "嘴",
+    "pinyin": "zuǐ",
+    "english": "mouth",
+    "type": "noun",
+    "hsk": 2,
+    "image": "mouth.webp",
+    "example": {
+      "chinese": "嘴里有溃疡，很痛。",
+      "pinyin": "Zuǐ lǐ yǒu kuìyáng, hěn tòng.",
+      "english": "I have a mouth ulcer — it's very painful."
+    }
+  },
+  {
+    "id": "face",
+    "chinese": "脸",
+    "pinyin": "liǎn",
+    "english": "face",
+    "type": "noun",
+    "hsk": 2,
+    "image": "face.webp",
+    "example": {
+      "chinese": "我脸上长了很多痘痘。",
+      "pinyin": "Wǒ liǎn shàng zhǎng le hěn duō dòudou.",
+      "english": "I've got a lot of pimples on my face."
+    }
+  },
+  {
+    "id": "back",
+    "chinese": "背",
+    "pinyin": "bèi",
+    "english": "back",
+    "type": "noun",
+    "hsk": 3,
+    "image": "back.webp",
+    "example": {
+      "chinese": "我背部酸痛。",
+      "pinyin": "Wǒ bèibù suāntòng.",
+      "english": "My back is aching."
+    }
+  },
+  {
+    "id": "stomach",
+    "chinese": "肚子",
+    "pinyin": "dùzi",
+    "english": "stomach / belly",
+    "type": "noun",
+    "hsk": 3,
+    "image": "stomach.webp",
+    "example": {
+      "chinese": "我肚子不舒服。",
+      "pinyin": "Wǒ dùzi bù shūfu.",
+      "english": "My stomach is uncomfortable."
+    }
+  },
+  {
+    "id": "leg",
+    "chinese": "腿",
+    "pinyin": "tuǐ",
+    "english": "leg",
+    "type": "noun",
+    "hsk": 3,
+    "image": "leg.webp",
+    "example": {
+      "chinese": "我的腿麻了。",
+      "pinyin": "Wǒ de tuǐ má le.",
+      "english": "My leg has gone numb."
+    }
+  },
+  {
+    "id": "foot",
+    "chinese": "脚",
+    "pinyin": "jiǎo",
+    "english": "foot",
+    "type": "noun",
+    "hsk": 3,
+    "image": "foot.webp",
+    "example": {
+      "chinese": "我的脚扭伤了。",
+      "pinyin": "Wǒ de jiǎo niǔshāng le.",
+      "english": "I've sprained my foot."
+    }
+  },
+  {
+    "id": "tooth",
+    "chinese": "牙齿",
+    "pinyin": "yáchǐ",
+    "english": "tooth / teeth",
+    "type": "noun",
+    "hsk": 3,
+    "image": "teeth.webp",
+    "example": {
+      "chinese": "我有一颗牙齿很痛。",
+      "pinyin": "Wǒ yǒu yī kē yáchǐ hěn tòng.",
+      "english": "I have a tooth that's very painful."
+    }
+  },
+  {
+    "id": "finger",
+    "chinese": "手指",
+    "pinyin": "shǒuzhǐ",
+    "english": "finger",
+    "type": "noun",
+    "hsk": 3,
+    "image": "finger.webp",
+    "example": {
+      "chinese": "我切菜时切到手指了。",
+      "pinyin": "Wǒ qiē cài shí qiē dào shǒuzhǐ le.",
+      "english": "I cut my finger while chopping vegetables."
+    }
+  },
+  {
+    "id": "neck",
+    "chinese": "脖子",
+    "pinyin": "bózi",
+    "english": "neck",
+    "type": "noun",
+    "hsk": 4,
+    "image": "neck.webp",
+    "example": {
+      "chinese": "我脖子很僵，可能是落枕了。",
+      "pinyin": "Wǒ bózi hěn jiāng, kěnéng shì là zhěn le.",
+      "english": "My neck is very stiff — I might have slept on it wrong."
+    }
+  },
+  {
+    "id": "throat",
+    "chinese": "喉咙",
+    "pinyin": "hóulóng",
+    "english": "throat",
+    "type": "noun",
+    "hsk": 4,
+    "image": "throat.webp",
+    "example": {
+      "chinese": "我喉咙痛，吞咽困难。",
+      "pinyin": "Wǒ hóulóng tòng, tūnyān kùnnán.",
+      "english": "My throat hurts and it's hard to swallow."
+    }
+  },
+  {
+    "id": "shoulder",
+    "chinese": "肩膀",
+    "pinyin": "jiānbǎng",
+    "english": "shoulder",
+    "type": "noun",
+    "hsk": 4,
+    "image": "shoulder.webp",
+    "example": {
+      "chinese": "我的右肩膀很酸。",
+      "pinyin": "Wǒ de yòu jiānbǎng hěn suān.",
+      "english": "My right shoulder is really sore."
+    }
+  },
+  {
+    "id": "arm",
+    "chinese": "胳膊",
+    "pinyin": "gēbo",
+    "english": "arm",
+    "type": "noun",
+    "hsk": 4,
+    "image": "arm.webp",
+    "example": {
+      "chinese": "我的胳膊被虫咬了。",
+      "pinyin": "Wǒ de gēbo bèi chóng yǎo le.",
+      "english": "My arm was bitten by an insect."
+    }
+  },
+  {
+    "id": "chest",
+    "chinese": "胸",
+    "pinyin": "xiōng",
+    "english": "chest",
+    "type": "noun",
+    "hsk": 4,
+    "image": "chest.webp",
+    "example": {
+      "chinese": "我胸口有点闷。",
+      "pinyin": "Wǒ xiōngkǒu yǒudiǎn mèn.",
+      "english": "I feel a tightness in my chest."
+    }
+  },
+  {
+    "id": "heart",
+    "chinese": "心脏",
+    "pinyin": "xīnzàng",
+    "english": "heart",
+    "type": "noun",
+    "hsk": 4,
+    "image": "heart.webp",
+    "example": {
+      "chinese": "我的心脏跳得很快。",
+      "pinyin": "Wǒ de xīnzàng tiào de hěn kuài.",
+      "english": "My heart is beating very fast."
+    }
+  },
+  {
+    "id": "waist",
+    "chinese": "腰",
+    "pinyin": "yāo",
+    "english": "lower back / waist",
+    "type": "noun",
+    "hsk": 4,
+    "image": "lower-back.webp",
+    "example": {
+      "chinese": "我腰痛，弯腰很困难。",
+      "pinyin": "Wǒ yāo tòng, wān yāo hěn kùnnán.",
+      "english": "My lower back hurts — it's hard to bend over."
+    }
+  },
+  {
+    "id": "skin",
+    "chinese": "皮肤",
+    "pinyin": "pífū",
+    "english": "skin",
+    "type": "noun",
+    "hsk": 4,
+    "image": "skin.webp",
+    "example": {
+      "chinese": "我的皮肤最近很干燥。",
+      "pinyin": "Wǒ de pífū zuìjìn hěn gānzào.",
+      "english": "My skin has been very dry lately."
+    }
+  },
+  {
+    "id": "bone",
+    "chinese": "骨头",
+    "pinyin": "gǔtou",
+    "english": "bone",
+    "type": "noun",
+    "hsk": 4,
+    "image": "bone.webp",
+    "example": {
+      "chinese": "医生说我的骨头没有骨折。",
+      "pinyin": "Yīshēng shuō wǒ de gǔtou méiyǒu gǔzhé.",
+      "english": "The doctor said my bone isn't fractured."
+    }
+  },
+  {
+    "id": "tongue",
+    "chinese": "舌头",
+    "pinyin": "shétou",
+    "english": "tongue",
+    "type": "noun",
+    "hsk": 4,
+    "image": "tongue.webp",
+    "example": {
+      "chinese": "我舌头烫到了。",
+      "pinyin": "Wǒ shétou tàng dào le.",
+      "english": "I burned my tongue."
+    }
+  },
+  {
+    "id": "knee",
+    "chinese": "膝盖",
+    "pinyin": "xīgài",
+    "english": "knee",
+    "type": "noun",
+    "hsk": 5,
+    "image": "knee.webp",
+    "example": {
+      "chinese": "跑步时我的膝盖受伤了。",
+      "pinyin": "Pǎobù shí wǒ de xīgài shòushāng le.",
+      "english": "I injured my knee while running."
+    }
+  },
+  {
+    "id": "muscle",
+    "chinese": "肌肉",
+    "pinyin": "jīròu",
+    "english": "muscle",
+    "type": "noun",
+    "hsk": 5,
+    "image": "muscle.webp",
+    "example": {
+      "chinese": "运动后肌肉酸痛是正常的。",
+      "pinyin": "Yùndòng hòu jīròu suāntòng shì zhèngcháng de.",
+      "english": "Muscle soreness after exercise is normal."
+    }
+  },
+  {
+    "id": "lung",
+    "chinese": "肺",
+    "pinyin": "fèi",
+    "english": "lung",
+    "type": "noun",
+    "hsk": 5,
+    "image": "lung.webp",
+    "example": {
+      "chinese": "抽烟对肺很不好。",
+      "pinyin": "Chōuyān duì fèi hěn bù hǎo.",
+      "english": "Smoking is very bad for your lungs."
+    }
+  },
+  {
+    "id": "liver",
+    "chinese": "肝",
+    "pinyin": "gān",
+    "english": "liver",
+    "type": "noun",
+    "hsk": 5,
+    "image": "liver.webp",
+    "example": {
+      "chinese": "喝太多酒会伤肝。",
+      "pinyin": "Hē tài duō jiǔ huì shāng gān.",
+      "english": "Drinking too much alcohol damages the liver."
+    }
+  },
+  {
+    "id": "brain",
+    "chinese": "大脑",
+    "pinyin": "dànǎo",
+    "english": "brain",
+    "type": "noun",
+    "hsk": 5,
+    "image": "brain.webp",
+    "example": {
+      "chinese": "多睡觉对大脑有好处。",
+      "pinyin": "Duō shuìjiào duì dànǎo yǒu hǎochù.",
+      "english": "Getting more sleep is good for the brain."
+    }
+  },
+  {
+    "id": "kidney",
+    "chinese": "肾",
+    "pinyin": "shèn",
+    "english": "kidney",
+    "type": "noun",
+    "hsk": 5,
+    "image": "kidney.webp",
+    "example": {
+      "chinese": "多喝水对肾好。",
+      "pinyin": "Duō hē shuǐ duì shèn hǎo.",
+      "english": "Drinking more water is good for the kidneys."
+    }
+  },
+  {
+    "id": "toe",
+    "chinese": "脚趾",
+    "pinyin": "jiǎozhǐ",
+    "english": "toe",
+    "type": "noun",
+    "hsk": 5,
+    "image": "toe.webp",
+    "example": {
+      "chinese": "我的大脚趾撞到了，好痛。",
+      "pinyin": "Wǒ de dà jiǎozhǐ zhuàng dào le, hǎo tòng.",
+      "english": "I stubbed my big toe — it really hurts."
+    }
+  },
+  {
+    "id": "blood",
+    "chinese": "血",
+    "pinyin": "xuè",
+    "english": "blood",
+    "type": "noun",
+    "hsk": 4,
+    "image": "blood.webp",
+    "example": {
+      "chinese": "伤口在流血，需要包扎。",
+      "pinyin": "Shāngkǒu zài liú xuè, xūyào bāozā.",
+      "english": "The wound is bleeding — it needs dressing."
+    }
+  }
+]

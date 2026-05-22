@@ -1,0 +1,156 @@
+[
+  {
+    "id": "where-is",
+    "chinese": "请问……在哪里？",
+    "pinyin": "Qǐngwèn……zài nǎlǐ?",
+    "english": "Excuse me, where is…?",
+    "tags": ["question", "essential", "asking-for-help"]
+  },
+  {
+    "id": "how-do-i-get-to",
+    "chinese": "请问怎么去……？",
+    "pinyin": "Qǐngwèn zěnme qù……?",
+    "english": "Excuse me, how do I get to…?",
+    "tags": ["question", "essential", "asking-for-help"]
+  },
+  {
+    "id": "im-lost",
+    "chinese": "我迷路了，能帮我吗？",
+    "pinyin": "Wǒ mílù le, néng bāng wǒ ma?",
+    "english": "I'm lost — can you help me?",
+    "tags": ["problem", "asking-for-help"]
+  },
+  {
+    "id": "is-it-far",
+    "chinese": "离这里远吗？",
+    "pinyin": "Lí zhèlǐ yuǎn ma?",
+    "english": "Is it far from here?",
+    "tags": ["question", "distance"]
+  },
+  {
+    "id": "how-long-to-walk",
+    "chinese": "走路要多久？",
+    "pinyin": "Zǒulù yào duōjiǔ?",
+    "english": "How long does it take to walk?",
+    "tags": ["question", "distance", "timing"]
+  },
+  {
+    "id": "can-i-walk-there",
+    "chinese": "走路能去吗？",
+    "pinyin": "Zǒulù néng qù ma?",
+    "english": "Can I walk there?",
+    "tags": ["question", "distance"]
+  },
+  {
+    "id": "turn-left-at-lights",
+    "chinese": "在红绿灯那里左转。",
+    "pinyin": "Zài hónglǜdēng nàlǐ zuǒ zhuǎn.",
+    "english": "Turn left at the traffic light.",
+    "tags": ["giving-directions", "landmark"]
+  },
+  {
+    "id": "turn-right-at-intersection",
+    "chinese": "到路口右转。",
+    "pinyin": "Dào lùkǒu yòu zhuǎn.",
+    "english": "Turn right at the intersection.",
+    "tags": ["giving-directions", "landmark"]
+  },
+  {
+    "id": "go-straight-then-turn",
+    "chinese": "先直走，然后左转。",
+    "pinyin": "Xiān zhí zǒu, ránhòu zuǒ zhuǎn.",
+    "english": "Go straight first, then turn left.",
+    "tags": ["giving-directions", "sequence"]
+  },
+  {
+    "id": "walk-200-metres",
+    "chinese": "沿着这条路走两百米。",
+    "pinyin": "Yánzhe zhè tiáo lù zǒu liǎngbǎi mǐ.",
+    "english": "Follow this road for 200 metres.",
+    "tags": ["giving-directions", "distance"]
+  },
+  {
+    "id": "its-on-your-left",
+    "chinese": "就在你左边。",
+    "pinyin": "Jiù zài nǐ zuǒ biān.",
+    "english": "It's on your left.",
+    "tags": ["giving-directions", "arrival"]
+  },
+  {
+    "id": "its-on-your-right",
+    "chinese": "就在你右边。",
+    "pinyin": "Jiù zài nǐ yòu biān.",
+    "english": "It's on your right.",
+    "tags": ["giving-directions", "arrival"]
+  },
+  {
+    "id": "opposite-the-bank",
+    "chinese": "就在银行对面。",
+    "pinyin": "Jiù zài yínháng duìmiàn.",
+    "english": "It's right opposite the bank.",
+    "tags": ["giving-directions", "landmark"]
+  },
+  {
+    "id": "next-to-the-supermarket",
+    "chinese": "就在超市旁边。",
+    "pinyin": "Jiù zài chāoshì pángbiān.",
+    "english": "It's right next to the supermarket.",
+    "tags": ["giving-directions", "landmark"]
+  },
+  {
+    "id": "around-the-corner",
+    "chinese": "转过拐角就是了。",
+    "pinyin": "Zhuǎnguò guǎijiǎo jiù shì le.",
+    "english": "It's just around the corner.",
+    "tags": ["giving-directions", "close"]
+  },
+  {
+    "id": "after-the-bridge",
+    "chinese": "过了桥就到了。",
+    "pinyin": "Guò le qiáo jiù dào le.",
+    "english": "Once you cross the bridge you're there.",
+    "tags": ["giving-directions", "landmark"]
+  },
+  {
+    "id": "point-on-map",
+    "chinese": "你可以在地图上给我指一下吗？",
+    "pinyin": "Nǐ kěyǐ zài dìtú shàng gěi wǒ zhǐ yīxià ma?",
+    "english": "Could you point it out on the map for me?",
+    "tags": ["request", "map"]
+  },
+  {
+    "id": "is-there-subway-nearby",
+    "chinese": "附近有地铁站吗？",
+    "pinyin": "Fùjìn yǒu dìtiě zhàn ma?",
+    "english": "Is there a subway station nearby?",
+    "tags": ["question", "transport"]
+  },
+  {
+    "id": "wrong-way",
+    "chinese": "你走反了。",
+    "pinyin": "Nǐ zǒu fǎn le.",
+    "english": "You're going the wrong way.",
+    "tags": ["giving-directions", "correction"]
+  },
+  {
+    "id": "i-dont-know-sorry",
+    "chinese": "对不起，我也不清楚。",
+    "pinyin": "Duìbuqǐ, wǒ yě bù qīngchǔ.",
+    "english": "Sorry, I'm not sure either.",
+    "tags": ["response", "apologetic"]
+  },
+  {
+    "id": "use-navigation-app",
+    "chinese": "你可以用手机导航。",
+    "pinyin": "Nǐ kěyǐ yòng shǒujī dǎoháng.",
+    "english": "You can use your phone's GPS.",
+    "tags": ["suggestion", "tech"]
+  },
+  {
+    "id": "follow-me",
+    "chinese": "跟我来，我带你去。",
+    "pinyin": "Gēn wǒ lái, wǒ dài nǐ qù.",
+    "english": "Follow me — I'll take you there.",
+    "tags": ["helpful", "leading"]
+  }
+]

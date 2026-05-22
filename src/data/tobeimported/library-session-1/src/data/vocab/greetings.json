@@ -1,0 +1,380 @@
+[
+  {
+    "id": "hello",
+    "chinese": "你好",
+    "pinyin": "nǐ hǎo",
+    "english": "hello",
+    "type": "phrase",
+    "hsk": 1,
+    "image": "hello-wave.webp",
+    "example": {
+      "chinese": "你好！很高兴认识你。",
+      "pinyin": "Nǐ hǎo! Hěn gāoxìng rènshi nǐ.",
+      "english": "Hello! Nice to meet you."
+    }
+  },
+  {
+    "id": "goodbye",
+    "chinese": "再见",
+    "pinyin": "zàijiàn",
+    "english": "goodbye",
+    "type": "phrase",
+    "hsk": 1,
+    "image": "goodbye.webp",
+    "example": {
+      "chinese": "再见！明天见。",
+      "pinyin": "Zàijiàn! Míngtiān jiàn.",
+      "english": "Goodbye! See you tomorrow."
+    }
+  },
+  {
+    "id": "thank-you",
+    "chinese": "谢谢",
+    "pinyin": "xièxie",
+    "english": "thank you",
+    "type": "phrase",
+    "hsk": 1,
+    "image": "thank-you.webp",
+    "example": {
+      "chinese": "非常谢谢你的帮助。",
+      "pinyin": "Fēicháng xièxie nǐ de bāngzhù.",
+      "english": "Thank you very much for your help."
+    }
+  },
+  {
+    "id": "youre-welcome",
+    "chinese": "不客气",
+    "pinyin": "bù kèqi",
+    "english": "you're welcome",
+    "type": "phrase",
+    "hsk": 1,
+    "image": "youre-welcome.webp",
+    "example": {
+      "chinese": "——谢谢！——不客气。",
+      "pinyin": "——Xièxie! ——Bù kèqi.",
+      "english": "——Thank you! ——You're welcome."
+    }
+  },
+  {
+    "id": "sorry",
+    "chinese": "对不起",
+    "pinyin": "duìbuqǐ",
+    "english": "sorry / I'm sorry",
+    "type": "phrase",
+    "hsk": 1,
+    "image": "sorry.webp",
+    "example": {
+      "chinese": "对不起，我来晚了。",
+      "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+      "english": "Sorry, I'm late."
+    }
+  },
+  {
+    "id": "no-problem",
+    "chinese": "没关系",
+    "pinyin": "méi guānxi",
+    "english": "it doesn't matter / no problem",
+    "type": "phrase",
+    "hsk": 1,
+    "image": "no-problem.webp",
+    "example": {
+      "chinese": "——对不起！——没关系。",
+      "pinyin": "——Duìbuqǐ! ——Méi guānxi.",
+      "english": "——Sorry! ——No problem."
+    }
+  },
+  {
+    "id": "yes",
+    "chinese": "是的",
+    "pinyin": "shì de",
+    "english": "yes / that's right",
+    "type": "phrase",
+    "hsk": 1,
+    "image": "yes-nod.webp",
+    "example": {
+      "chinese": "是的，我是澳大利亚人。",
+      "pinyin": "Shì de, wǒ shì Àodàlìyà rén.",
+      "english": "Yes, I'm Australian."
+    }
+  },
+  {
+    "id": "no",
+    "chinese": "不是",
+    "pinyin": "bú shì",
+    "english": "no / it's not",
+    "type": "phrase",
+    "hsk": 1,
+    "image": "no-shake.webp",
+    "example": {
+      "chinese": "不是，我不是老师。",
+      "pinyin": "Bú shì, wǒ bú shì lǎoshī.",
+      "english": "No, I'm not a teacher."
+    }
+  },
+  {
+    "id": "i-dont-understand",
+    "chinese": "我不明白",
+    "pinyin": "wǒ bù míngbai",
+    "english": "I don't understand",
+    "type": "phrase",
+    "hsk": 2,
+    "image": "confused.webp",
+    "example": {
+      "chinese": "对不起，我不明白你说的。",
+      "pinyin": "Duìbuqǐ, wǒ bù míngbai nǐ shuō de.",
+      "english": "Sorry, I don't understand what you're saying."
+    }
+  },
+  {
+    "id": "please-repeat",
+    "chinese": "请再说一遍",
+    "pinyin": "qǐng zài shuō yī biàn",
+    "english": "please say it again",
+    "type": "phrase",
+    "hsk": 2,
+    "image": "repeat.webp",
+    "example": {
+      "chinese": "请再说一遍，慢一点。",
+      "pinyin": "Qǐng zài shuō yī biàn, màn yīdiǎn.",
+      "english": "Please say it again, a little slower."
+    }
+  },
+  {
+    "id": "speak-slowly",
+    "chinese": "请说慢一点",
+    "pinyin": "qǐng shuō màn yīdiǎn",
+    "english": "please speak more slowly",
+    "type": "phrase",
+    "hsk": 2,
+    "image": "slow-down.webp",
+    "example": {
+      "chinese": "我的中文不太好，请说慢一点。",
+      "pinyin": "Wǒ de Zhōngwén bù tài hǎo, qǐng shuō màn yīdiǎn.",
+      "english": "My Chinese isn't great — please speak more slowly."
+    }
+  },
+  {
+    "id": "whats-your-name",
+    "chinese": "你叫什么名字？",
+    "pinyin": "nǐ jiào shénme míngzi?",
+    "english": "What's your name?",
+    "type": "phrase",
+    "hsk": 2,
+    "image": "name-tag.webp",
+    "example": {
+      "chinese": "请问，你叫什么名字？",
+      "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+      "english": "Excuse me, what's your name?"
+    }
+  },
+  {
+    "id": "my-name-is",
+    "chinese": "我叫……",
+    "pinyin": "wǒ jiào……",
+    "english": "my name is…",
+    "type": "phrase",
+    "hsk": 2,
+    "image": "introduce-self.webp",
+    "example": {
+      "chinese": "我叫大卫，你呢？",
+      "pinyin": "Wǒ jiào Dàwèi, nǐ ne?",
+      "english": "My name is David, and yours?"
+    }
+  },
+  {
+    "id": "nice-to-meet-you",
+    "chinese": "很高兴认识你",
+    "pinyin": "hěn gāoxìng rènshi nǐ",
+    "english": "nice to meet you",
+    "type": "phrase",
+    "hsk": 2,
+    "image": "handshake.webp",
+    "example": {
+      "chinese": "很高兴认识你，我是新来的。",
+      "pinyin": "Hěn gāoxìng rènshi nǐ, wǒ shì xīn lái de.",
+      "english": "Nice to meet you — I'm new here."
+    }
+  },
+  {
+    "id": "how-are-you",
+    "chinese": "你好吗？",
+    "pinyin": "nǐ hǎo ma?",
+    "english": "how are you?",
+    "type": "phrase",
+    "hsk": 2,
+    "image": "how-are-you.webp",
+    "example": {
+      "chinese": "你好吗？最近怎么样？",
+      "pinyin": "Nǐ hǎo ma? Zuìjìn zěnmeyàng?",
+      "english": "How are you? How have things been lately?"
+    }
+  },
+  {
+    "id": "im-fine",
+    "chinese": "我很好",
+    "pinyin": "wǒ hěn hǎo",
+    "english": "I'm fine / I'm well",
+    "type": "phrase",
+    "hsk": 2,
+    "image": "thumbs-up.webp",
+    "example": {
+      "chinese": "我很好，谢谢你。你呢？",
+      "pinyin": "Wǒ hěn hǎo, xièxie nǐ. Nǐ ne?",
+      "english": "I'm fine, thanks. And you?"
+    }
+  },
+  {
+    "id": "where-are-you-from",
+    "chinese": "你是哪里人？",
+    "pinyin": "nǐ shì nǎlǐ rén?",
+    "english": "where are you from?",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "globe.webp",
+    "example": {
+      "chinese": "你是哪里人？澳大利亚的？",
+      "pinyin": "Nǐ shì nǎlǐ rén? Àodàlìyà de?",
+      "english": "Where are you from? Australia?"
+    }
+  },
+  {
+    "id": "im-from",
+    "chinese": "我是……人",
+    "pinyin": "wǒ shì……rén",
+    "english": "I'm from… / I'm …",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "flag.webp",
+    "example": {
+      "chinese": "我是澳大利亚人。",
+      "pinyin": "Wǒ shì Àodàlìyà rén.",
+      "english": "I'm Australian."
+    }
+  },
+  {
+    "id": "do-you-speak-english",
+    "chinese": "你会说英语吗？",
+    "pinyin": "nǐ huì shuō Yīngyǔ ma?",
+    "english": "do you speak English?",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "languages.webp",
+    "example": {
+      "chinese": "你会说英语吗？我的中文不好。",
+      "pinyin": "Nǐ huì shuō Yīngyǔ ma? Wǒ de Zhōngwén bù hǎo.",
+      "english": "Do you speak English? My Chinese isn't good."
+    }
+  },
+  {
+    "id": "my-chinese-not-good",
+    "chinese": "我的中文不太好",
+    "pinyin": "wǒ de Zhōngwén bù tài hǎo",
+    "english": "my Chinese isn't very good",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "studying.webp",
+    "example": {
+      "chinese": "我的中文不太好，请多包涵。",
+      "pinyin": "Wǒ de Zhōngwén bù tài hǎo, qǐng duō bāohán.",
+      "english": "My Chinese isn't very good — please bear with me."
+    }
+  },
+  {
+    "id": "im-learning-chinese",
+    "chinese": "我在学中文",
+    "pinyin": "wǒ zài xué Zhōngwén",
+    "english": "I'm learning Chinese",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "learning.webp",
+    "example": {
+      "chinese": "我在学中文，学了半年了。",
+      "pinyin": "Wǒ zài xué Zhōngwén, xué le bàn nián le.",
+      "english": "I'm learning Chinese — I've been studying for half a year."
+    }
+  },
+  {
+    "id": "your-chinese-is-great",
+    "chinese": "你的中文很好！",
+    "pinyin": "nǐ de Zhōngwén hěn hǎo!",
+    "english": "your Chinese is really good!",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "compliment.webp",
+    "example": {
+      "chinese": "哇，你的中文很好！",
+      "pinyin": "Wā, nǐ de Zhōngwén hěn hǎo!",
+      "english": "Wow, your Chinese is really good!"
+    }
+  },
+  {
+    "id": "how-old-are-you",
+    "chinese": "你多大了？",
+    "pinyin": "nǐ duō dà le?",
+    "english": "how old are you?",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "birthday-cake.webp",
+    "example": {
+      "chinese": "请问你多大了？",
+      "pinyin": "Qǐngwèn nǐ duō dà le?",
+      "english": "May I ask how old you are?"
+    }
+  },
+  {
+    "id": "long-time-no-see",
+    "chinese": "好久不见！",
+    "pinyin": "hǎojiǔ bú jiàn!",
+    "english": "long time no see!",
+    "type": "phrase",
+    "hsk": 4,
+    "image": "reunion.webp",
+    "example": {
+      "chinese": "好久不见！你最近怎么样？",
+      "pinyin": "Hǎojiǔ bú jiàn! Nǐ zuìjìn zěnmeyàng?",
+      "english": "Long time no see! How have you been lately?"
+    }
+  },
+  {
+    "id": "excuse-me-formal",
+    "chinese": "请问",
+    "pinyin": "qǐngwèn",
+    "english": "excuse me / may I ask",
+    "type": "phrase",
+    "hsk": 4,
+    "image": "excuse-me.webp",
+    "example": {
+      "chinese": "请问，附近有地铁站吗？",
+      "pinyin": "Qǐngwèn, fùjìn yǒu dìtiě zhàn ma?",
+      "english": "Excuse me, is there a subway station nearby?"
+    }
+  },
+  {
+    "id": "take-care",
+    "chinese": "保重",
+    "pinyin": "bǎozhòng",
+    "english": "take care",
+    "type": "phrase",
+    "hsk": 5,
+    "image": "take-care.webp",
+    "example": {
+      "chinese": "一路顺风，保重！",
+      "pinyin": "Yīlù shùnfēng, bǎozhòng!",
+      "english": "Have a safe trip, take care!"
+    }
+  },
+  {
+    "id": "see-you-later",
+    "chinese": "回头见",
+    "pinyin": "huítóu jiàn",
+    "english": "see you later",
+    "type": "phrase",
+    "hsk": 4,
+    "image": "see-you-later.webp",
+    "example": {
+      "chinese": "我先走了，回头见！",
+      "pinyin": "Wǒ xiān zǒu le, huítóu jiàn!",
+      "english": "I'm heading off — see you later!"
+    }
+  }
+]

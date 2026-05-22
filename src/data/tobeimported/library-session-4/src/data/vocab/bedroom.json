@@ -1,0 +1,380 @@
+[
+  {
+    "id": "sleep",
+    "chinese": "睡觉",
+    "pinyin": "shuìjiào",
+    "english": "to sleep",
+    "type": "verb",
+    "hsk": 1,
+    "image": "sleeping.webp",
+    "example": {
+      "chinese": "我要去睡觉了。",
+      "pinyin": "Wǒ yào qù shuìjiào le.",
+      "english": "I'm going to sleep."
+    }
+  },
+  {
+    "id": "tired",
+    "chinese": "累",
+    "pinyin": "lèi",
+    "english": "tired",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "tired.webp",
+    "example": {
+      "chinese": "今天太累了，早点睡吧。",
+      "pinyin": "Jīntiān tài lèi le, zǎodiǎn shuì ba.",
+      "english": "I'm so tired today — let's sleep early."
+    }
+  },
+  {
+    "id": "wake-up",
+    "chinese": "起床",
+    "pinyin": "qǐ chuáng",
+    "english": "to get up / to wake up",
+    "type": "verb",
+    "hsk": 2,
+    "image": "waking-up.webp",
+    "example": {
+      "chinese": "你几点起床？",
+      "pinyin": "Nǐ jǐ diǎn qǐ chuáng?",
+      "english": "What time do you get up?"
+    }
+  },
+  {
+    "id": "bed",
+    "chinese": "床",
+    "pinyin": "chuáng",
+    "english": "bed",
+    "type": "noun",
+    "hsk": 2,
+    "image": "bed.webp",
+    "example": {
+      "chinese": "这张床很舒服。",
+      "pinyin": "Zhè zhāng chuáng hěn shūfu.",
+      "english": "This bed is very comfortable."
+    }
+  },
+  {
+    "id": "phone",
+    "chinese": "手机",
+    "pinyin": "shǒujī",
+    "english": "mobile phone",
+    "type": "noun",
+    "hsk": 2,
+    "image": "mobile-phone.webp",
+    "example": {
+      "chinese": "睡前不要玩手机。",
+      "pinyin": "Shuì qián búyào wán shǒujī.",
+      "english": "Don't use your phone before sleeping."
+    }
+  },
+  {
+    "id": "pillow",
+    "chinese": "枕头",
+    "pinyin": "zhěntou",
+    "english": "pillow",
+    "type": "noun",
+    "hsk": 3,
+    "image": "pillow.webp",
+    "example": {
+      "chinese": "我喜欢睡软枕头。",
+      "pinyin": "Wǒ xǐhuān shuì ruǎn zhěntou.",
+      "english": "I like sleeping on a soft pillow."
+    }
+  },
+  {
+    "id": "quilt",
+    "chinese": "被子",
+    "pinyin": "bèizi",
+    "english": "quilt / duvet",
+    "type": "noun",
+    "hsk": 3,
+    "image": "quilt.webp",
+    "example": {
+      "chinese": "冬天要盖厚被子。",
+      "pinyin": "Dōngtiān yào gài hòu bèizi.",
+      "english": "You need a thick quilt in winter."
+    }
+  },
+  {
+    "id": "alarm-clock",
+    "chinese": "闹钟",
+    "pinyin": "nàozhōng",
+    "english": "alarm clock",
+    "type": "noun",
+    "hsk": 3,
+    "image": "alarm-clock.webp",
+    "example": {
+      "chinese": "闹钟定好了吗？",
+      "pinyin": "Nàozhōng dìng hǎo le ma?",
+      "english": "Have you set the alarm?"
+    }
+  },
+  {
+    "id": "sleepy",
+    "chinese": "困",
+    "pinyin": "kùn",
+    "english": "sleepy / drowsy",
+    "type": "adjective",
+    "hsk": 3,
+    "image": "sleepy.webp",
+    "example": {
+      "chinese": "我好困，快撑不住了。",
+      "pinyin": "Wǒ hǎo kùn, kuài chēng bú zhù le.",
+      "english": "I'm so sleepy — I can barely keep my eyes open."
+    }
+  },
+  {
+    "id": "turn-off-light",
+    "chinese": "关灯",
+    "pinyin": "guān dēng",
+    "english": "to turn off the light",
+    "type": "verb",
+    "hsk": 3,
+    "image": "turn-off-light.webp",
+    "example": {
+      "chinese": "睡觉前把灯关掉。",
+      "pinyin": "Shuìjiào qián bǎ dēng guān diào.",
+      "english": "Turn off the light before sleeping."
+    }
+  },
+  {
+    "id": "turn-on-light",
+    "chinese": "开灯",
+    "pinyin": "kāi dēng",
+    "english": "to turn on the light",
+    "type": "verb",
+    "hsk": 3,
+    "image": "turn-on-light.webp",
+    "example": {
+      "chinese": "太暗了，开灯吧。",
+      "pinyin": "Tài àn le, kāi dēng ba.",
+      "english": "It's too dark — turn on the light."
+    }
+  },
+  {
+    "id": "wardrobe",
+    "chinese": "衣柜",
+    "pinyin": "yīguì",
+    "english": "wardrobe / closet",
+    "type": "noun",
+    "hsk": 4,
+    "image": "wardrobe.webp",
+    "example": {
+      "chinese": "衣服挂在衣柜里。",
+      "pinyin": "Yīfu guà zài yīguì lǐ.",
+      "english": "The clothes are hanging in the wardrobe."
+    }
+  },
+  {
+    "id": "bedsheet",
+    "chinese": "床单",
+    "pinyin": "chuángdān",
+    "english": "bedsheet",
+    "type": "noun",
+    "hsk": 4,
+    "image": "bedsheet.webp",
+    "example": {
+      "chinese": "床单该换了。",
+      "pinyin": "Chuángdān gāi huàn le.",
+      "english": "The bedsheet needs changing."
+    }
+  },
+  {
+    "id": "bedside-lamp",
+    "chinese": "台灯",
+    "pinyin": "táidēng",
+    "english": "bedside lamp",
+    "type": "noun",
+    "hsk": 4,
+    "image": "bedside-lamp.webp",
+    "example": {
+      "chinese": "看书时开台灯就够了。",
+      "pinyin": "Kàn shū shí kāi táidēng jiù gòu le.",
+      "english": "The bedside lamp is enough when reading."
+    }
+  },
+  {
+    "id": "curtains",
+    "chinese": "窗帘",
+    "pinyin": "chuānglián",
+    "english": "curtains",
+    "type": "noun",
+    "hsk": 4,
+    "image": "curtains.webp",
+    "example": {
+      "chinese": "把窗帘拉上，外面太亮了。",
+      "pinyin": "Bǎ chuānglián lā shàng, wàimiàn tài liàng le.",
+      "english": "Close the curtains — it's too bright outside."
+    }
+  },
+  {
+    "id": "drawer",
+    "chinese": "抽屉",
+    "pinyin": "chōuti",
+    "english": "drawer",
+    "type": "noun",
+    "hsk": 4,
+    "image": "drawer.webp",
+    "example": {
+      "chinese": "充电线放在抽屉里。",
+      "pinyin": "Chōngdiàn xiàn fàng zài chōuti lǐ.",
+      "english": "The charging cable is in the drawer."
+    }
+  },
+  {
+    "id": "slippers",
+    "chinese": "拖鞋",
+    "pinyin": "tuōxié",
+    "english": "slippers",
+    "type": "noun",
+    "hsk": 4,
+    "image": "slippers.webp",
+    "example": {
+      "chinese": "进门换拖鞋。",
+      "pinyin": "Jìn mén huàn tuōxié.",
+      "english": "Change into slippers when you come in."
+    }
+  },
+  {
+    "id": "pyjamas",
+    "chinese": "睡衣",
+    "pinyin": "shuìyī",
+    "english": "pyjamas",
+    "type": "noun",
+    "hsk": 4,
+    "image": "pyjamas.webp",
+    "example": {
+      "chinese": "换上睡衣准备睡觉。",
+      "pinyin": "Huàn shàng shuìyī zhǔnbèi shuìjiào.",
+      "english": "Put on pyjamas and get ready for bed."
+    }
+  },
+  {
+    "id": "nap",
+    "chinese": "午睡",
+    "pinyin": "wǔshuì",
+    "english": "afternoon nap",
+    "type": "noun",
+    "hsk": 4,
+    "image": "napping.webp",
+    "example": {
+      "chinese": "中午睡个午觉，下午更有精神。",
+      "pinyin": "Zhōngwǔ shuì gè wǔjiào, xiàwǔ gèng yǒu jīngshén.",
+      "english": "An afternoon nap makes you more energetic in the afternoon."
+    }
+  },
+  {
+    "id": "dream",
+    "chinese": "做梦",
+    "pinyin": "zuò mèng",
+    "english": "to dream",
+    "type": "verb",
+    "hsk": 4,
+    "image": "dreaming.webp",
+    "example": {
+      "chinese": "昨晚我做了一个很奇怪的梦。",
+      "pinyin": "Zuó wǎn wǒ zuò le yī gè hěn qíguài de mèng.",
+      "english": "Last night I had a very strange dream."
+    }
+  },
+  {
+    "id": "charger",
+    "chinese": "充电器",
+    "pinyin": "chōngdiànqì",
+    "english": "charger",
+    "type": "noun",
+    "hsk": 5,
+    "image": "phone-charger.webp",
+    "example": {
+      "chinese": "手机快没电了，充电器在哪里？",
+      "pinyin": "Shǒujī kuài méi diàn le, chōngdiànqì zài nǎlǐ?",
+      "english": "My phone is almost dead — where's the charger?"
+    }
+  },
+  {
+    "id": "hanger",
+    "chinese": "衣架",
+    "pinyin": "yījià",
+    "english": "clothes hanger",
+    "type": "noun",
+    "hsk": 5,
+    "image": "clothes-hanger.webp",
+    "example": {
+      "chinese": "把衬衫挂在衣架上。",
+      "pinyin": "Bǎ chènshān guà zài yījià shàng.",
+      "english": "Hang the shirt on the hanger."
+    }
+  },
+  {
+    "id": "make-the-bed",
+    "chinese": "铺床",
+    "pinyin": "pū chuáng",
+    "english": "to make the bed",
+    "type": "verb",
+    "hsk": 5,
+    "image": "making-bed.webp",
+    "example": {
+      "chinese": "起床后记得铺床。",
+      "pinyin": "Qǐ chuáng hòu jìdé pū chuáng.",
+      "english": "Remember to make the bed after getting up."
+    }
+  },
+  {
+    "id": "snore",
+    "chinese": "打呼噜",
+    "pinyin": "dǎ hūlu",
+    "english": "to snore",
+    "type": "verb",
+    "hsk": 6,
+    "image": "snoring.webp",
+    "example": {
+      "chinese": "你昨晚打呼噜，吵到我了。",
+      "pinyin": "Nǐ zuó wǎn dǎ hūlu, chǎo dào wǒ le.",
+      "english": "You were snoring last night and kept me awake."
+    }
+  },
+  {
+    "id": "nightstand",
+    "chinese": "床头柜",
+    "pinyin": "chuángtóuguì",
+    "english": "bedside table / nightstand",
+    "type": "noun",
+    "hsk": 6,
+    "image": "nightstand.webp",
+    "example": {
+      "chinese": "水杯放在床头柜上。",
+      "pinyin": "Shuǐ bēi fàng zài chuángtóuguì shàng.",
+      "english": "Put the water glass on the bedside table."
+    }
+  },
+  {
+    "id": "insomnia",
+    "chinese": "失眠",
+    "pinyin": "shīmián",
+    "english": "insomnia / can't sleep",
+    "type": "noun",
+    "hsk": 6,
+    "image": "insomnia.webp",
+    "example": {
+      "chinese": "最近压力大，有点失眠。",
+      "pinyin": "Zuìjìn yālì dà, yǒudiǎn shīmián.",
+      "english": "I've been stressed lately and having trouble sleeping."
+    }
+  },
+  {
+    "id": "oversleep",
+    "chinese": "睡过头",
+    "pinyin": "shuì guò tóu",
+    "english": "to oversleep",
+    "type": "verb",
+    "hsk": 5,
+    "image": "oversleeping.webp",
+    "example": {
+      "chinese": "完了，我睡过头了！",
+      "pinyin": "Wán le, wǒ shuì guò tóu le!",
+      "english": "Oh no — I overslept!"
+    }
+  }
+]

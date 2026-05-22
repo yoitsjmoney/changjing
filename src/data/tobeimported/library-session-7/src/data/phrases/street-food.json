@@ -1,0 +1,204 @@
+[
+  {
+    "id": "how-much-skewer",
+    "chinese": "这个串儿多少钱？",
+    "pinyin": "Zhège chuànr duōshǎo qián?",
+    "english": "How much is this skewer?",
+    "tags": [
+      "street-food",
+      "price"
+    ]
+  },
+  {
+    "id": "not-too-spicy",
+    "chinese": "不要太辣。",
+    "pinyin": "Bú yào tài là.",
+    "english": "Not too spicy.",
+    "tags": [
+      "street-food",
+      "preference"
+    ]
+  },
+  {
+    "id": "extra-chili",
+    "chinese": "多放一点辣椒。",
+    "pinyin": "Duō fàng yìdiǎn làjiāo.",
+    "english": "Add a little extra chili.",
+    "tags": [
+      "street-food",
+      "preference"
+    ]
+  },
+  {
+    "id": "no-cilantro",
+    "chinese": "不要香菜。",
+    "pinyin": "Bú yào xiāngcài.",
+    "english": "No coriander/cilantro.",
+    "tags": [
+      "street-food",
+      "preference",
+      "china"
+    ]
+  },
+  {
+    "id": "one-jianbing",
+    "chinese": "我要一个煎饼。",
+    "pinyin": "Wǒ yào yí ge jiānbing.",
+    "english": "I would like one jianbing.",
+    "tags": [
+      "street-food",
+      "ordering"
+    ]
+  },
+  {
+    "id": "takeaway-bag",
+    "chinese": "可以给我一个袋子吗？",
+    "pinyin": "Kěyǐ gěi wǒ yí ge dàizi ma?",
+    "english": "Can you give me a bag?",
+    "tags": [
+      "street-food",
+      "service"
+    ]
+  },
+  {
+    "id": "napkins-please",
+    "chinese": "请给我一些纸巾。",
+    "pinyin": "Qǐng gěi wǒ yìxiē zhǐjīn.",
+    "english": "Please give me some napkins.",
+    "tags": [
+      "street-food",
+      "service"
+    ]
+  },
+  {
+    "id": "fresh-made",
+    "chinese": "这是现做的吗？",
+    "pinyin": "Zhè shì xiàn zuò de ma?",
+    "english": "Is this made fresh?",
+    "tags": [
+      "street-food",
+      "question"
+    ]
+  },
+  {
+    "id": "what-is-this",
+    "chinese": "这是什么小吃？",
+    "pinyin": "Zhè shì shénme xiǎochī?",
+    "english": "What kind of snack is this?",
+    "tags": [
+      "street-food",
+      "question"
+    ]
+  },
+  {
+    "id": "try-local-snack",
+    "chinese": "我想尝尝当地小吃。",
+    "pinyin": "Wǒ xiǎng chángchang dāngdì xiǎochī.",
+    "english": "I want to try local street food.",
+    "tags": [
+      "street-food",
+      "travel"
+    ]
+  },
+  {
+    "id": "smells-good",
+    "chinese": "这个闻起来很香。",
+    "pinyin": "Zhège wén qǐlái hěn xiāng.",
+    "english": "This smells really good.",
+    "tags": [
+      "street-food",
+      "reaction"
+    ]
+  },
+  {
+    "id": "too-oily",
+    "chinese": "这个有点太油了。",
+    "pinyin": "Zhège yǒudiǎn tài yóu le.",
+    "english": "This is a bit too oily.",
+    "tags": [
+      "street-food",
+      "feedback"
+    ]
+  },
+  {
+    "id": "is-it-vegetarian",
+    "chinese": "这个是素的吗？",
+    "pinyin": "Zhège shì sù de ma?",
+    "english": "Is this vegetarian?",
+    "tags": [
+      "street-food",
+      "diet"
+    ]
+  },
+  {
+    "id": "pay-code",
+    "chinese": "我扫你的码付款。",
+    "pinyin": "Wǒ sǎo nǐ de mǎ fùkuǎn.",
+    "english": "I will scan your code to pay.",
+    "tags": [
+      "street-food",
+      "payment",
+      "china"
+    ]
+  },
+  {
+    "id": "line-long",
+    "chinese": "这个摊位排队的人很多。",
+    "pinyin": "Zhège tānwèi páiduì de rén hěn duō.",
+    "english": "There are many people lining up at this stall.",
+    "tags": [
+      "street-food",
+      "observation"
+    ]
+  },
+  {
+    "id": "eat-here",
+    "chinese": "我们在这里吃吧。",
+    "pinyin": "Wǒmen zài zhèlǐ chī ba.",
+    "english": "Let’s eat here.",
+    "tags": [
+      "street-food",
+      "suggestion"
+    ]
+  },
+  {
+    "id": "careful-hot",
+    "chinese": "小心，很烫。",
+    "pinyin": "Xiǎoxīn, hěn tàng.",
+    "english": "Careful, it is very hot.",
+    "tags": [
+      "street-food",
+      "warning"
+    ]
+  },
+  {
+    "id": "two-bowls-noodles",
+    "chinese": "请来两碗面条。",
+    "pinyin": "Qǐng lái liǎng wǎn miàntiáo.",
+    "english": "Two bowls of noodles, please.",
+    "tags": [
+      "street-food",
+      "ordering"
+    ]
+  },
+  {
+    "id": "cash-ok",
+    "chinese": "可以用现金吗？",
+    "pinyin": "Kěyǐ yòng xiànjīn ma?",
+    "english": "Can I use cash?",
+    "tags": [
+      "street-food",
+      "payment"
+    ]
+  },
+  {
+    "id": "night-market-busy",
+    "chinese": "夜市晚上特别热闹。",
+    "pinyin": "Yèshì wǎnshang tèbié rènao.",
+    "english": "The night market is especially lively at night.",
+    "tags": [
+      "street-food",
+      "culture"
+    ]
+  }
+]

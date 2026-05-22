@@ -1,0 +1,207 @@
+[
+  {
+    "id": "which-line-to",
+    "chinese": "去……要坐几号线？",
+    "pinyin": "Qù……yào zuò jǐ hào xiàn?",
+    "english": "Which line do I take to get to…?",
+    "tags": [
+      "question",
+      "navigation",
+      "essential"
+    ]
+  },
+  {
+    "id": "does-this-go-to",
+    "chinese": "这趟车去……吗？",
+    "pinyin": "Zhè tàng chē qù……ma?",
+    "english": "Does this train go to…?",
+    "tags": [
+      "question",
+      "navigation",
+      "essential"
+    ]
+  },
+  {
+    "id": "how-many-stops",
+    "chinese": "还有几站？",
+    "pinyin": "Hái yǒu jǐ zhàn?",
+    "english": "How many more stops?",
+    "tags": [
+      "question",
+      "navigation"
+    ]
+  },
+  {
+    "id": "where-do-i-transfer",
+    "chinese": "在哪里换乘？",
+    "pinyin": "Zài nǎlǐ huànchéng?",
+    "english": "Where do I transfer?",
+    "tags": [
+      "question",
+      "navigation"
+    ]
+  },
+  {
+    "id": "transfer-to-line-2",
+    "chinese": "在哪里换乘二号线？",
+    "pinyin": "Zài nǎlǐ huànchéng èr hào xiàn?",
+    "english": "Where do I transfer to Line 2?",
+    "tags": [
+      "question",
+      "navigation"
+    ]
+  },
+  {
+    "id": "which-exit",
+    "chinese": "从哪个出口出去？",
+    "pinyin": "Cóng nǎge chūkǒu chū qù?",
+    "english": "Which exit should I use?",
+    "tags": [
+      "question",
+      "navigation"
+    ]
+  },
+  {
+    "id": "is-seat-taken",
+    "chinese": "这个座位有人吗？",
+    "pinyin": "Zhège zuòwèi yǒu rén ma?",
+    "english": "Is this seat taken?",
+    "tags": [
+      "question",
+      "courtesy"
+    ]
+  },
+  {
+    "id": "card-no-money",
+    "chinese": "我的卡余额不够了。",
+    "pinyin": "Wǒ de kǎ yú'é bú gòu le.",
+    "english": "My card doesn't have enough balance.",
+    "tags": [
+      "problem",
+      "payment"
+    ]
+  },
+  {
+    "id": "how-to-top-up",
+    "chinese": "在哪里可以充值？",
+    "pinyin": "Zài nǎlǐ kěyǐ chōngzhí?",
+    "english": "Where can I top up my card?",
+    "tags": [
+      "question",
+      "payment"
+    ]
+  },
+  {
+    "id": "how-to-buy-ticket",
+    "chinese": "怎么买票？",
+    "pinyin": "Zěnme mǎi piào?",
+    "english": "How do I buy a ticket?",
+    "tags": [
+      "question",
+      "payment",
+      "beginner"
+    ]
+  },
+  {
+    "id": "one-ticket-to",
+    "chinese": "买一张去……的票。",
+    "pinyin": "Mǎi yī zhāng qù……de piào.",
+    "english": "One ticket to…, please.",
+    "tags": [
+      "request",
+      "payment"
+    ]
+  },
+  {
+    "id": "can-i-scan-code",
+    "chinese": "可以扫码进站吗？",
+    "pinyin": "Kěyǐ sǎo mǎ jìn zhàn ma?",
+    "english": "Can I scan a QR code to enter?",
+    "tags": [
+      "question",
+      "payment",
+      "china-specific"
+    ]
+  },
+  {
+    "id": "last-train-time",
+    "chinese": "最后一班车是几点？",
+    "pinyin": "Zuìhòu yī bān chē shì jǐ diǎn?",
+    "english": "What time is the last train?",
+    "tags": [
+      "question",
+      "timing"
+    ]
+  },
+  {
+    "id": "is-train-delayed",
+    "chinese": "列车晚点了吗？",
+    "pinyin": "Lièchē wǎndiǎn le ma?",
+    "english": "Is the train delayed?",
+    "tags": [
+      "question",
+      "timing"
+    ]
+  },
+  {
+    "id": "let-people-off-first",
+    "chinese": "先下后上。",
+    "pinyin": "Xiān xià hòu shàng.",
+    "english": "Let passengers off first before boarding.",
+    "tags": [
+      "etiquette",
+      "reminder"
+    ]
+  },
+  {
+    "id": "mind-the-gap",
+    "chinese": "请注意站台和列车之间的间隙。",
+    "pinyin": "Qǐng zhùyì zhàntái hé lièchē zhījiān de jiànxì.",
+    "english": "Please mind the gap between the platform and the train.",
+    "tags": [
+      "safety",
+      "announcement"
+    ]
+  },
+  {
+    "id": "doors-closing",
+    "chinese": "车门即将关闭，请注意。",
+    "pinyin": "Chēmén jíjiāng guānbì, qǐng zhùyì.",
+    "english": "Doors closing — please be careful.",
+    "tags": [
+      "announcement",
+      "awareness"
+    ]
+  },
+  {
+    "id": "i-need-to-get-off",
+    "chinese": "不好意思，我要下车。",
+    "pinyin": "Bù hǎoyìsi, wǒ yào xià chē.",
+    "english": "Excuse me, I need to get off.",
+    "tags": [
+      "request",
+      "crowded"
+    ]
+  },
+  {
+    "id": "am-i-going-right-direction",
+    "chinese": "我坐的方向对吗？",
+    "pinyin": "Wǒ zuò de fāngxiàng duì ma?",
+    "english": "Am I going in the right direction?",
+    "tags": [
+      "question",
+      "navigation",
+      "lost"
+    ]
+  },
+  {
+    "id": "where-is-subway-entrance",
+    "chinese": "请问地铁入口在哪里？",
+    "pinyin": "Qǐngwèn dìtiě rùkǒu zài nǎlǐ?",
+    "english": "Excuse me, where is the subway entrance?",
+    "tags": [
+      "question",
+      "navigation"
+    ]
+  }
+]

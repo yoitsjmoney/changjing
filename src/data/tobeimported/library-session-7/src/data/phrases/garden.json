@@ -1,0 +1,202 @@
+[
+  {
+    "id": "water-the-flowers",
+    "chinese": "我今天要给花浇水。",
+    "pinyin": "Wǒ jīntiān yào gěi huā jiāoshuǐ.",
+    "english": "I need to water the flowers today.",
+    "tags": [
+      "garden",
+      "task"
+    ]
+  },
+  {
+    "id": "plants-need-sun",
+    "chinese": "这些植物需要更多阳光。",
+    "pinyin": "Zhèxiē zhíwù xūyào gèng duō yángguāng.",
+    "english": "These plants need more sunlight.",
+    "tags": [
+      "garden",
+      "care"
+    ]
+  },
+  {
+    "id": "soil-too-dry",
+    "chinese": "土太干了。",
+    "pinyin": "Tǔ tài gān le.",
+    "english": "The soil is too dry.",
+    "tags": [
+      "garden",
+      "problem"
+    ]
+  },
+  {
+    "id": "soil-too-wet",
+    "chinese": "土太湿了，先别浇水。",
+    "pinyin": "Tǔ tài shī le, xiān bié jiāoshuǐ.",
+    "english": "The soil is too wet, do not water it yet.",
+    "tags": [
+      "garden",
+      "problem"
+    ]
+  },
+  {
+    "id": "repot-plant",
+    "chinese": "我想把这盆植物换个大一点的盆。",
+    "pinyin": "Wǒ xiǎng bǎ zhè pén zhíwù huàn ge dà yìdiǎn de pén.",
+    "english": "I want to move this plant into a bigger pot.",
+    "tags": [
+      "garden",
+      "care"
+    ]
+  },
+  {
+    "id": "bugs-on-leaves",
+    "chinese": "叶子上有很多小虫子。",
+    "pinyin": "Yèzi shàng yǒu hěn duō xiǎo chóngzi.",
+    "english": "There are many little bugs on the leaves.",
+    "tags": [
+      "garden",
+      "problem"
+    ]
+  },
+  {
+    "id": "remove-weeds",
+    "chinese": "我们周末一起拔杂草吧。",
+    "pinyin": "Wǒmen zhōumò yìqǐ bá zácǎo ba.",
+    "english": "Let’s pull weeds together on the weekend.",
+    "tags": [
+      "garden",
+      "activity"
+    ]
+  },
+  {
+    "id": "plant-seeds",
+    "chinese": "春天适合种种子。",
+    "pinyin": "Chūntiān shìhé zhòng zhǒngzi.",
+    "english": "Spring is suitable for planting seeds.",
+    "tags": [
+      "garden",
+      "season"
+    ]
+  },
+  {
+    "id": "flowers-blooming",
+    "chinese": "花都开了，真漂亮。",
+    "pinyin": "Huā dōu kāi le, zhēn piàoliang.",
+    "english": "The flowers have all bloomed; they are beautiful.",
+    "tags": [
+      "garden",
+      "observation"
+    ]
+  },
+  {
+    "id": "balcony-garden",
+    "chinese": "我家阳台上有一个小花园。",
+    "pinyin": "Wǒ jiā yángtái shàng yǒu yí ge xiǎo huāyuán.",
+    "english": "There is a small garden on my balcony.",
+    "tags": [
+      "garden",
+      "home"
+    ]
+  },
+  {
+    "id": "buy-fertilizer",
+    "chinese": "我需要买一点肥料。",
+    "pinyin": "Wǒ xūyào mǎi yìdiǎn féiliào.",
+    "english": "I need to buy some fertilizer.",
+    "tags": [
+      "garden",
+      "shopping"
+    ]
+  },
+  {
+    "id": "dont-use-pesticide",
+    "chinese": "我不想用太多杀虫剂。",
+    "pinyin": "Wǒ bù xiǎng yòng tài duō shāchóngjì.",
+    "english": "I do not want to use too much pesticide.",
+    "tags": [
+      "garden",
+      "preference"
+    ]
+  },
+  {
+    "id": "new-leaves",
+    "chinese": "这棵植物长出了新叶子。",
+    "pinyin": "Zhè kē zhíwù zhǎng chū le xīn yèzi.",
+    "english": "This plant has grown new leaves.",
+    "tags": [
+      "garden",
+      "progress"
+    ]
+  },
+  {
+    "id": "move-into-shade",
+    "chinese": "太阳太强了，把它搬到阴凉处吧。",
+    "pinyin": "Tàiyáng tài qiáng le, bǎ tā bān dào yīnliáng chù ba.",
+    "english": "The sun is too strong; move it to a shady place.",
+    "tags": [
+      "garden",
+      "care"
+    ]
+  },
+  {
+    "id": "garden-smells-good",
+    "chinese": "花园里闻起来很香。",
+    "pinyin": "Huāyuán lǐ wén qǐlái hěn xiāng.",
+    "english": "The garden smells very fragrant.",
+    "tags": [
+      "garden",
+      "senses"
+    ]
+  },
+  {
+    "id": "trim-branches",
+    "chinese": "这些树枝需要修剪一下。",
+    "pinyin": "Zhèxiē shùzhī xūyào xiūjiǎn yíxià.",
+    "english": "These branches need to be trimmed.",
+    "tags": [
+      "garden",
+      "task"
+    ]
+  },
+  {
+    "id": "grass-long",
+    "chinese": "草长得太高了。",
+    "pinyin": "Cǎo zhǎng de tài gāo le.",
+    "english": "The grass has grown too tall.",
+    "tags": [
+      "garden",
+      "observation"
+    ]
+  },
+  {
+    "id": "after-rain",
+    "chinese": "下雨以后，植物看起来更精神了。",
+    "pinyin": "Xià yǔ yǐhòu, zhíwù kàn qǐlái gèng jīngshen le.",
+    "english": "After the rain, the plants look healthier.",
+    "tags": [
+      "garden",
+      "weather"
+    ]
+  },
+  {
+    "id": "where-is-hose",
+    "chinese": "水管在哪里？",
+    "pinyin": "Shuǐguǎn zài nǎlǐ?",
+    "english": "Where is the hose?",
+    "tags": [
+      "garden",
+      "question"
+    ]
+  },
+  {
+    "id": "i-like-gardening",
+    "chinese": "我喜欢园艺，因为它让我放松。",
+    "pinyin": "Wǒ xǐhuān yuányì, yīnwèi tā ràng wǒ fàngsōng.",
+    "english": "I like gardening because it relaxes me.",
+    "tags": [
+      "garden",
+      "hobby"
+    ]
+  }
+]

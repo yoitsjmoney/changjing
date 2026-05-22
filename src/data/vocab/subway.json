@@ -1,0 +1,296 @@
+[
+  {
+    "id": "ticket",
+    "chinese": "票",
+    "pinyin": "piào",
+    "english": "ticket",
+    "type": "noun",
+    "hsk": 2,
+    "image": "ticket.webp",
+    "example": {
+      "chinese": "我需要买一张票。",
+      "pinyin": "Wǒ xūyào mǎi yī zhāng piào.",
+      "english": "I need to buy a ticket."
+    }
+  },
+  {
+    "id": "station",
+    "chinese": "站",
+    "pinyin": "zhàn",
+    "english": "station / stop",
+    "type": "noun",
+    "hsk": 2,
+    "image": "subway-station.webp",
+    "example": {
+      "chinese": "下一站是哪里？",
+      "pinyin": "Xià yī zhàn shì nǎlǐ?",
+      "english": "What is the next station?"
+    }
+  },
+  {
+    "id": "subway",
+    "chinese": "地铁",
+    "pinyin": "dìtiě",
+    "english": "subway / metro",
+    "type": "noun",
+    "hsk": 3,
+    "image": "subway-train.webp",
+    "example": {
+      "chinese": "坐地铁去更快。",
+      "pinyin": "Zuò dìtiě qù gèng kuài.",
+      "english": "Taking the subway is faster."
+    }
+  },
+  {
+    "id": "transit-card",
+    "chinese": "公交卡",
+    "pinyin": "gōngjiāo kǎ",
+    "english": "transit card",
+    "type": "noun",
+    "hsk": 3,
+    "image": "transit-card.webp",
+    "example": {
+      "chinese": "用公交卡坐地铁更方便。",
+      "pinyin": "Yòng gōngjiāo kǎ zuò dìtiě gèng fāngbiàn.",
+      "english": "Using a transit card on the subway is more convenient."
+    }
+  },
+  {
+    "id": "line",
+    "chinese": "线",
+    "pinyin": "xiàn",
+    "english": "line (subway line)",
+    "type": "noun",
+    "hsk": 3,
+    "image": "subway-line.webp",
+    "example": {
+      "chinese": "这是几号线？",
+      "pinyin": "Zhè shì jǐ hào xiàn?",
+      "english": "Which line is this?"
+    }
+  },
+  {
+    "id": "exit",
+    "chinese": "出口",
+    "pinyin": "chūkǒu",
+    "english": "exit",
+    "type": "noun",
+    "hsk": 4,
+    "image": "exit-sign.webp",
+    "example": {
+      "chinese": "从哪个出口出去？",
+      "pinyin": "Cóng nǎge chūkǒu chū qù?",
+      "english": "Which exit should I use?"
+    }
+  },
+  {
+    "id": "entrance",
+    "chinese": "入口",
+    "pinyin": "rùkǒu",
+    "english": "entrance",
+    "type": "noun",
+    "hsk": 4,
+    "image": "entrance-sign.webp",
+    "example": {
+      "chinese": "地铁入口在哪里？",
+      "pinyin": "Dìtiě rùkǒu zài nǎlǐ?",
+      "english": "Where is the subway entrance?"
+    }
+  },
+  {
+    "id": "direction",
+    "chinese": "方向",
+    "pinyin": "fāngxiàng",
+    "english": "direction",
+    "type": "noun",
+    "hsk": 4,
+    "image": "direction-sign.webp",
+    "example": {
+      "chinese": "我搞不清楚方向。",
+      "pinyin": "Wǒ gǎo bù qīngchǔ fāngxiàng.",
+      "english": "I can't figure out the direction."
+    }
+  },
+  {
+    "id": "seat",
+    "chinese": "座位",
+    "pinyin": "zuòwèi",
+    "english": "seat",
+    "type": "noun",
+    "hsk": 4,
+    "image": "train-seat.webp",
+    "example": {
+      "chinese": "这个座位有人吗？",
+      "pinyin": "Zhège zuòwèi yǒu rén ma?",
+      "english": "Is this seat taken?"
+    }
+  },
+  {
+    "id": "transfer",
+    "chinese": "换乘",
+    "pinyin": "huànchéng",
+    "english": "to transfer (trains)",
+    "type": "verb",
+    "hsk": 5,
+    "image": "transfer.webp",
+    "example": {
+      "chinese": "在哪里换乘二号线？",
+      "pinyin": "Zài nǎlǐ huànchéng èr hào xiàn?",
+      "english": "Where do I transfer to Line 2?"
+    }
+  },
+  {
+    "id": "platform",
+    "chinese": "站台",
+    "pinyin": "zhàntái",
+    "english": "platform",
+    "type": "noun",
+    "hsk": 5,
+    "image": "platform.webp",
+    "example": {
+      "chinese": "请在站台等候。",
+      "pinyin": "Qǐng zài zhàntái děnghòu.",
+      "english": "Please wait on the platform."
+    }
+  },
+  {
+    "id": "ticket-machine",
+    "chinese": "售票机",
+    "pinyin": "shòupiào jī",
+    "english": "ticket machine",
+    "type": "noun",
+    "hsk": 5,
+    "image": "ticket-machine.webp",
+    "example": {
+      "chinese": "在售票机买票就可以了。",
+      "pinyin": "Zài shòupiào jī mǎi piào jiù kěyǐ le.",
+      "english": "You can just buy a ticket at the machine."
+    }
+  },
+  {
+    "id": "crowded",
+    "chinese": "拥挤",
+    "pinyin": "yōngjǐ",
+    "english": "crowded",
+    "type": "adjective",
+    "hsk": 5,
+    "image": "crowded-train.webp",
+    "example": {
+      "chinese": "早高峰地铁很拥挤。",
+      "pinyin": "Zǎo gāofēng dìtiě hěn yōngjǐ.",
+      "english": "The subway is very crowded during the morning rush."
+    }
+  },
+  {
+    "id": "rush-hour",
+    "chinese": "高峰期",
+    "pinyin": "gāofēng qī",
+    "english": "rush hour / peak hour",
+    "type": "noun",
+    "hsk": 6,
+    "image": "rush-hour.webp",
+    "example": {
+      "chinese": "避开高峰期坐地铁好一点。",
+      "pinyin": "Bìkāi gāofēng qī zuò dìtiě hǎo yīdiǎn.",
+      "english": "It's better to take the subway outside rush hour."
+    }
+  },
+  {
+    "id": "terminal-station",
+    "chinese": "终点站",
+    "pinyin": "zhōngdiǎn zhàn",
+    "english": "terminal station / last stop",
+    "type": "noun",
+    "hsk": 6,
+    "image": "terminal-station.webp",
+    "example": {
+      "chinese": "这趟车的终点站是哪里？",
+      "pinyin": "Zhè tàng chē de zhōngdiǎn zhàn shì nǎlǐ?",
+      "english": "What is the terminal station for this train?"
+    }
+  },
+  {
+    "id": "top-up",
+    "chinese": "充值",
+    "pinyin": "chōngzhí",
+    "english": "to top up (a card)",
+    "type": "verb",
+    "hsk": 5,
+    "image": "top-up-card.webp",
+    "example": {
+      "chinese": "我的卡没钱了，要充值。",
+      "pinyin": "Wǒ de kǎ méi qián le, yào chōngzhí.",
+      "english": "My card has no money — I need to top it up."
+    }
+  },
+  {
+    "id": "priority-seat",
+    "chinese": "爱心座",
+    "pinyin": "àixīn zuò",
+    "english": "priority seat",
+    "type": "noun",
+    "hsk": 6,
+    "image": "priority-seat.webp",
+    "example": {
+      "chinese": "请给老人让一下爱心座。",
+      "pinyin": "Qǐng gěi lǎorén ràng yīxià àixīn zuò.",
+      "english": "Please give up the priority seat for the elderly."
+    }
+  },
+  {
+    "id": "delay",
+    "chinese": "晚点",
+    "pinyin": "wǎndiǎn",
+    "english": "delayed / running late",
+    "type": "verb",
+    "hsk": 5,
+    "image": "delayed-train.webp",
+    "example": {
+      "chinese": "列车晚点十分钟。",
+      "pinyin": "Lièchē wǎndiǎn shí fēnzhōng.",
+      "english": "The train is delayed by ten minutes."
+    }
+  },
+  {
+    "id": "gates",
+    "chinese": "闸机",
+    "pinyin": "zhánjī",
+    "english": "ticket gates / barriers",
+    "type": "noun",
+    "hsk": 6,
+    "image": "subway-gates.webp",
+    "example": {
+      "chinese": "刷卡过闸机。",
+      "pinyin": "Shuā kǎ guò zhánjī.",
+      "english": "Tap your card to go through the gates."
+    }
+  },
+  {
+    "id": "next-stop",
+    "chinese": "下一站",
+    "pinyin": "xià yī zhàn",
+    "english": "next stop",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "next-stop.webp",
+    "example": {
+      "chinese": "下一站是人民广场。",
+      "pinyin": "Xià yī zhàn shì Rénmín Guǎngchǎng.",
+      "english": "The next stop is People's Square."
+    }
+  },
+  {
+    "id": "stops",
+    "chinese": "站",
+    "pinyin": "zhàn",
+    "english": "stops (counting)",
+    "type": "noun",
+    "hsk": 2,
+    "image": "counting-stops.webp",
+    "example": {
+      "chinese": "还有三站。",
+      "pinyin": "Hái yǒu sān zhàn.",
+      "english": "Three more stops."
+    }
+  }
+]

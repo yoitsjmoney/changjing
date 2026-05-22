@@ -1,0 +1,210 @@
+[
+  {
+    "id": "head-hurts",
+    "chinese": "我头很痛。",
+    "pinyin": "Wǒ tóu hěn tòng.",
+    "english": "My head hurts a lot.",
+    "tags": [
+      "symptom",
+      "pain",
+      "essential"
+    ]
+  },
+  {
+    "id": "stomach-hurts",
+    "chinese": "我肚子痛。",
+    "pinyin": "Wǒ dùzi tòng.",
+    "english": "My stomach hurts.",
+    "tags": [
+      "symptom",
+      "pain",
+      "essential"
+    ]
+  },
+  {
+    "id": "sore-throat",
+    "chinese": "我喉咙很痛，吞咽困难。",
+    "pinyin": "Wǒ hóulóng hěn tòng, tūnyān kùnnán.",
+    "english": "My throat is very sore — it's hard to swallow.",
+    "tags": [
+      "symptom",
+      "throat"
+    ]
+  },
+  {
+    "id": "where-does-it-hurt",
+    "chinese": "哪里痛？",
+    "pinyin": "Nǎlǐ tòng?",
+    "english": "Where does it hurt?",
+    "tags": [
+      "question",
+      "doctor"
+    ]
+  },
+  {
+    "id": "here-hurts",
+    "chinese": "这里痛。",
+    "pinyin": "Zhèlǐ tòng.",
+    "english": "It hurts here.",
+    "tags": [
+      "statement",
+      "pointing",
+      "essential"
+    ]
+  },
+  {
+    "id": "how-long-hurting",
+    "chinese": "痛了多久了？",
+    "pinyin": "Tòng le duōjiǔ le?",
+    "english": "How long has it been hurting?",
+    "tags": [
+      "question",
+      "doctor"
+    ]
+  },
+  {
+    "id": "since-yesterday",
+    "chinese": "从昨天开始就痛了。",
+    "pinyin": "Cóng zuótiān kāishǐ jiù tòng le.",
+    "english": "It's been hurting since yesterday.",
+    "tags": [
+      "statement",
+      "duration"
+    ]
+  },
+  {
+    "id": "back-ache",
+    "chinese": "我腰背很酸痛。",
+    "pinyin": "Wǒ yāo bèi hěn suāntòng.",
+    "english": "My lower back is really aching.",
+    "tags": [
+      "symptom",
+      "back"
+    ]
+  },
+  {
+    "id": "stiff-neck",
+    "chinese": "我脖子很僵，转不了头。",
+    "pinyin": "Wǒ bózi hěn jiāng, zhuǎn bù liǎo tóu.",
+    "english": "My neck is very stiff — I can't turn my head.",
+    "tags": [
+      "symptom",
+      "neck"
+    ]
+  },
+  {
+    "id": "blocked-nose",
+    "chinese": "我鼻子塞住了。",
+    "pinyin": "Wǒ bízi sāi zhù le.",
+    "english": "My nose is blocked.",
+    "tags": [
+      "symptom",
+      "nose"
+    ]
+  },
+  {
+    "id": "runny-nose",
+    "chinese": "我一直流鼻涕。",
+    "pinyin": "Wǒ yīzhí liú bítì.",
+    "english": "My nose keeps running.",
+    "tags": [
+      "symptom",
+      "nose"
+    ]
+  },
+  {
+    "id": "chest-tight",
+    "chinese": "我胸口很闷，有点喘不过气。",
+    "pinyin": "Wǒ xiōngkǒu hěn mèn, yǒudiǎn chuǎn bú guò qì.",
+    "english": "My chest feels very tight — I'm a bit short of breath.",
+    "tags": [
+      "symptom",
+      "chest",
+      "urgent"
+    ]
+  },
+  {
+    "id": "heart-racing",
+    "chinese": "我心跳很快，有点慌。",
+    "pinyin": "Wǒ xīntiào hěn kuài, yǒudiǎn huāng.",
+    "english": "My heart is racing — I feel a bit panicky.",
+    "tags": [
+      "symptom",
+      "heart",
+      "urgent"
+    ]
+  },
+  {
+    "id": "sprained-ankle",
+    "chinese": "我脚踝扭伤了，走路很痛。",
+    "pinyin": "Wǒ jiǎohuái niǔshāng le, zǒulù hěn tòng.",
+    "english": "I've sprained my ankle — it really hurts to walk.",
+    "tags": [
+      "symptom",
+      "injury"
+    ]
+  },
+  {
+    "id": "cut-my-finger",
+    "chinese": "我手指切到了，在流血。",
+    "pinyin": "Wǒ shǒuzhǐ qiē dào le, zài liú xuè.",
+    "english": "I've cut my finger — it's bleeding.",
+    "tags": [
+      "symptom",
+      "injury",
+      "urgent"
+    ]
+  },
+  {
+    "id": "itchy-skin",
+    "chinese": "我皮肤很痒，出了很多红疹。",
+    "pinyin": "Wǒ pífū hěn yǎng, chū le hěn duō hóngzhěn.",
+    "english": "My skin is very itchy — I've got a rash.",
+    "tags": [
+      "symptom",
+      "skin",
+      "allergy"
+    ]
+  },
+  {
+    "id": "leg-gone-numb",
+    "chinese": "我的腿麻了，没有感觉。",
+    "pinyin": "Wǒ de tuǐ má le, méiyǒu gǎnjué.",
+    "english": "My leg has gone numb — I can't feel it.",
+    "tags": [
+      "symptom",
+      "leg"
+    ]
+  },
+  {
+    "id": "burning-tongue",
+    "chinese": "我舌头烫到了。",
+    "pinyin": "Wǒ shétou tàng dào le.",
+    "english": "I burned my tongue.",
+    "tags": [
+      "symptom",
+      "minor"
+    ]
+  },
+  {
+    "id": "shoulder-sore",
+    "chinese": "我右肩膀很酸，可能是用电脑用太久了。",
+    "pinyin": "Wǒ yòu jiānbǎng hěn suān, kěnéng shì yòng diànnǎo yòng tài jiǔ le.",
+    "english": "My right shoulder is really sore — probably from too much computer use.",
+    "tags": [
+      "symptom",
+      "shoulder"
+    ]
+  },
+  {
+    "id": "knee-pain-running",
+    "chinese": "我跑步时膝盖会痛。",
+    "pinyin": "Wǒ pǎobù shí xīgài huì tòng.",
+    "english": "My knee hurts when I run.",
+    "tags": [
+      "symptom",
+      "knee",
+      "exercise"
+    ]
+  }
+]

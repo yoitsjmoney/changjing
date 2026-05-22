@@ -1,0 +1,149 @@
+[
+  {
+    "id": "need-to-see-doctor",
+    "chinese": "我需要看医生。",
+    "pinyin": "Wǒ xūyào kàn yīshēng.",
+    "english": "I need to see a doctor.",
+    "tags": ["essential", "urgent"]
+  },
+  {
+    "id": "where-is-nearest-hospital",
+    "chinese": "最近的医院在哪里？",
+    "pinyin": "Zuìjìn de yīyuàn zài nǎlǐ?",
+    "english": "Where is the nearest hospital?",
+    "tags": ["question", "navigation", "urgent"]
+  },
+  {
+    "id": "call-ambulance",
+    "chinese": "请叫救护车！",
+    "pinyin": "Qǐng jiào jiùhùchē!",
+    "english": "Please call an ambulance!",
+    "tags": ["emergency", "urgent"]
+  },
+  {
+    "id": "need-emergency",
+    "chinese": "我需要去急诊，情况很紧急。",
+    "pinyin": "Wǒ xūyào qù jízhěn, qíngkuàng hěn jǐnjí.",
+    "english": "I need to go to A&E — it's an emergency.",
+    "tags": ["emergency", "urgent"]
+  },
+  {
+    "id": "how-to-register",
+    "chinese": "我要怎么挂号？",
+    "pinyin": "Wǒ yào zěnme guàhào?",
+    "english": "How do I register?",
+    "tags": ["question", "admin"]
+  },
+  {
+    "id": "book-appointment",
+    "chinese": "我想预约看诊。",
+    "pinyin": "Wǒ xiǎng yùyuē kànzhěn.",
+    "english": "I'd like to book an appointment.",
+    "tags": ["request", "admin"]
+  },
+  {
+    "id": "describe-symptoms",
+    "chinese": "我说一下我的症状。",
+    "pinyin": "Wǒ shuō yīxià wǒ de zhèngzhuàng.",
+    "english": "Let me describe my symptoms.",
+    "tags": ["statement", "consultation"]
+  },
+  {
+    "id": "how-long-sick",
+    "chinese": "你哪里不舒服，多久了？",
+    "pinyin": "Nǐ nǎlǐ bù shūfu, duōjiǔ le?",
+    "english": "Where do you feel unwell, and for how long?",
+    "tags": ["question", "doctor"]
+  },
+  {
+    "id": "have-fever",
+    "chinese": "我发烧了，体温三十八度。",
+    "pinyin": "Wǒ fāshāo le, tǐwēn sānshíbā dù.",
+    "english": "I have a fever — my temperature is 38 degrees.",
+    "tags": ["symptom", "fever"]
+  },
+  {
+    "id": "have-cold",
+    "chinese": "我感冒了，头痛、流鼻涕、咳嗽。",
+    "pinyin": "Wǒ gǎnmào le, tóutòng, liú bítì, késou.",
+    "english": "I have a cold — headache, runny nose, and cough.",
+    "tags": ["symptom", "cold"]
+  },
+  {
+    "id": "feeling-dizzy",
+    "chinese": "我头晕，站起来时特别明显。",
+    "pinyin": "Wǒ tóuyūn, zhàn qǐlái shí tèbié míngxiǎn.",
+    "english": "I feel dizzy — especially when I stand up.",
+    "tags": ["symptom", "dizziness"]
+  },
+  {
+    "id": "feeling-nauseous",
+    "chinese": "我恶心想吐，吃不下东西。",
+    "pinyin": "Wǒ ěxīn xiǎng tù, chī bù xià dōngxi.",
+    "english": "I feel nauseous and want to vomit — I can't eat.",
+    "tags": ["symptom", "nausea"]
+  },
+  {
+    "id": "allergic-to-penicillin",
+    "chinese": "我对青霉素过敏，请不要用。",
+    "pinyin": "Wǒ duì qīngméisù guòmǐn, qǐng búyào yòng.",
+    "english": "I'm allergic to penicillin — please don't use it.",
+    "tags": ["allergy", "important", "medication"]
+  },
+  {
+    "id": "have-insurance",
+    "chinese": "我有医疗保险，请问怎么结算？",
+    "pinyin": "Wǒ yǒu yīliáo bǎoxiǎn, qǐngwèn zěnme jiésuàn?",
+    "english": "I have medical insurance — how do I settle the bill?",
+    "tags": ["payment", "insurance"]
+  },
+  {
+    "id": "how-much-is-consultation",
+    "chinese": "这次看诊费用是多少？",
+    "pinyin": "Zhè cì kànzhěn fèiyòng shì duōshao?",
+    "english": "How much is the consultation fee?",
+    "tags": ["question", "payment"]
+  },
+  {
+    "id": "need-english-doctor",
+    "chinese": "有没有会说英语的医生？",
+    "pinyin": "Yǒu méiyǒu huì shuō Yīngyǔ de yīshēng?",
+    "english": "Is there a doctor who speaks English?",
+    "tags": ["question", "language"]
+  },
+  {
+    "id": "do-i-need-xray",
+    "chinese": "我需要拍X光吗？",
+    "pinyin": "Wǒ xūyào pāi X guāng ma?",
+    "english": "Do I need an X-ray?",
+    "tags": ["question", "procedure"]
+  },
+  {
+    "id": "need-blood-test",
+    "chinese": "医生说我需要验血。",
+    "pinyin": "Yīshēng shuō wǒ xūyào yàn xuè.",
+    "english": "The doctor says I need a blood test.",
+    "tags": ["statement", "procedure"]
+  },
+  {
+    "id": "take-this-prescription",
+    "chinese": "这是处方，去药房取药。",
+    "pinyin": "Zhè shì chǔfāng, qù yàofáng qǔ yào.",
+    "english": "This is the prescription — collect the medicine from the pharmacy.",
+    "tags": ["instruction", "doctor"]
+  },
+  {
+    "id": "rest-and-drink-water",
+    "chinese": "医生说要多休息、多喝水。",
+    "pinyin": "Yīshēng shuō yào duō xiūxi, duō hē shuǐ.",
+    "english": "The doctor said to rest a lot and drink plenty of water.",
+    "tags": ["instruction", "recovery"]
+  },
+  {
+    "id": "when-can-i-leave",
+    "chinese": "我什么时候可以出院？",
+    "pinyin": "Wǒ shénme shíhou kěyǐ chū yuàn?",
+    "english": "When can I be discharged?",
+    "tags": ["question", "ward"]
+  }
+]

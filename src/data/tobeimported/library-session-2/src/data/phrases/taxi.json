@@ -1,0 +1,156 @@
+[
+  {
+    "id": "take-me-to",
+    "chinese": "我要去……",
+    "pinyin": "Wǒ yào qù……",
+    "english": "I want to go to…",
+    "tags": ["destination", "essential"]
+  },
+  {
+    "id": "take-me-to-airport",
+    "chinese": "去机场，谢谢。",
+    "pinyin": "Qù jīchǎng, xièxie.",
+    "english": "To the airport, please.",
+    "tags": ["destination", "essential"]
+  },
+  {
+    "id": "this-address",
+    "chinese": "去这个地址。",
+    "pinyin": "Qù zhège dìzhǐ.",
+    "english": "Go to this address.",
+    "tags": ["destination", "pointing-at-phone"]
+  },
+  {
+    "id": "send-address",
+    "chinese": "我把地址发给你。",
+    "pinyin": "Wǒ bǎ dìzhǐ fā gěi nǐ.",
+    "english": "I'll send you the address.",
+    "tags": ["destination", "didi"]
+  },
+  {
+    "id": "how-long",
+    "chinese": "大概要多久？",
+    "pinyin": "Dàgài yào duōjiǔ?",
+    "english": "About how long will it take?",
+    "tags": ["question", "timing"]
+  },
+  {
+    "id": "how-much-fare",
+    "chinese": "车费大概多少钱？",
+    "pinyin": "Chēfèi dàgài duōshao qián?",
+    "english": "About how much will it cost?",
+    "tags": ["question", "payment"]
+  },
+  {
+    "id": "please-turn-on-meter",
+    "chinese": "请打表。",
+    "pinyin": "Qǐng dǎ biǎo.",
+    "english": "Please turn on the meter.",
+    "tags": ["request", "payment"]
+  },
+  {
+    "id": "im-in-a-hurry",
+    "chinese": "我赶时间，麻烦快一点。",
+    "pinyin": "Wǒ gǎn shíjiān, máfan kuài yīdiǎn.",
+    "english": "I'm in a hurry — please go a bit faster.",
+    "tags": ["request", "urgent"]
+  },
+  {
+    "id": "no-rush",
+    "chinese": "不急，慢慢来。",
+    "pinyin": "Bù jí, mànmàn lái.",
+    "english": "No rush — take your time.",
+    "tags": ["reassurance"]
+  },
+  {
+    "id": "turn-left-here",
+    "chinese": "在这里左转。",
+    "pinyin": "Zài zhèlǐ zuǒ zhuǎn.",
+    "english": "Turn left here.",
+    "tags": ["directions", "navigating"]
+  },
+  {
+    "id": "turn-right-at-lights",
+    "chinese": "红绿灯那里右转。",
+    "pinyin": "Hónglǜdēng nàlǐ yòu zhuǎn.",
+    "english": "Turn right at the traffic light.",
+    "tags": ["directions", "navigating"]
+  },
+  {
+    "id": "go-straight",
+    "chinese": "前面直走。",
+    "pinyin": "Qiánmiàn zhí zǒu.",
+    "english": "Go straight ahead.",
+    "tags": ["directions", "navigating"]
+  },
+  {
+    "id": "stop-here",
+    "chinese": "就在这里停吧，谢谢。",
+    "pinyin": "Jiù zài zhèlǐ tíng ba, xièxie.",
+    "english": "Stop right here, thanks.",
+    "tags": ["directions", "arriving"]
+  },
+  {
+    "id": "stop-over-there",
+    "chinese": "前面那边靠边停一下。",
+    "pinyin": "Qiánmiàn nà biān kào biān tíng yīxià.",
+    "english": "Pull over on the side up ahead.",
+    "tags": ["directions", "arriving"]
+  },
+  {
+    "id": "take-highway",
+    "chinese": "可以走高速公路吗？",
+    "pinyin": "Kěyǐ zǒu gāosù gōnglù ma?",
+    "english": "Can we take the highway?",
+    "tags": ["request", "routing"]
+  },
+  {
+    "id": "avoid-traffic",
+    "chinese": "能绕开堵车的路吗？",
+    "pinyin": "Néng rào kāi dǔchē de lù ma?",
+    "english": "Can we avoid the traffic?",
+    "tags": ["request", "routing"]
+  },
+  {
+    "id": "open-aircon",
+    "chinese": "可以开一下空调吗？",
+    "pinyin": "Kěyǐ kāi yīxià kōngtiáo ma?",
+    "english": "Could you turn on the air con?",
+    "tags": ["request", "comfort"]
+  },
+  {
+    "id": "open-trunk",
+    "chinese": "能帮我打开后备箱吗？",
+    "pinyin": "Néng bāng wǒ dǎkāi hòubèixiāng ma?",
+    "english": "Could you open the boot for me?",
+    "tags": ["request", "luggage"]
+  },
+  {
+    "id": "wechat-pay-ok",
+    "chinese": "可以用微信支付吗？",
+    "pinyin": "Kěyǐ yòng Wēixìn zhīfù ma?",
+    "english": "Can I pay with WeChat Pay?",
+    "tags": ["payment", "question"]
+  },
+  {
+    "id": "need-receipt",
+    "chinese": "可以给我一张发票吗？",
+    "pinyin": "Kěyǐ gěi wǒ yī zhāng fāpiào ma?",
+    "english": "Could I have a receipt?",
+    "tags": ["payment", "request"]
+  },
+  {
+    "id": "wait-for-me",
+    "chinese": "请等我一下，我马上回来。",
+    "pinyin": "Qǐng děng wǒ yīxià, wǒ mǎshàng huílái.",
+    "english": "Please wait for me — I'll be right back.",
+    "tags": ["request", "waiting"]
+  },
+  {
+    "id": "left-something",
+    "chinese": "我把东西落在车里了。",
+    "pinyin": "Wǒ bǎ dōngxi là zài chē lǐ le.",
+    "english": "I left something in the car.",
+    "tags": ["problem", "urgent"]
+  }
+]

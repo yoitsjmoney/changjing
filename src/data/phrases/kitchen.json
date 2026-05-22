@@ -1,0 +1,291 @@
+[
+  {
+    "id": "how-long-cook-chicken",
+    "chinese": "鸡肉要炒多久？",
+    "pinyin": "Jīròu yào chǎo duōjiǔ?",
+    "english": "How long should I fry the chicken?",
+    "hsk": 4,
+    "tags": [
+      "cooking",
+      "question"
+    ]
+  },
+  {
+    "id": "help-chop-onions",
+    "chinese": "可以帮我切洋葱吗？",
+    "pinyin": "Kěyǐ bāng wǒ qiē yángcōng ma?",
+    "english": "Could you help me chop the onions?",
+    "hsk": 3,
+    "tags": [
+      "request",
+      "cooking"
+    ]
+  },
+  {
+    "id": "is-it-done",
+    "chinese": "这个菜熟了吗？",
+    "pinyin": "Zhège cài shú le ma?",
+    "english": "Is this dish fully cooked?",
+    "hsk": 4,
+    "tags": [
+      "question",
+      "cooking"
+    ]
+  },
+  {
+    "id": "lower-heat",
+    "chinese": "请把火调小一点。",
+    "pinyin": "Qǐng bǎ huǒ diáo xiǎo yīdiǎnr.",
+    "english": "Please turn the heat down a little.",
+    "hsk": 5,
+    "tags": [
+      "cooking",
+      "request"
+    ]
+  },
+  {
+    "id": "how-long-fry-chicken",
+    "chinese": "鸡肉要炒多久？",
+    "pinyin": "Jīròu yào chǎo duōjiǔ?",
+    "english": "How long should I stir-fry the chicken?",
+    "tags": [
+      "question",
+      "cooking",
+      "timing"
+    ]
+  },
+  {
+    "id": "how-much-salt",
+    "chinese": "需要放多少盐？",
+    "pinyin": "Xūyào fàng duōshao yán?",
+    "english": "How much salt do I need to add?",
+    "tags": [
+      "question",
+      "seasoning"
+    ]
+  },
+  {
+    "id": "whats-in-fridge",
+    "chinese": "冰箱里有什么？",
+    "pinyin": "Bīngxiāng lǐ yǒu shénme?",
+    "english": "What's in the fridge?",
+    "tags": [
+      "question",
+      "ingredients"
+    ]
+  },
+  {
+    "id": "how-to-make-dish",
+    "chinese": "这道菜怎么做？",
+    "pinyin": "Zhè dào cài zěnme zuò?",
+    "english": "How do you make this dish?",
+    "tags": [
+      "question",
+      "recipe"
+    ]
+  },
+  {
+    "id": "how-long-steam-fish",
+    "chinese": "蒸鱼要蒸多久？",
+    "pinyin": "Zhēng yú yào zhēng duōjiǔ?",
+    "english": "How long does the fish need to steam?",
+    "tags": [
+      "question",
+      "cooking",
+      "timing"
+    ]
+  },
+  {
+    "id": "how-long-marinate",
+    "chinese": "这个需要腌多久？",
+    "pinyin": "Zhège xūyào yān duōjiǔ?",
+    "english": "How long does this need to marinate?",
+    "tags": [
+      "question",
+      "cooking",
+      "timing"
+    ]
+  },
+  {
+    "id": "is-oil-hot",
+    "chinese": "油热了吗？",
+    "pinyin": "Yóu rè le ma?",
+    "english": "Is the oil hot yet?",
+    "tags": [
+      "question",
+      "cooking"
+    ]
+  },
+  {
+    "id": "chop-onion-for-me",
+    "chinese": "帮我把洋葱切碎。",
+    "pinyin": "Bāng wǒ bǎ yángcōng qiē suì.",
+    "english": "Please chop the onion finely for me.",
+    "tags": [
+      "request",
+      "prep"
+    ]
+  },
+  {
+    "id": "pass-me-salt",
+    "chinese": "把盐递给我。",
+    "pinyin": "Bǎ yán dì gěi wǒ.",
+    "english": "Pass me the salt.",
+    "tags": [
+      "request",
+      "seasoning"
+    ]
+  },
+  {
+    "id": "boil-water",
+    "chinese": "把水烧开。",
+    "pinyin": "Bǎ shuǐ shāo kāi.",
+    "english": "Boil the water.",
+    "tags": [
+      "request",
+      "cooking"
+    ]
+  },
+  {
+    "id": "taste-this",
+    "chinese": "你来尝一下味道。",
+    "pinyin": "Nǐ lái cháng yīxià wèidào.",
+    "english": "Come taste this.",
+    "tags": [
+      "request",
+      "tasting"
+    ]
+  },
+  {
+    "id": "turn-off-stove",
+    "chinese": "把炉子关掉。",
+    "pinyin": "Bǎ lúzi guān diào.",
+    "english": "Turn off the stove.",
+    "tags": [
+      "request",
+      "safety"
+    ]
+  },
+  {
+    "id": "put-in-fridge",
+    "chinese": "把剩菜放进冰箱。",
+    "pinyin": "Bǎ shèngcài fàng jìn bīngxiāng.",
+    "english": "Put the leftovers in the fridge.",
+    "tags": [
+      "request",
+      "storage"
+    ]
+  },
+  {
+    "id": "heat-too-high",
+    "chinese": "火太大了。",
+    "pinyin": "Huǒ tài dà le.",
+    "english": "The heat is too high.",
+    "tags": [
+      "statement",
+      "cooking"
+    ]
+  },
+  {
+    "id": "almost-ready",
+    "chinese": "菜快好了。",
+    "pinyin": "Cài kuài hǎo le.",
+    "english": "The food is almost ready.",
+    "tags": [
+      "statement",
+      "cooking"
+    ]
+  },
+  {
+    "id": "a-bit-salty",
+    "chinese": "有点咸。",
+    "pinyin": "Yǒudiǎn xián.",
+    "english": "It's a bit salty.",
+    "tags": [
+      "statement",
+      "tasting"
+    ]
+  },
+  {
+    "id": "tastes-good",
+    "chinese": "味道不错！",
+    "pinyin": "Wèidào bùcuò!",
+    "english": "It tastes great!",
+    "tags": [
+      "statement",
+      "tasting"
+    ]
+  },
+  {
+    "id": "cook-five-more-minutes",
+    "chinese": "还要再煮五分钟。",
+    "pinyin": "Hái yào zài zhǔ wǔ fēnzhōng.",
+    "english": "It needs to cook for five more minutes.",
+    "tags": [
+      "statement",
+      "timing"
+    ]
+  },
+  {
+    "id": "i-will-cook",
+    "chinese": "我来做饭。",
+    "pinyin": "Wǒ lái zuòfàn.",
+    "english": "I'll cook.",
+    "tags": [
+      "statement",
+      "general"
+    ]
+  },
+  {
+    "id": "come-eat",
+    "chinese": "快来吃饭了！",
+    "pinyin": "Kuài lái chīfàn le!",
+    "english": "Come and eat, it's ready!",
+    "tags": [
+      "statement",
+      "general"
+    ]
+  },
+  {
+    "id": "not-enough-seasoning",
+    "chinese": "味道有点淡，再加点盐。",
+    "pinyin": "Wèidào yǒudiǎn dàn, zài jiā diǎn yán.",
+    "english": "The flavour is a bit bland — add a little more salt.",
+    "tags": [
+      "statement",
+      "tasting",
+      "seasoning"
+    ]
+  },
+  {
+    "id": "out-of-soy-sauce",
+    "chinese": "酱油用完了。",
+    "pinyin": "Jiàngyóu yòng wán le.",
+    "english": "We're out of soy sauce.",
+    "tags": [
+      "statement",
+      "ingredients"
+    ]
+  },
+  {
+    "id": "high-heat-stir-fry",
+    "chinese": "要用大火快炒。",
+    "pinyin": "Yào yòng dàhuǒ kuài chǎo.",
+    "english": "You need to stir-fry quickly on high heat.",
+    "tags": [
+      "statement",
+      "technique"
+    ]
+  },
+  {
+    "id": "fry-garlic-first",
+    "chinese": "先把大蒜爆香，再放肉。",
+    "pinyin": "Xiān bǎ dàsuàn bào xiāng, zài fàng ròu.",
+    "english": "First fry the garlic until fragrant, then add the meat.",
+    "tags": [
+      "statement",
+      "technique",
+      "recipe"
+    ]
+  }
+]

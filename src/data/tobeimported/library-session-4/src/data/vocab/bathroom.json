@@ -1,0 +1,338 @@
+[
+  {
+    "id": "shower",
+    "chinese": "洗澡",
+    "pinyin": "xǐzǎo",
+    "english": "to shower / to bathe",
+    "type": "verb",
+    "hsk": 2,
+    "image": "showering.webp",
+    "example": {
+      "chinese": "我去洗澡，五分钟就好。",
+      "pinyin": "Wǒ qù xǐzǎo, wǔ fēnzhōng jiù hǎo.",
+      "english": "I'm going to shower — just five minutes."
+    }
+  },
+  {
+    "id": "brush-teeth",
+    "chinese": "刷牙",
+    "pinyin": "shuā yá",
+    "english": "to brush teeth",
+    "type": "verb",
+    "hsk": 2,
+    "image": "brushing-teeth.webp",
+    "example": {
+      "chinese": "早晚都要刷牙。",
+      "pinyin": "Zǎo wǎn dōu yào shuā yá.",
+      "english": "You should brush your teeth morning and night."
+    }
+  },
+  {
+    "id": "wash-face",
+    "chinese": "洗脸",
+    "pinyin": "xǐ liǎn",
+    "english": "to wash face",
+    "type": "verb",
+    "hsk": 2,
+    "image": "washing-face.webp",
+    "example": {
+      "chinese": "起床第一件事就是洗脸。",
+      "pinyin": "Qǐ chuáng dì yī jiàn shì jiùshì xǐ liǎn.",
+      "english": "The first thing after getting up is to wash your face."
+    }
+  },
+  {
+    "id": "wash-hands",
+    "chinese": "洗手",
+    "pinyin": "xǐ shǒu",
+    "english": "to wash hands",
+    "type": "verb",
+    "hsk": 2,
+    "image": "washing-hands.webp",
+    "example": {
+      "chinese": "吃饭前要洗手。",
+      "pinyin": "Chīfàn qián yào xǐ shǒu.",
+      "english": "Wash your hands before eating."
+    }
+  },
+  {
+    "id": "hot-water",
+    "chinese": "热水",
+    "pinyin": "rèshuǐ",
+    "english": "hot water",
+    "type": "noun",
+    "hsk": 2,
+    "image": "hot-water-tap.webp",
+    "example": {
+      "chinese": "热水还没来，再等一下。",
+      "pinyin": "Rèshuǐ hái méi lái, zài děng yīxià.",
+      "english": "The hot water hasn't come through yet — wait a moment."
+    }
+  },
+  {
+    "id": "toilet",
+    "chinese": "厕所",
+    "pinyin": "cèsuǒ",
+    "english": "toilet / bathroom",
+    "type": "noun",
+    "hsk": 3,
+    "image": "toilet-sign.webp",
+    "example": {
+      "chinese": "请问厕所在哪里？",
+      "pinyin": "Qǐngwèn cèsuǒ zài nǎlǐ?",
+      "english": "Excuse me, where is the toilet?"
+    }
+  },
+  {
+    "id": "towel",
+    "chinese": "毛巾",
+    "pinyin": "máojīn",
+    "english": "towel",
+    "type": "noun",
+    "hsk": 3,
+    "image": "towel.webp",
+    "example": {
+      "chinese": "毛巾挂在浴室门后面。",
+      "pinyin": "Máojīn guà zài yùshì mén hòumiàn.",
+      "english": "The towel is hanging on the back of the bathroom door."
+    }
+  },
+  {
+    "id": "toothbrush",
+    "chinese": "牙刷",
+    "pinyin": "yáshuā",
+    "english": "toothbrush",
+    "type": "noun",
+    "hsk": 3,
+    "image": "toothbrush.webp",
+    "example": {
+      "chinese": "我的牙刷在哪里？",
+      "pinyin": "Wǒ de yáshuā zài nǎlǐ?",
+      "english": "Where's my toothbrush?"
+    }
+  },
+  {
+    "id": "toothpaste",
+    "chinese": "牙膏",
+    "pinyin": "yágāo",
+    "english": "toothpaste",
+    "type": "noun",
+    "hsk": 3,
+    "image": "toothpaste.webp",
+    "example": {
+      "chinese": "牙膏用完了，要买新的。",
+      "pinyin": "Yágāo yòng wán le, yào mǎi xīn de.",
+      "english": "The toothpaste is finished — I need to buy more."
+    }
+  },
+  {
+    "id": "soap",
+    "chinese": "肥皂",
+    "pinyin": "féizào",
+    "english": "soap",
+    "type": "noun",
+    "hsk": 3,
+    "image": "soap.webp",
+    "example": {
+      "chinese": "用肥皂把手洗干净。",
+      "pinyin": "Yòng féizào bǎ shǒu xǐ gānjìng.",
+      "english": "Use soap to wash your hands clean."
+    }
+  },
+  {
+    "id": "mirror",
+    "chinese": "镜子",
+    "pinyin": "jìngzi",
+    "english": "mirror",
+    "type": "noun",
+    "hsk": 3,
+    "image": "bathroom-mirror.webp",
+    "example": {
+      "chinese": "镜子上有水雾，擦一下吧。",
+      "pinyin": "Jìngzi shàng yǒu shuǐ wù, cā yīxià ba.",
+      "english": "The mirror is all steamed up — wipe it down."
+    }
+  },
+  {
+    "id": "shampoo",
+    "chinese": "洗发水",
+    "pinyin": "xǐfàshuǐ",
+    "english": "shampoo",
+    "type": "noun",
+    "hsk": 4,
+    "image": "shampoo.webp",
+    "example": {
+      "chinese": "洗发水在浴室架子上。",
+      "pinyin": "Xǐfàshuǐ zài yùshì jiàzi shàng.",
+      "english": "The shampoo is on the bathroom shelf."
+    }
+  },
+  {
+    "id": "toilet-paper",
+    "chinese": "卫生纸",
+    "pinyin": "wèishēngzhǐ",
+    "english": "toilet paper",
+    "type": "noun",
+    "hsk": 4,
+    "image": "toilet-paper.webp",
+    "example": {
+      "chinese": "卫生纸用完了！",
+      "pinyin": "Wèishēngzhǐ yòng wán le!",
+      "english": "We're out of toilet paper!"
+    }
+  },
+  {
+    "id": "toilet-bowl",
+    "chinese": "马桶",
+    "pinyin": "mǎtǒng",
+    "english": "toilet bowl",
+    "type": "noun",
+    "hsk": 4,
+    "image": "toilet-bowl.webp",
+    "example": {
+      "chinese": "用完马桶记得冲水。",
+      "pinyin": "Yòng wán mǎtǒng jìdé chōng shuǐ.",
+      "english": "Remember to flush the toilet after using it."
+    }
+  },
+  {
+    "id": "shower-head",
+    "chinese": "淋浴",
+    "pinyin": "línyù",
+    "english": "shower",
+    "type": "noun",
+    "hsk": 4,
+    "image": "shower-head.webp",
+    "example": {
+      "chinese": "淋浴的水压不够大。",
+      "pinyin": "Línyù de shuǐ yā bú gòu dà.",
+      "english": "The shower water pressure isn't strong enough."
+    }
+  },
+  {
+    "id": "hair-dryer",
+    "chinese": "吹风机",
+    "pinyin": "chuīfēngjī",
+    "english": "hair dryer",
+    "type": "noun",
+    "hsk": 5,
+    "image": "hair-dryer.webp",
+    "example": {
+      "chinese": "洗完头要用吹风机吹干。",
+      "pinyin": "Xǐ wán tóu yào yòng chuīfēngjī chuī gān.",
+      "english": "Use a hair dryer to dry your hair after washing it."
+    }
+  },
+  {
+    "id": "conditioner",
+    "chinese": "护发素",
+    "pinyin": "hùfàsù",
+    "english": "conditioner",
+    "type": "noun",
+    "hsk": 5,
+    "image": "conditioner.webp",
+    "example": {
+      "chinese": "用完洗发水再用护发素。",
+      "pinyin": "Yòng wán xǐfàshuǐ zài yòng hùfàsù.",
+      "english": "After shampoo, use conditioner."
+    }
+  },
+  {
+    "id": "body-wash",
+    "chinese": "沐浴露",
+    "pinyin": "mùyùlù",
+    "english": "body wash",
+    "type": "noun",
+    "hsk": 5,
+    "image": "body-wash.webp",
+    "example": {
+      "chinese": "沐浴露快用完了。",
+      "pinyin": "Mùyùlù kuài yòng wán le.",
+      "english": "The body wash is almost finished."
+    }
+  },
+  {
+    "id": "shave",
+    "chinese": "刮胡子",
+    "pinyin": "guā húzi",
+    "english": "to shave",
+    "type": "verb",
+    "hsk": 5,
+    "image": "shaving.webp",
+    "example": {
+      "chinese": "出门前要刮一下胡子。",
+      "pinyin": "Chū mén qián yào guā yīxià húzi.",
+      "english": "I need to shave before going out."
+    }
+  },
+  {
+    "id": "drain-blocked",
+    "chinese": "下水道堵了",
+    "pinyin": "xiàshuǐdào dǔ le",
+    "english": "drain is blocked",
+    "type": "phrase",
+    "hsk": 6,
+    "image": "blocked-drain.webp",
+    "example": {
+      "chinese": "浴室下水道堵了，水排不出去。",
+      "pinyin": "Yùshì xiàshuǐdào dǔ le, shuǐ pái bù chū qù.",
+      "english": "The bathroom drain is blocked — the water won't drain."
+    }
+  },
+  {
+    "id": "flush",
+    "chinese": "冲水",
+    "pinyin": "chōng shuǐ",
+    "english": "to flush",
+    "type": "verb",
+    "hsk": 5,
+    "image": "flushing.webp",
+    "example": {
+      "chinese": "马桶冲不下去了。",
+      "pinyin": "Mǎtǒng chōng bù xià qù le.",
+      "english": "The toilet won't flush."
+    }
+  },
+  {
+    "id": "bath",
+    "chinese": "浴缸",
+    "pinyin": "yùgāng",
+    "english": "bathtub",
+    "type": "noun",
+    "hsk": 5,
+    "image": "bathtub.webp",
+    "example": {
+      "chinese": "今天想泡个澡，放一缸热水。",
+      "pinyin": "Jīntiān xiǎng pào gè zǎo, fàng yī gāng rèshuǐ.",
+      "english": "I want to have a bath today — fill the tub with hot water."
+    }
+  },
+  {
+    "id": "tap",
+    "chinese": "水龙头",
+    "pinyin": "shuǐlóngtóu",
+    "english": "tap / faucet",
+    "type": "noun",
+    "hsk": 5,
+    "image": "tap.webp",
+    "example": {
+      "chinese": "水龙头漏水了，要修一下。",
+      "pinyin": "Shuǐlóngtóu lòu shuǐ le, yào xiū yīxià.",
+      "english": "The tap is dripping — it needs fixing."
+    }
+  },
+  {
+    "id": "moisturiser",
+    "chinese": "乳液",
+    "pinyin": "rǔyè",
+    "english": "moisturiser / lotion",
+    "type": "noun",
+    "hsk": 5,
+    "image": "moisturiser.webp",
+    "example": {
+      "chinese": "洗完脸记得涂乳液。",
+      "pinyin": "Xǐ wán liǎn jìdé tú rǔyè.",
+      "english": "Remember to apply moisturiser after washing your face."
+    }
+  }
+]

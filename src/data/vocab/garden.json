@@ -1,0 +1,352 @@
+[
+  {
+    "id": "plant",
+    "chinese": "植物",
+    "pinyin": "zhíwù",
+    "english": "plant",
+    "type": "noun",
+    "hsk": 3,
+    "image": "plant.webp",
+    "example": {
+      "chinese": "我在学习“植物”这个词。",
+      "pinyin": "Wǒ zài xuéxí “植物” zhège cí.",
+      "english": "I am learning the word “plant”."
+    }
+  },
+  {
+    "id": "flower",
+    "chinese": "花",
+    "pinyin": "huā",
+    "english": "flower",
+    "type": "noun",
+    "hsk": 1,
+    "image": "flower.webp",
+    "example": {
+      "chinese": "我在学习“花”这个词。",
+      "pinyin": "Wǒ zài xuéxí “花” zhège cí.",
+      "english": "I am learning the word “flower”."
+    }
+  },
+  {
+    "id": "grass",
+    "chinese": "草",
+    "pinyin": "cǎo",
+    "english": "grass",
+    "type": "noun",
+    "hsk": 3,
+    "image": "grass.webp",
+    "example": {
+      "chinese": "我在学习“草”这个词。",
+      "pinyin": "Wǒ zài xuéxí “草” zhège cí.",
+      "english": "I am learning the word “grass”."
+    }
+  },
+  {
+    "id": "tree",
+    "chinese": "树",
+    "pinyin": "shù",
+    "english": "tree",
+    "type": "noun",
+    "hsk": 1,
+    "image": "tree.webp",
+    "example": {
+      "chinese": "我在学习“树”这个词。",
+      "pinyin": "Wǒ zài xuéxí “树” zhège cí.",
+      "english": "I am learning the word “tree”."
+    }
+  },
+  {
+    "id": "leaf",
+    "chinese": "叶子",
+    "pinyin": "yèzi",
+    "english": "leaf",
+    "type": "noun",
+    "hsk": 4,
+    "image": "leaf.webp",
+    "example": {
+      "chinese": "我在学习“叶子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “叶子” zhège cí.",
+      "english": "I am learning the word “leaf”."
+    }
+  },
+  {
+    "id": "soil",
+    "chinese": "土壤",
+    "pinyin": "tǔrǎng",
+    "english": "soil",
+    "type": "noun",
+    "hsk": 5,
+    "image": "soil.webp",
+    "example": {
+      "chinese": "我在学习“土壤”这个词。",
+      "pinyin": "Wǒ zài xuéxí “土壤” zhège cí.",
+      "english": "I am learning the word “soil”."
+    }
+  },
+  {
+    "id": "seed",
+    "chinese": "种子",
+    "pinyin": "zhǒngzi",
+    "english": "seed",
+    "type": "noun",
+    "hsk": 4,
+    "image": "seed.webp",
+    "example": {
+      "chinese": "我在学习“种子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “种子” zhège cí.",
+      "english": "I am learning the word “seed”."
+    }
+  },
+  {
+    "id": "root",
+    "chinese": "根",
+    "pinyin": "gēn",
+    "english": "root",
+    "type": "noun",
+    "hsk": 4,
+    "image": "root.webp",
+    "example": {
+      "chinese": "我在学习“根”这个词。",
+      "pinyin": "Wǒ zài xuéxí “根” zhège cí.",
+      "english": "I am learning the word “root”."
+    }
+  },
+  {
+    "id": "branch",
+    "chinese": "树枝",
+    "pinyin": "shùzhī",
+    "english": "branch",
+    "type": "noun",
+    "hsk": 4,
+    "image": "branch.webp",
+    "example": {
+      "chinese": "我在学习“树枝”这个词。",
+      "pinyin": "Wǒ zài xuéxí “树枝” zhège cí.",
+      "english": "I am learning the word “branch”."
+    }
+  },
+  {
+    "id": "vegetable-garden",
+    "chinese": "菜园",
+    "pinyin": "càiyuán",
+    "english": "vegetable garden",
+    "type": "noun",
+    "hsk": 5,
+    "image": "vegetable-garden.webp",
+    "example": {
+      "chinese": "我在学习“菜园”这个词。",
+      "pinyin": "Wǒ zài xuéxí “菜园” zhège cí.",
+      "english": "I am learning the word “vegetable garden”."
+    }
+  },
+  {
+    "id": "balcony-garden",
+    "chinese": "阳台花园",
+    "pinyin": "yángtái huāyuán",
+    "english": "balcony garden",
+    "type": "noun",
+    "hsk": 5,
+    "image": "balcony-garden.webp",
+    "example": {
+      "chinese": "我在学习“阳台花园”这个词。",
+      "pinyin": "Wǒ zài xuéxí “阳台花园” zhège cí.",
+      "english": "I am learning the word “balcony garden”."
+    }
+  },
+  {
+    "id": "watering-can",
+    "chinese": "喷壶",
+    "pinyin": "pēnhú",
+    "english": "watering can / spray bottle",
+    "type": "noun",
+    "hsk": 5,
+    "image": "watering-can.webp",
+    "example": {
+      "chinese": "我在学习“喷壶”这个词。",
+      "pinyin": "Wǒ zài xuéxí “喷壶” zhège cí.",
+      "english": "I am learning the word “watering can / spray bottle”."
+    }
+  },
+  {
+    "id": "hose",
+    "chinese": "水管",
+    "pinyin": "shuǐguǎn",
+    "english": "hose",
+    "type": "noun",
+    "hsk": 5,
+    "image": "hose.webp",
+    "example": {
+      "chinese": "我在学习“水管”这个词。",
+      "pinyin": "Wǒ zài xuéxí “水管” zhège cí.",
+      "english": "I am learning the word “hose”."
+    }
+  },
+  {
+    "id": "shovel",
+    "chinese": "铲子",
+    "pinyin": "chǎnzi",
+    "english": "shovel",
+    "type": "noun",
+    "hsk": 5,
+    "image": "shovel.webp",
+    "example": {
+      "chinese": "我在学习“铲子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “铲子” zhège cí.",
+      "english": "I am learning the word “shovel”."
+    }
+  },
+  {
+    "id": "fertilizer",
+    "chinese": "肥料",
+    "pinyin": "féiliào",
+    "english": "fertilizer",
+    "type": "noun",
+    "hsk": 5,
+    "image": "fertilizer.webp",
+    "example": {
+      "chinese": "我在学习“肥料”这个词。",
+      "pinyin": "Wǒ zài xuéxí “肥料” zhège cí.",
+      "english": "I am learning the word “fertilizer”."
+    }
+  },
+  {
+    "id": "pesticide",
+    "chinese": "杀虫剂",
+    "pinyin": "shāchóngjì",
+    "english": "pesticide",
+    "type": "noun",
+    "hsk": 6,
+    "image": "pesticide.webp",
+    "example": {
+      "chinese": "我在学习“杀虫剂”这个词。",
+      "pinyin": "Wǒ zài xuéxí “杀虫剂” zhège cí.",
+      "english": "I am learning the word “pesticide”."
+    }
+  },
+  {
+    "id": "bug",
+    "chinese": "虫子",
+    "pinyin": "chóngzi",
+    "english": "bug",
+    "type": "noun",
+    "hsk": 4,
+    "image": "bug.webp",
+    "example": {
+      "chinese": "我在学习“虫子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “虫子” zhège cí.",
+      "english": "I am learning the word “bug”."
+    }
+  },
+  {
+    "id": "bee",
+    "chinese": "蜜蜂",
+    "pinyin": "mìfēng",
+    "english": "bee",
+    "type": "noun",
+    "hsk": 5,
+    "image": "bee.webp",
+    "example": {
+      "chinese": "我在学习“蜜蜂”这个词。",
+      "pinyin": "Wǒ zài xuéxí “蜜蜂” zhège cí.",
+      "english": "I am learning the word “bee”."
+    }
+  },
+  {
+    "id": "butterfly",
+    "chinese": "蝴蝶",
+    "pinyin": "húdié",
+    "english": "butterfly",
+    "type": "noun",
+    "hsk": 5,
+    "image": "butterfly.webp",
+    "example": {
+      "chinese": "我在学习“蝴蝶”这个词。",
+      "pinyin": "Wǒ zài xuéxí “蝴蝶” zhège cí.",
+      "english": "I am learning the word “butterfly”."
+    }
+  },
+  {
+    "id": "weed",
+    "chinese": "杂草",
+    "pinyin": "zácǎo",
+    "english": "weed",
+    "type": "noun",
+    "hsk": 5,
+    "image": "weed.webp",
+    "example": {
+      "chinese": "我在学习“杂草”这个词。",
+      "pinyin": "Wǒ zài xuéxí “杂草” zhège cí.",
+      "english": "I am learning the word “weed”."
+    }
+  },
+  {
+    "id": "to-water",
+    "chinese": "浇水",
+    "pinyin": "jiāoshuǐ",
+    "english": "to water plants",
+    "type": "verb",
+    "hsk": 4,
+    "image": "to-water.webp",
+    "example": {
+      "chinese": "我在学习“浇水”这个词。",
+      "pinyin": "Wǒ zài xuéxí “浇水” zhège cí.",
+      "english": "I am learning the word “to water plants”."
+    }
+  },
+  {
+    "id": "to-plant",
+    "chinese": "种",
+    "pinyin": "zhòng",
+    "english": "to plant",
+    "type": "verb",
+    "hsk": 3,
+    "image": "to-plant.webp",
+    "example": {
+      "chinese": "我在学习“种”这个词。",
+      "pinyin": "Wǒ zài xuéxí “种” zhège cí.",
+      "english": "I am learning the word “to plant”."
+    }
+  },
+  {
+    "id": "to-grow",
+    "chinese": "生长",
+    "pinyin": "shēngzhǎng",
+    "english": "to grow",
+    "type": "verb",
+    "hsk": 4,
+    "image": "to-grow.webp",
+    "example": {
+      "chinese": "我在学习“生长”这个词。",
+      "pinyin": "Wǒ zài xuéxí “生长” zhège cí.",
+      "english": "I am learning the word “to grow”."
+    }
+  },
+  {
+    "id": "to-bloom",
+    "chinese": "开花",
+    "pinyin": "kāihuā",
+    "english": "to bloom",
+    "type": "verb",
+    "hsk": 4,
+    "image": "to-bloom.webp",
+    "example": {
+      "chinese": "我在学习“开花”这个词。",
+      "pinyin": "Wǒ zài xuéxí “开花” zhège cí.",
+      "english": "I am learning the word “to bloom”."
+    }
+  },
+  {
+    "id": "fresh",
+    "chinese": "新鲜",
+    "pinyin": "xīnxiān",
+    "english": "fresh",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "fresh.webp",
+    "example": {
+      "chinese": "我在学习“新鲜”这个词。",
+      "pinyin": "Wǒ zài xuéxí “新鲜” zhège cí.",
+      "english": "I am learning the word “fresh”."
+    }
+  }
+]

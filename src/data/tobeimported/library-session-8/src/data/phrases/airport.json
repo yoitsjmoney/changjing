@@ -1,0 +1,202 @@
+[
+  {
+    "id": "where-checkin",
+    "chinese": "在哪里办理登机？",
+    "pinyin": "Zài nǎlǐ bànlǐ dēngjī?",
+    "english": "Where do I check in?",
+    "tags": [
+      "airport",
+      "check-in"
+    ]
+  },
+  {
+    "id": "passport-here",
+    "chinese": "这是我的护照。",
+    "pinyin": "Zhè shì wǒ de hùzhào.",
+    "english": "Here is my passport.",
+    "tags": [
+      "airport",
+      "documents"
+    ]
+  },
+  {
+    "id": "window-seat",
+    "chinese": "我想要靠窗座位。",
+    "pinyin": "Wǒ xiǎng yào kào chuāng zuòwèi.",
+    "english": "I would like a window seat.",
+    "tags": [
+      "airport",
+      "seat"
+    ]
+  },
+  {
+    "id": "aisle-seat",
+    "chinese": "我想要过道座位。",
+    "pinyin": "Wǒ xiǎng yào guòdào zuòwèi.",
+    "english": "I would like an aisle seat.",
+    "tags": [
+      "airport",
+      "seat"
+    ]
+  },
+  {
+    "id": "check-bag",
+    "chinese": "我要托运行李。",
+    "pinyin": "Wǒ yào tuōyùn xíngli.",
+    "english": "I want to check luggage.",
+    "tags": [
+      "airport",
+      "luggage"
+    ]
+  },
+  {
+    "id": "carry-on-only",
+    "chinese": "我只有手提行李。",
+    "pinyin": "Wǒ zhǐ yǒu shǒutí xíngli.",
+    "english": "I only have carry-on luggage.",
+    "tags": [
+      "airport",
+      "luggage"
+    ]
+  },
+  {
+    "id": "gate-where",
+    "chinese": "登机口在哪里？",
+    "pinyin": "Dēngjīkǒu zài nǎlǐ?",
+    "english": "Where is the boarding gate?",
+    "tags": [
+      "airport",
+      "navigation"
+    ]
+  },
+  {
+    "id": "flight-delayed",
+    "chinese": "航班延误了。",
+    "pinyin": "Hángbān yánwù le.",
+    "english": "The flight is delayed.",
+    "tags": [
+      "airport",
+      "problem"
+    ]
+  },
+  {
+    "id": "flight-cancelled",
+    "chinese": "航班取消了。",
+    "pinyin": "Hángbān qǔxiāo le.",
+    "english": "The flight was cancelled.",
+    "tags": [
+      "airport",
+      "problem"
+    ]
+  },
+  {
+    "id": "boarding-when",
+    "chinese": "什么时候登机？",
+    "pinyin": "Shénme shíhou dēngjī?",
+    "english": "When is boarding?",
+    "tags": [
+      "airport",
+      "time"
+    ]
+  },
+  {
+    "id": "security-where",
+    "chinese": "安检在哪里？",
+    "pinyin": "Ānjiǎn zài nǎlǐ?",
+    "english": "Where is security?",
+    "tags": [
+      "airport",
+      "navigation"
+    ]
+  },
+  {
+    "id": "baggage-claim-where",
+    "chinese": "行李提取处在哪里？",
+    "pinyin": "Xíngli tíqǔ chù zài nǎlǐ?",
+    "english": "Where is baggage claim?",
+    "tags": [
+      "airport",
+      "navigation"
+    ]
+  },
+  {
+    "id": "lost-luggage",
+    "chinese": "我的行李不见了。",
+    "pinyin": "Wǒ de xíngli bú jiàn le.",
+    "english": "My luggage is missing.",
+    "tags": [
+      "airport",
+      "problem"
+    ]
+  },
+  {
+    "id": "transfer-flight",
+    "chinese": "我要转机。",
+    "pinyin": "Wǒ yào zhuǎnjī.",
+    "english": "I need to transfer flights.",
+    "tags": [
+      "airport",
+      "transfer"
+    ]
+  },
+  {
+    "id": "need-visa",
+    "chinese": "我需要签证吗？",
+    "pinyin": "Wǒ xūyào qiānzhèng ma?",
+    "english": "Do I need a visa?",
+    "tags": [
+      "airport",
+      "documents"
+    ]
+  },
+  {
+    "id": "terminal-which",
+    "chinese": "这是哪个航站楼？",
+    "pinyin": "Zhè shì nǎ ge hángzhànlóu?",
+    "english": "Which terminal is this?",
+    "tags": [
+      "airport",
+      "navigation"
+    ]
+  },
+  {
+    "id": "customs-declare",
+    "chinese": "我需要申报吗？",
+    "pinyin": "Wǒ xūyào shēnbào ma?",
+    "english": "Do I need to declare anything?",
+    "tags": [
+      "airport",
+      "customs"
+    ]
+  },
+  {
+    "id": "boarding-pass-lost",
+    "chinese": "我的登机牌丢了。",
+    "pinyin": "Wǒ de dēngjīpái diū le.",
+    "english": "I lost my boarding pass.",
+    "tags": [
+      "airport",
+      "problem"
+    ]
+  },
+  {
+    "id": "liquids-limit",
+    "chinese": "液体可以带上飞机吗？",
+    "pinyin": "Yètǐ kěyǐ dài shàng fēijī ma?",
+    "english": "Can I bring liquids onto the plane?",
+    "tags": [
+      "airport",
+      "security"
+    ]
+  },
+  {
+    "id": "where-taxi",
+    "chinese": "出租车在哪里？",
+    "pinyin": "Chūzūchē zài nǎlǐ?",
+    "english": "Where are the taxis?",
+    "tags": [
+      "airport",
+      "transport"
+    ]
+  }
+]

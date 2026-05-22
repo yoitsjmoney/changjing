@@ -1,0 +1,202 @@
+[
+  {
+    "id": "study-every-day",
+    "chinese": "我每天学习中文。",
+    "pinyin": "Wǒ měitiān xuéxí Zhōngwén.",
+    "english": "I study Chinese every day.",
+    "tags": [
+      "study",
+      "routine"
+    ]
+  },
+  {
+    "id": "review-words",
+    "chinese": "我要复习生词。",
+    "pinyin": "Wǒ yào fùxí shēngcí.",
+    "english": "I need to review new words.",
+    "tags": [
+      "study",
+      "vocab"
+    ]
+  },
+  {
+    "id": "memorize-characters",
+    "chinese": "汉字很难背。",
+    "pinyin": "Hànzì hěn nán bèi.",
+    "english": "Chinese characters are hard to memorize.",
+    "tags": [
+      "study",
+      "characters"
+    ]
+  },
+  {
+    "id": "practice-tones",
+    "chinese": "我要练习声调。",
+    "pinyin": "Wǒ yào liànxí shēngdiào.",
+    "english": "I need to practice tones.",
+    "tags": [
+      "study",
+      "pronunciation"
+    ]
+  },
+  {
+    "id": "write-sentence",
+    "chinese": "请帮我写一个句子。",
+    "pinyin": "Qǐng bāng wǒ xiě yí ge jùzi.",
+    "english": "Please help me write a sentence.",
+    "tags": [
+      "study",
+      "writing"
+    ]
+  },
+  {
+    "id": "translate-this",
+    "chinese": "请翻译这句话。",
+    "pinyin": "Qǐng fānyì zhè jù huà.",
+    "english": "Please translate this sentence.",
+    "tags": [
+      "study",
+      "translation"
+    ]
+  },
+  {
+    "id": "meaning-question",
+    "chinese": "这个词是什么意思？",
+    "pinyin": "Zhège cí shì shénme yìsi?",
+    "english": "What does this word mean?",
+    "tags": [
+      "study",
+      "vocab"
+    ]
+  },
+  {
+    "id": "pinyin-question",
+    "chinese": "这个字的拼音是什么？",
+    "pinyin": "Zhège zì de pīnyīn shì shénme?",
+    "english": "What is the pinyin for this character?",
+    "tags": [
+      "study",
+      "pinyin"
+    ]
+  },
+  {
+    "id": "tone-question",
+    "chinese": "这是第几声？",
+    "pinyin": "Zhè shì dì jǐ shēng?",
+    "english": "Which tone is this?",
+    "tags": [
+      "study",
+      "tones"
+    ]
+  },
+  {
+    "id": "make-plan",
+    "chinese": "我想做一个学习计划。",
+    "pinyin": "Wǒ xiǎng zuò yí ge xuéxí jìhuà.",
+    "english": "I want to make a study plan.",
+    "tags": [
+      "study",
+      "planning"
+    ]
+  },
+  {
+    "id": "small-goal",
+    "chinese": "今天的目标是学十个词。",
+    "pinyin": "Jīntiān de mùbiāo shì xué shí ge cí.",
+    "english": "Today’s goal is to learn ten words.",
+    "tags": [
+      "study",
+      "goal"
+    ]
+  },
+  {
+    "id": "made-progress",
+    "chinese": "我觉得我有进步。",
+    "pinyin": "Wǒ juéde wǒ yǒu jìnbù.",
+    "english": "I feel that I have improved.",
+    "tags": [
+      "study",
+      "progress"
+    ]
+  },
+  {
+    "id": "correct-mistake",
+    "chinese": "请帮我改正错误。",
+    "pinyin": "Qǐng bāng wǒ gǎizhèng cuòwù.",
+    "english": "Please help me correct mistakes.",
+    "tags": [
+      "study",
+      "correction"
+    ]
+  },
+  {
+    "id": "listening-hard",
+    "chinese": "听力对我来说很难。",
+    "pinyin": "Tīnglì duì wǒ lái shuō hěn nán.",
+    "english": "Listening is difficult for me.",
+    "tags": [
+      "study",
+      "listening"
+    ]
+  },
+  {
+    "id": "speaking-practice",
+    "chinese": "我想练口语。",
+    "pinyin": "Wǒ xiǎng liàn kǒuyǔ.",
+    "english": "I want to practice speaking.",
+    "tags": [
+      "study",
+      "speaking"
+    ]
+  },
+  {
+    "id": "read-article",
+    "chinese": "我在阅读一篇文章。",
+    "pinyin": "Wǒ zài yuèdú yì piān wénzhāng.",
+    "english": "I am reading an article.",
+    "tags": [
+      "study",
+      "reading"
+    ]
+  },
+  {
+    "id": "write-diary",
+    "chinese": "我用中文写日记。",
+    "pinyin": "Wǒ yòng Zhōngwén xiě rìjì.",
+    "english": "I write a diary in Chinese.",
+    "tags": [
+      "study",
+      "writing"
+    ]
+  },
+  {
+    "id": "use-flashcards",
+    "chinese": "我用单词卡复习。",
+    "pinyin": "Wǒ yòng dāncíkǎ fùxí.",
+    "english": "I review with flashcards.",
+    "tags": [
+      "study",
+      "vocab"
+    ]
+  },
+  {
+    "id": "study-method",
+    "chinese": "这个方法很有效。",
+    "pinyin": "Zhège fāngfǎ hěn yǒuxiào.",
+    "english": "This method is effective.",
+    "tags": [
+      "study",
+      "method"
+    ]
+  },
+  {
+    "id": "take-break",
+    "chinese": "我需要休息五分钟。",
+    "pinyin": "Wǒ xūyào xiūxi wǔ fēnzhōng.",
+    "english": "I need to rest for five minutes.",
+    "tags": [
+      "study",
+      "routine"
+    ]
+  }
+]

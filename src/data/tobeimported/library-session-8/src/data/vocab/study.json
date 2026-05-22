@@ -1,0 +1,352 @@
+[
+  {
+    "id": "study",
+    "chinese": "学习",
+    "pinyin": "xuéxí",
+    "english": "to study; study",
+    "type": "verb",
+    "hsk": 1,
+    "image": "study.webp",
+    "example": {
+      "chinese": "这个学习很重要。",
+      "pinyin": "Zhège xuéxí hěn zhòngyào.",
+      "english": "This to study; study is important."
+    }
+  },
+  {
+    "id": "review",
+    "chinese": "复习",
+    "pinyin": "fùxí",
+    "english": "to review",
+    "type": "verb",
+    "hsk": 4,
+    "image": "review.webp",
+    "example": {
+      "chinese": "这个复习很重要。",
+      "pinyin": "Zhège fùxí hěn zhòngyào.",
+      "english": "This to review is important."
+    }
+  },
+  {
+    "id": "preview",
+    "chinese": "预习",
+    "pinyin": "yùxí",
+    "english": "to preview lesson",
+    "type": "verb",
+    "hsk": 5,
+    "image": "preview.webp",
+    "example": {
+      "chinese": "这个预习很重要。",
+      "pinyin": "Zhège yùxí hěn zhòngyào.",
+      "english": "This to preview lesson is important."
+    }
+  },
+  {
+    "id": "memorize",
+    "chinese": "背",
+    "pinyin": "bèi",
+    "english": "to memorize; recite",
+    "type": "verb",
+    "hsk": 4,
+    "image": "memorize.webp",
+    "example": {
+      "chinese": "这个背很重要。",
+      "pinyin": "Zhège bèi hěn zhòngyào.",
+      "english": "This to memorize; recite is important."
+    }
+  },
+  {
+    "id": "practice",
+    "chinese": "练习",
+    "pinyin": "liànxí",
+    "english": "practice; exercise",
+    "type": "verb",
+    "hsk": 2,
+    "image": "practice.webp",
+    "example": {
+      "chinese": "这个练习很重要。",
+      "pinyin": "Zhège liànxí hěn zhòngyào.",
+      "english": "This practice; exercise is important."
+    }
+  },
+  {
+    "id": "notes",
+    "chinese": "笔记",
+    "pinyin": "bǐjì",
+    "english": "notes",
+    "type": "noun",
+    "hsk": 4,
+    "image": "notes.webp",
+    "example": {
+      "chinese": "这个笔记很重要。",
+      "pinyin": "Zhège bǐjì hěn zhòngyào.",
+      "english": "This notes is important."
+    }
+  },
+  {
+    "id": "dictionary",
+    "chinese": "词典",
+    "pinyin": "cídiǎn",
+    "english": "dictionary",
+    "type": "noun",
+    "hsk": 5,
+    "image": "dictionary.webp",
+    "example": {
+      "chinese": "这个词典很重要。",
+      "pinyin": "Zhège cídiǎn hěn zhòngyào.",
+      "english": "This dictionary is important."
+    }
+  },
+  {
+    "id": "word",
+    "chinese": "词",
+    "pinyin": "cí",
+    "english": "word",
+    "type": "noun",
+    "hsk": 3,
+    "image": "word.webp",
+    "example": {
+      "chinese": "这个词很重要。",
+      "pinyin": "Zhège cí hěn zhòngyào.",
+      "english": "This word is important."
+    }
+  },
+  {
+    "id": "sentence",
+    "chinese": "句子",
+    "pinyin": "jùzi",
+    "english": "sentence",
+    "type": "noun",
+    "hsk": 3,
+    "image": "sentence.webp",
+    "example": {
+      "chinese": "这个句子很重要。",
+      "pinyin": "Zhège jùzi hěn zhòngyào.",
+      "english": "This sentence is important."
+    }
+  },
+  {
+    "id": "character",
+    "chinese": "汉字",
+    "pinyin": "Hànzì",
+    "english": "Chinese character",
+    "type": "noun",
+    "hsk": 3,
+    "image": "character.webp",
+    "example": {
+      "chinese": "这个汉字很重要。",
+      "pinyin": "Zhège Hànzì hěn zhòngyào.",
+      "english": "This Chinese character is important."
+    }
+  },
+  {
+    "id": "pinyin",
+    "chinese": "拼音",
+    "pinyin": "pīnyīn",
+    "english": "pinyin",
+    "type": "noun",
+    "hsk": 4,
+    "image": "pinyin.webp",
+    "example": {
+      "chinese": "这个拼音很重要。",
+      "pinyin": "Zhège pīnyīn hěn zhòngyào.",
+      "english": "This pinyin is important."
+    }
+  },
+  {
+    "id": "tone",
+    "chinese": "声调",
+    "pinyin": "shēngdiào",
+    "english": "tone",
+    "type": "noun",
+    "hsk": 5,
+    "image": "tone.webp",
+    "example": {
+      "chinese": "这个声调很重要。",
+      "pinyin": "Zhège shēngdiào hěn zhòngyào.",
+      "english": "This tone is important."
+    }
+  },
+  {
+    "id": "meaning",
+    "chinese": "意思",
+    "pinyin": "yìsi",
+    "english": "meaning",
+    "type": "noun",
+    "hsk": 2,
+    "image": "meaning.webp",
+    "example": {
+      "chinese": "这个意思很重要。",
+      "pinyin": "Zhège yìsi hěn zhòngyào.",
+      "english": "This meaning is important."
+    }
+  },
+  {
+    "id": "method",
+    "chinese": "方法",
+    "pinyin": "fāngfǎ",
+    "english": "method",
+    "type": "noun",
+    "hsk": 3,
+    "image": "method.webp",
+    "example": {
+      "chinese": "这个方法很重要。",
+      "pinyin": "Zhège fāngfǎ hěn zhòngyào.",
+      "english": "This method is important."
+    }
+  },
+  {
+    "id": "goal",
+    "chinese": "目标",
+    "pinyin": "mùbiāo",
+    "english": "goal",
+    "type": "noun",
+    "hsk": 4,
+    "image": "goal.webp",
+    "example": {
+      "chinese": "这个目标很重要。",
+      "pinyin": "Zhège mùbiāo hěn zhòngyào.",
+      "english": "This goal is important."
+    }
+  },
+  {
+    "id": "plan",
+    "chinese": "计划",
+    "pinyin": "jìhuà",
+    "english": "plan",
+    "type": "noun",
+    "hsk": 3,
+    "image": "plan.webp",
+    "example": {
+      "chinese": "这个计划很重要。",
+      "pinyin": "Zhège jìhuà hěn zhòngyào.",
+      "english": "This plan is important."
+    }
+  },
+  {
+    "id": "progress",
+    "chinese": "进步",
+    "pinyin": "jìnbù",
+    "english": "progress",
+    "type": "noun",
+    "hsk": 3,
+    "image": "progress.webp",
+    "example": {
+      "chinese": "这个进步很重要。",
+      "pinyin": "Zhège jìnbù hěn zhòngyào.",
+      "english": "This progress is important."
+    }
+  },
+  {
+    "id": "mistake",
+    "chinese": "错误",
+    "pinyin": "cuòwù",
+    "english": "mistake",
+    "type": "noun",
+    "hsk": 4,
+    "image": "mistake.webp",
+    "example": {
+      "chinese": "这个错误很重要。",
+      "pinyin": "Zhège cuòwù hěn zhòngyào.",
+      "english": "This mistake is important."
+    }
+  },
+  {
+    "id": "correction",
+    "chinese": "改正",
+    "pinyin": "gǎizhèng",
+    "english": "correction; correct",
+    "type": "verb",
+    "hsk": 5,
+    "image": "correction.webp",
+    "example": {
+      "chinese": "这个改正很重要。",
+      "pinyin": "Zhège gǎizhèng hěn zhòngyào.",
+      "english": "This correction; correct is important."
+    }
+  },
+  {
+    "id": "translation",
+    "chinese": "翻译",
+    "pinyin": "fānyì",
+    "english": "translation; translate",
+    "type": "verb",
+    "hsk": 4,
+    "image": "translation.webp",
+    "example": {
+      "chinese": "这个翻译很重要。",
+      "pinyin": "Zhège fānyì hěn zhòngyào.",
+      "english": "This translation; translate is important."
+    }
+  },
+  {
+    "id": "listening",
+    "chinese": "听力",
+    "pinyin": "tīnglì",
+    "english": "listening ability",
+    "type": "noun",
+    "hsk": 4,
+    "image": "listening.webp",
+    "example": {
+      "chinese": "这个听力很重要。",
+      "pinyin": "Zhège tīnglì hěn zhòngyào.",
+      "english": "This listening ability is important."
+    }
+  },
+  {
+    "id": "speaking",
+    "chinese": "口语",
+    "pinyin": "kǒuyǔ",
+    "english": "spoken language",
+    "type": "noun",
+    "hsk": 5,
+    "image": "speaking.webp",
+    "example": {
+      "chinese": "这个口语很重要。",
+      "pinyin": "Zhège kǒuyǔ hěn zhòngyào.",
+      "english": "This spoken language is important."
+    }
+  },
+  {
+    "id": "reading",
+    "chinese": "阅读",
+    "pinyin": "yuèdú",
+    "english": "reading",
+    "type": "noun",
+    "hsk": 4,
+    "image": "reading.webp",
+    "example": {
+      "chinese": "这个阅读很重要。",
+      "pinyin": "Zhège yuèdú hěn zhòngyào.",
+      "english": "This reading is important."
+    }
+  },
+  {
+    "id": "writing",
+    "chinese": "写作",
+    "pinyin": "xiězuò",
+    "english": "writing",
+    "type": "noun",
+    "hsk": 5,
+    "image": "writing.webp",
+    "example": {
+      "chinese": "这个写作很重要。",
+      "pinyin": "Zhège xiězuò hěn zhòngyào.",
+      "english": "This writing is important."
+    }
+  },
+  {
+    "id": "flashcard",
+    "chinese": "单词卡",
+    "pinyin": "dāncíkǎ",
+    "english": "flashcard",
+    "type": "noun",
+    "hsk": 5,
+    "image": "flashcard.webp",
+    "example": {
+      "chinese": "这个单词卡很重要。",
+      "pinyin": "Zhège dāncíkǎ hěn zhòngyào.",
+      "english": "This flashcard is important."
+    }
+  }
+]

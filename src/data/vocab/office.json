@@ -1,0 +1,380 @@
+[
+  {
+    "id": "work",
+    "chinese": "工作",
+    "pinyin": "gōngzuò",
+    "english": "work / job",
+    "type": "noun",
+    "hsk": 2,
+    "image": "working.webp",
+    "example": {
+      "chinese": "你做什么工作？",
+      "pinyin": "Nǐ zuò shénme gōngzuò?",
+      "english": "What do you do for work?"
+    }
+  },
+  {
+    "id": "computer",
+    "chinese": "电脑",
+    "pinyin": "diànnǎo",
+    "english": "computer",
+    "type": "noun",
+    "hsk": 2,
+    "image": "computer.webp",
+    "example": {
+      "chinese": "我的电脑死机了。",
+      "pinyin": "Wǒ de diànnǎo sǐ jī le.",
+      "english": "My computer has crashed."
+    }
+  },
+  {
+    "id": "meeting",
+    "chinese": "会议",
+    "pinyin": "huìyì",
+    "english": "meeting",
+    "type": "noun",
+    "hsk": 3,
+    "image": "meeting.webp",
+    "example": {
+      "chinese": "下午三点有个会议。",
+      "pinyin": "Xiàwǔ sān diǎn yǒu gè huìyì.",
+      "english": "There's a meeting at three this afternoon."
+    }
+  },
+  {
+    "id": "colleague",
+    "chinese": "同事",
+    "pinyin": "tóngshì",
+    "english": "colleague / coworker",
+    "type": "noun",
+    "hsk": 3,
+    "image": "colleagues.webp",
+    "example": {
+      "chinese": "我的同事都很好相处。",
+      "pinyin": "Wǒ de tóngshì dōu hěn hǎo xiāngchǔ.",
+      "english": "My colleagues are all easy to get along with."
+    }
+  },
+  {
+    "id": "boss",
+    "chinese": "老板",
+    "pinyin": "lǎobǎn",
+    "english": "boss",
+    "type": "noun",
+    "hsk": 3,
+    "image": "boss.webp",
+    "example": {
+      "chinese": "老板今天心情不太好。",
+      "pinyin": "Lǎobǎn jīntiān xīnqíng bù tài hǎo.",
+      "english": "The boss is in a bad mood today."
+    }
+  },
+  {
+    "id": "email",
+    "chinese": "邮件",
+    "pinyin": "yóujiàn",
+    "english": "email",
+    "type": "noun",
+    "hsk": 3,
+    "image": "email.webp",
+    "example": {
+      "chinese": "我发邮件给你了，查一下。",
+      "pinyin": "Wǒ fā yóujiàn gěi nǐ le, chá yīxià.",
+      "english": "I've sent you an email — have a look."
+    }
+  },
+  {
+    "id": "document",
+    "chinese": "文件",
+    "pinyin": "wénjiàn",
+    "english": "document / file",
+    "type": "noun",
+    "hsk": 3,
+    "image": "document.webp",
+    "example": {
+      "chinese": "这份文件需要今天签好。",
+      "pinyin": "Zhè fèn wénjiàn xūyào jīntiān qiān hǎo.",
+      "english": "This document needs to be signed today."
+    }
+  },
+  {
+    "id": "overtime",
+    "chinese": "加班",
+    "pinyin": "jiābān",
+    "english": "overtime / to work late",
+    "type": "verb",
+    "hsk": 4,
+    "image": "overtime.webp",
+    "example": {
+      "chinese": "这周要加班，项目快截止了。",
+      "pinyin": "Zhè zhōu yào jiābān, xiàngmù kuài jiézhǐ le.",
+      "english": "I'm working overtime this week — the project deadline is coming up."
+    }
+  },
+  {
+    "id": "salary",
+    "chinese": "工资",
+    "pinyin": "gōngzī",
+    "english": "salary / wages",
+    "type": "noun",
+    "hsk": 4,
+    "image": "salary.webp",
+    "example": {
+      "chinese": "工资什么时候发？",
+      "pinyin": "Gōngzī shénme shíhou fā?",
+      "english": "When does the salary get paid?"
+    }
+  },
+  {
+    "id": "project",
+    "chinese": "项目",
+    "pinyin": "xiàngmù",
+    "english": "project",
+    "type": "noun",
+    "hsk": 4,
+    "image": "project.webp",
+    "example": {
+      "chinese": "这个项目很重要，不能出错。",
+      "pinyin": "Zhège xiàngmù hěn zhòngyào, bù néng chū cuò.",
+      "english": "This project is very important — we can't make mistakes."
+    }
+  },
+  {
+    "id": "report",
+    "chinese": "报告",
+    "pinyin": "bàogào",
+    "english": "report",
+    "type": "noun",
+    "hsk": 4,
+    "image": "report.webp",
+    "example": {
+      "chinese": "周报告明天早上要发出去。",
+      "pinyin": "Zhōu bàogào míngtiān zǎoshang yào fā chū qù.",
+      "english": "The weekly report needs to go out tomorrow morning."
+    }
+  },
+  {
+    "id": "conference-room",
+    "chinese": "会议室",
+    "pinyin": "huìyìshì",
+    "english": "conference room",
+    "type": "noun",
+    "hsk": 4,
+    "image": "conference-room.webp",
+    "example": {
+      "chinese": "会议室在三楼，已经预订好了。",
+      "pinyin": "Huìyìshì zài sān lóu, yǐjīng yùdìng hǎo le.",
+      "english": "The conference room is on the third floor — it's already booked."
+    }
+  },
+  {
+    "id": "client",
+    "chinese": "客户",
+    "pinyin": "kèhù",
+    "english": "client / customer",
+    "type": "noun",
+    "hsk": 4,
+    "image": "client.webp",
+    "example": {
+      "chinese": "客户下午来参观，要准备好。",
+      "pinyin": "Kèhù xiàwǔ lái cānguān, yào zhǔnbèi hǎo.",
+      "english": "The client is visiting this afternoon — we need to be ready."
+    }
+  },
+  {
+    "id": "print",
+    "chinese": "打印",
+    "pinyin": "dǎyìn",
+    "english": "to print",
+    "type": "verb",
+    "hsk": 4,
+    "image": "printing.webp",
+    "example": {
+      "chinese": "帮我打印十份报告。",
+      "pinyin": "Bāng wǒ dǎyìn shí fèn bàogào.",
+      "english": "Print ten copies of the report for me."
+    }
+  },
+  {
+    "id": "keyboard",
+    "chinese": "键盘",
+    "pinyin": "jiànpán",
+    "english": "keyboard",
+    "type": "noun",
+    "hsk": 4,
+    "image": "keyboard.webp",
+    "example": {
+      "chinese": "我的键盘有几个键坏了。",
+      "pinyin": "Wǒ de jiànpán yǒu jǐ gè jiàn huài le.",
+      "english": "A few keys on my keyboard are broken."
+    }
+  },
+  {
+    "id": "mouse",
+    "chinese": "鼠标",
+    "pinyin": "shǔbiāo",
+    "english": "computer mouse",
+    "type": "noun",
+    "hsk": 4,
+    "image": "computer-mouse.webp",
+    "example": {
+      "chinese": "鼠标没电了，需要充电。",
+      "pinyin": "Shǔbiāo méi diàn le, xūyào chōngdiàn.",
+      "english": "The mouse has run out of battery — it needs charging."
+    }
+  },
+  {
+    "id": "schedule",
+    "chinese": "日程",
+    "pinyin": "rìchéng",
+    "english": "schedule / agenda",
+    "type": "noun",
+    "hsk": 5,
+    "image": "schedule.webp",
+    "example": {
+      "chinese": "我明天的日程排得很满。",
+      "pinyin": "Wǒ míngtiān de rìchéng pái de hěn mǎn.",
+      "english": "My schedule tomorrow is packed."
+    }
+  },
+  {
+    "id": "annual-leave",
+    "chinese": "年假",
+    "pinyin": "niánjià",
+    "english": "annual leave",
+    "type": "noun",
+    "hsk": 5,
+    "image": "annual-leave.webp",
+    "example": {
+      "chinese": "我下周请年假，去旅游。",
+      "pinyin": "Wǒ xià zhōu qǐng niánjià, qù lǚyóu.",
+      "english": "I'm taking annual leave next week to travel."
+    }
+  },
+  {
+    "id": "promoted",
+    "chinese": "升职",
+    "pinyin": "shēngzhí",
+    "english": "to be promoted",
+    "type": "verb",
+    "hsk": 5,
+    "image": "promotion.webp",
+    "example": {
+      "chinese": "恭喜你升职了！",
+      "pinyin": "Gōngxǐ nǐ shēngzhí le!",
+      "english": "Congratulations on your promotion!"
+    }
+  },
+  {
+    "id": "resign",
+    "chinese": "辞职",
+    "pinyin": "cízhí",
+    "english": "to resign / to quit",
+    "type": "verb",
+    "hsk": 5,
+    "image": "resigning.webp",
+    "example": {
+      "chinese": "他昨天提交了辞职信。",
+      "pinyin": "Tā zuótiān tíjiāo le cízhí xìn.",
+      "english": "He handed in his resignation letter yesterday."
+    }
+  },
+  {
+    "id": "contract",
+    "chinese": "合同",
+    "pinyin": "hétong",
+    "english": "contract",
+    "type": "noun",
+    "hsk": 5,
+    "image": "contract.webp",
+    "example": {
+      "chinese": "合同签好了吗？",
+      "pinyin": "Hétong qiān hǎo le ma?",
+      "english": "Has the contract been signed?"
+    }
+  },
+  {
+    "id": "deadline",
+    "chinese": "截止日期",
+    "pinyin": "jiézhǐ rìqī",
+    "english": "deadline",
+    "type": "noun",
+    "hsk": 6,
+    "image": "deadline.webp",
+    "example": {
+      "chinese": "截止日期是周五，时间不多了。",
+      "pinyin": "Jiézhǐ rìqī shì zhōuwǔ, shíjiān bù duō le.",
+      "english": "The deadline is Friday — we're running out of time."
+    }
+  },
+  {
+    "id": "presentation",
+    "chinese": "汇报",
+    "pinyin": "huìbào",
+    "english": "presentation / briefing",
+    "type": "noun",
+    "hsk": 5,
+    "image": "presentation.webp",
+    "example": {
+      "chinese": "我明天要做季度汇报。",
+      "pinyin": "Wǒ míngtiān yào zuò jìdù huìbào.",
+      "english": "I have a quarterly presentation tomorrow."
+    }
+  },
+  {
+    "id": "photocopy",
+    "chinese": "复印",
+    "pinyin": "fùyìn",
+    "english": "to photocopy",
+    "type": "verb",
+    "hsk": 5,
+    "image": "photocopying.webp",
+    "example": {
+      "chinese": "帮我把这份文件复印三份。",
+      "pinyin": "Bāng wǒ bǎ zhè fèn wénjiàn fùyìn sān fèn.",
+      "english": "Make three photocopies of this document for me."
+    }
+  },
+  {
+    "id": "negotiate",
+    "chinese": "谈判",
+    "pinyin": "tánpàn",
+    "english": "to negotiate",
+    "type": "verb",
+    "hsk": 5,
+    "image": "negotiating.webp",
+    "example": {
+      "chinese": "价格还在谈判中。",
+      "pinyin": "Jiàgé hái zài tánpàn zhōng.",
+      "english": "The price is still under negotiation."
+    }
+  },
+  {
+    "id": "printer",
+    "chinese": "打印机",
+    "pinyin": "dǎyìnjī",
+    "english": "printer",
+    "type": "noun",
+    "hsk": 4,
+    "image": "printer.webp",
+    "example": {
+      "chinese": "打印机卡纸了。",
+      "pinyin": "Dǎyìnjī qiǎ zhǐ le.",
+      "english": "The printer is jammed."
+    }
+  },
+  {
+    "id": "wechat-work",
+    "chinese": "企业微信",
+    "pinyin": "qǐyè wēixìn",
+    "english": "WeCom / WeChat Work",
+    "type": "noun",
+    "hsk": 6,
+    "image": "wecom.webp",
+    "example": {
+      "chinese": "我发了企业微信给你，看一下。",
+      "pinyin": "Wǒ fā le qǐyè wēixìn gěi nǐ, kàn yīxià.",
+      "english": "I sent you a message on WeCom — check it."
+    }
+  }
+]

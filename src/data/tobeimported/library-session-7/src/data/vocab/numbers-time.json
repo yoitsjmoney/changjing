@@ -1,0 +1,352 @@
+[
+  {
+    "id": "zero",
+    "chinese": "零",
+    "pinyin": "líng",
+    "english": "zero",
+    "type": "noun",
+    "hsk": 1,
+    "image": "zero.webp",
+    "example": {
+      "chinese": "我在学习“零”这个词。",
+      "pinyin": "Wǒ zài xuéxí “零” zhège cí.",
+      "english": "I am learning the word “zero”."
+    }
+  },
+  {
+    "id": "one",
+    "chinese": "一",
+    "pinyin": "yī",
+    "english": "one",
+    "type": "noun",
+    "hsk": 1,
+    "image": "one.webp",
+    "example": {
+      "chinese": "我在学习“一”这个词。",
+      "pinyin": "Wǒ zài xuéxí “一” zhège cí.",
+      "english": "I am learning the word “one”."
+    }
+  },
+  {
+    "id": "two",
+    "chinese": "二",
+    "pinyin": "èr",
+    "english": "two",
+    "type": "noun",
+    "hsk": 1,
+    "image": "two.webp",
+    "example": {
+      "chinese": "我在学习“二”这个词。",
+      "pinyin": "Wǒ zài xuéxí “二” zhège cí.",
+      "english": "I am learning the word “two”."
+    }
+  },
+  {
+    "id": "two-liang",
+    "chinese": "两",
+    "pinyin": "liǎng",
+    "english": "two / a couple of",
+    "type": "noun",
+    "hsk": 1,
+    "image": "two-liang.webp",
+    "example": {
+      "chinese": "我在学习“两”这个词。",
+      "pinyin": "Wǒ zài xuéxí “两” zhège cí.",
+      "english": "I am learning the word “two / a couple of”."
+    }
+  },
+  {
+    "id": "three",
+    "chinese": "三",
+    "pinyin": "sān",
+    "english": "three",
+    "type": "noun",
+    "hsk": 1,
+    "image": "three.webp",
+    "example": {
+      "chinese": "我在学习“三”这个词。",
+      "pinyin": "Wǒ zài xuéxí “三” zhège cí.",
+      "english": "I am learning the word “three”."
+    }
+  },
+  {
+    "id": "ten",
+    "chinese": "十",
+    "pinyin": "shí",
+    "english": "ten",
+    "type": "noun",
+    "hsk": 1,
+    "image": "ten.webp",
+    "example": {
+      "chinese": "我在学习“十”这个词。",
+      "pinyin": "Wǒ zài xuéxí “十” zhège cí.",
+      "english": "I am learning the word “ten”."
+    }
+  },
+  {
+    "id": "hundred",
+    "chinese": "百",
+    "pinyin": "bǎi",
+    "english": "hundred",
+    "type": "noun",
+    "hsk": 2,
+    "image": "hundred.webp",
+    "example": {
+      "chinese": "我在学习“百”这个词。",
+      "pinyin": "Wǒ zài xuéxí “百” zhège cí.",
+      "english": "I am learning the word “hundred”."
+    }
+  },
+  {
+    "id": "thousand",
+    "chinese": "千",
+    "pinyin": "qiān",
+    "english": "thousand",
+    "type": "noun",
+    "hsk": 2,
+    "image": "thousand.webp",
+    "example": {
+      "chinese": "我在学习“千”这个词。",
+      "pinyin": "Wǒ zài xuéxí “千” zhège cí.",
+      "english": "I am learning the word “thousand”."
+    }
+  },
+  {
+    "id": "ten-thousand",
+    "chinese": "万",
+    "pinyin": "wàn",
+    "english": "ten thousand",
+    "type": "noun",
+    "hsk": 2,
+    "image": "ten-thousand.webp",
+    "example": {
+      "chinese": "我在学习“万”这个词。",
+      "pinyin": "Wǒ zài xuéxí “万” zhège cí.",
+      "english": "I am learning the word “ten thousand”."
+    }
+  },
+  {
+    "id": "number",
+    "chinese": "数字",
+    "pinyin": "shùzì",
+    "english": "number / digit",
+    "type": "noun",
+    "hsk": 3,
+    "image": "number.webp",
+    "example": {
+      "chinese": "我在学习“数字”这个词。",
+      "pinyin": "Wǒ zài xuéxí “数字” zhège cí.",
+      "english": "I am learning the word “number / digit”."
+    }
+  },
+  {
+    "id": "time",
+    "chinese": "时间",
+    "pinyin": "shíjiān",
+    "english": "time",
+    "type": "noun",
+    "hsk": 1,
+    "image": "time.webp",
+    "example": {
+      "chinese": "我在学习“时间”这个词。",
+      "pinyin": "Wǒ zài xuéxí “时间” zhège cí.",
+      "english": "I am learning the word “time”."
+    }
+  },
+  {
+    "id": "hour",
+    "chinese": "小时",
+    "pinyin": "xiǎoshí",
+    "english": "hour",
+    "type": "noun",
+    "hsk": 2,
+    "image": "hour.webp",
+    "example": {
+      "chinese": "我在学习“小时”这个词。",
+      "pinyin": "Wǒ zài xuéxí “小时” zhège cí.",
+      "english": "I am learning the word “hour”."
+    }
+  },
+  {
+    "id": "minute",
+    "chinese": "分钟",
+    "pinyin": "fēnzhōng",
+    "english": "minute",
+    "type": "noun",
+    "hsk": 2,
+    "image": "minute.webp",
+    "example": {
+      "chinese": "我在学习“分钟”这个词。",
+      "pinyin": "Wǒ zài xuéxí “分钟” zhège cí.",
+      "english": "I am learning the word “minute”."
+    }
+  },
+  {
+    "id": "second",
+    "chinese": "秒",
+    "pinyin": "miǎo",
+    "english": "second",
+    "type": "noun",
+    "hsk": 4,
+    "image": "second.webp",
+    "example": {
+      "chinese": "我在学习“秒”这个词。",
+      "pinyin": "Wǒ zài xuéxí “秒” zhège cí.",
+      "english": "I am learning the word “second”."
+    }
+  },
+  {
+    "id": "clock",
+    "chinese": "钟",
+    "pinyin": "zhōng",
+    "english": "clock",
+    "type": "noun",
+    "hsk": 3,
+    "image": "clock.webp",
+    "example": {
+      "chinese": "我在学习“钟”这个词。",
+      "pinyin": "Wǒ zài xuéxí “钟” zhège cí.",
+      "english": "I am learning the word “clock”."
+    }
+  },
+  {
+    "id": "oclock",
+    "chinese": "点",
+    "pinyin": "diǎn",
+    "english": "o’clock",
+    "type": "noun",
+    "hsk": 1,
+    "image": "oclock.webp",
+    "example": {
+      "chinese": "我在学习“点”这个词。",
+      "pinyin": "Wǒ zài xuéxí “点” zhège cí.",
+      "english": "I am learning the word “o’clock”."
+    }
+  },
+  {
+    "id": "half",
+    "chinese": "半",
+    "pinyin": "bàn",
+    "english": "half",
+    "type": "noun",
+    "hsk": 1,
+    "image": "half.webp",
+    "example": {
+      "chinese": "我在学习“半”这个词。",
+      "pinyin": "Wǒ zài xuéxí “半” zhège cí.",
+      "english": "I am learning the word “half”."
+    }
+  },
+  {
+    "id": "quarter",
+    "chinese": "刻",
+    "pinyin": "kè",
+    "english": "quarter hour",
+    "type": "noun",
+    "hsk": 4,
+    "image": "quarter.webp",
+    "example": {
+      "chinese": "我在学习“刻”这个词。",
+      "pinyin": "Wǒ zài xuéxí “刻” zhège cí.",
+      "english": "I am learning the word “quarter hour”."
+    }
+  },
+  {
+    "id": "morning",
+    "chinese": "早上",
+    "pinyin": "zǎoshang",
+    "english": "morning",
+    "type": "noun",
+    "hsk": 1,
+    "image": "morning.webp",
+    "example": {
+      "chinese": "我在学习“早上”这个词。",
+      "pinyin": "Wǒ zài xuéxí “早上” zhège cí.",
+      "english": "I am learning the word “morning”."
+    }
+  },
+  {
+    "id": "noon",
+    "chinese": "中午",
+    "pinyin": "zhōngwǔ",
+    "english": "noon",
+    "type": "noun",
+    "hsk": 1,
+    "image": "noon.webp",
+    "example": {
+      "chinese": "我在学习“中午”这个词。",
+      "pinyin": "Wǒ zài xuéxí “中午” zhège cí.",
+      "english": "I am learning the word “noon”."
+    }
+  },
+  {
+    "id": "afternoon",
+    "chinese": "下午",
+    "pinyin": "xiàwǔ",
+    "english": "afternoon",
+    "type": "noun",
+    "hsk": 1,
+    "image": "afternoon.webp",
+    "example": {
+      "chinese": "我在学习“下午”这个词。",
+      "pinyin": "Wǒ zài xuéxí “下午” zhège cí.",
+      "english": "I am learning the word “afternoon”."
+    }
+  },
+  {
+    "id": "evening",
+    "chinese": "晚上",
+    "pinyin": "wǎnshang",
+    "english": "evening",
+    "type": "noun",
+    "hsk": 1,
+    "image": "evening.webp",
+    "example": {
+      "chinese": "我在学习“晚上”这个词。",
+      "pinyin": "Wǒ zài xuéxí “晚上” zhège cí.",
+      "english": "I am learning the word “evening”."
+    }
+  },
+  {
+    "id": "today",
+    "chinese": "今天",
+    "pinyin": "jīntiān",
+    "english": "today",
+    "type": "noun",
+    "hsk": 1,
+    "image": "today.webp",
+    "example": {
+      "chinese": "我在学习“今天”这个词。",
+      "pinyin": "Wǒ zài xuéxí “今天” zhège cí.",
+      "english": "I am learning the word “today”."
+    }
+  },
+  {
+    "id": "tomorrow",
+    "chinese": "明天",
+    "pinyin": "míngtiān",
+    "english": "tomorrow",
+    "type": "noun",
+    "hsk": 1,
+    "image": "tomorrow.webp",
+    "example": {
+      "chinese": "我在学习“明天”这个词。",
+      "pinyin": "Wǒ zài xuéxí “明天” zhège cí.",
+      "english": "I am learning the word “tomorrow”."
+    }
+  },
+  {
+    "id": "appointment",
+    "chinese": "预约",
+    "pinyin": "yùyuē",
+    "english": "appointment / booking",
+    "type": "noun",
+    "hsk": 4,
+    "image": "appointment.webp",
+    "example": {
+      "chinese": "我在学习“预约”这个词。",
+      "pinyin": "Wǒ zài xuéxí “预约” zhège cí.",
+      "english": "I am learning the word “appointment / booking”."
+    }
+  }
+]

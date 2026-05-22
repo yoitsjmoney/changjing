@@ -1,0 +1,380 @@
+[
+  {
+    "id": "buy",
+    "chinese": "买",
+    "pinyin": "mǎi",
+    "english": "to buy",
+    "type": "verb",
+    "hsk": 1,
+    "image": "buying.webp",
+    "example": {
+      "chinese": "我想买一些水果。",
+      "pinyin": "Wǒ xiǎng mǎi yīxiē shuǐguǒ.",
+      "english": "I'd like to buy some fruit."
+    }
+  },
+  {
+    "id": "milk",
+    "chinese": "牛奶",
+    "pinyin": "niúnǎi",
+    "english": "milk",
+    "type": "noun",
+    "hsk": 2,
+    "image": "milk.webp",
+    "example": {
+      "chinese": "牛奶放在冷藏区。",
+      "pinyin": "Niúnǎi fàng zài lěngcáng qū.",
+      "english": "Milk is in the refrigerated section."
+    }
+  },
+  {
+    "id": "bread",
+    "chinese": "面包",
+    "pinyin": "miànbāo",
+    "english": "bread",
+    "type": "noun",
+    "hsk": 2,
+    "image": "bread.webp",
+    "example": {
+      "chinese": "这个面包是今天新鲜出炉的。",
+      "pinyin": "Zhège miànbāo shì jīntiān xīnxiān chūlú de.",
+      "english": "This bread is freshly baked today."
+    }
+  },
+  {
+    "id": "fruit",
+    "chinese": "水果",
+    "pinyin": "shuǐguǒ",
+    "english": "fruit",
+    "type": "noun",
+    "hsk": 2,
+    "image": "fruit-bowl.webp",
+    "example": {
+      "chinese": "水果区在哪里？",
+      "pinyin": "Shuǐguǒ qū zài nǎlǐ?",
+      "english": "Where is the fruit section?"
+    }
+  },
+  {
+    "id": "sell",
+    "chinese": "卖",
+    "pinyin": "mài",
+    "english": "to sell",
+    "type": "verb",
+    "hsk": 2,
+    "image": "selling.webp",
+    "example": {
+      "chinese": "这里卖进口食品吗？",
+      "pinyin": "Zhèlǐ mài jìnkǒu shípǐn ma?",
+      "english": "Do they sell imported food here?"
+    }
+  },
+  {
+    "id": "bag",
+    "chinese": "袋子",
+    "pinyin": "dàizi",
+    "english": "bag",
+    "type": "noun",
+    "hsk": 2,
+    "image": "shopping-bag.webp",
+    "example": {
+      "chinese": "需要袋子吗？",
+      "pinyin": "Xūyào dàizi ma?",
+      "english": "Do you need a bag?"
+    }
+  },
+  {
+    "id": "price",
+    "chinese": "价格",
+    "pinyin": "jiàgé",
+    "english": "price",
+    "type": "noun",
+    "hsk": 3,
+    "image": "price-tag.webp",
+    "example": {
+      "chinese": "这个价格合理吗？",
+      "pinyin": "Zhège jiàgé hélǐ ma?",
+      "english": "Is this price reasonable?"
+    }
+  },
+  {
+    "id": "vegetables",
+    "chinese": "蔬菜",
+    "pinyin": "shūcài",
+    "english": "vegetables",
+    "type": "noun",
+    "hsk": 3,
+    "image": "vegetables.webp",
+    "example": {
+      "chinese": "蔬菜区在超市后面。",
+      "pinyin": "Shūcài qū zài chāoshì hòumiàn.",
+      "english": "The vegetable section is at the back of the supermarket."
+    }
+  },
+  {
+    "id": "drinks",
+    "chinese": "饮料",
+    "pinyin": "yǐnliào",
+    "english": "drinks / beverages",
+    "type": "noun",
+    "hsk": 3,
+    "image": "drinks.webp",
+    "example": {
+      "chinese": "饮料买一送一。",
+      "pinyin": "Yǐnliào mǎi yī sòng yī.",
+      "english": "Drinks are buy one get one free."
+    }
+  },
+  {
+    "id": "choose",
+    "chinese": "选",
+    "pinyin": "xuǎn",
+    "english": "to choose / to select",
+    "type": "verb",
+    "hsk": 3,
+    "image": "choosing.webp",
+    "example": {
+      "chinese": "你自己选一个。",
+      "pinyin": "Nǐ zìjǐ xuǎn yī gè.",
+      "english": "Pick one yourself."
+    }
+  },
+  {
+    "id": "discount",
+    "chinese": "打折",
+    "pinyin": "dǎ zhé",
+    "english": "discount / on sale",
+    "type": "verb",
+    "hsk": 4,
+    "image": "discount-tag.webp",
+    "example": {
+      "chinese": "这个现在打八折。",
+      "pinyin": "Zhège xiànzài dǎ bā zhé.",
+      "english": "This is currently 20% off."
+    }
+  },
+  {
+    "id": "snacks",
+    "chinese": "零食",
+    "pinyin": "língshí",
+    "english": "snacks",
+    "type": "noun",
+    "hsk": 4,
+    "image": "snacks.webp",
+    "example": {
+      "chinese": "零食区在哪里？",
+      "pinyin": "Língshí qū zài nǎlǐ?",
+      "english": "Where are the snacks?"
+    }
+  },
+  {
+    "id": "instant-noodles",
+    "chinese": "方便面",
+    "pinyin": "fāngbiànmiàn",
+    "english": "instant noodles",
+    "type": "noun",
+    "hsk": 4,
+    "image": "instant-noodles.webp",
+    "example": {
+      "chinese": "方便面是留着备用的。",
+      "pinyin": "Fāngbiànmiàn shì liú zhe bèiyòng de.",
+      "english": "The instant noodles are kept as a backup."
+    }
+  },
+  {
+    "id": "imported",
+    "chinese": "进口",
+    "pinyin": "jìnkǒu",
+    "english": "imported",
+    "type": "adjective",
+    "hsk": 4,
+    "image": "imported-goods.webp",
+    "example": {
+      "chinese": "这是进口商品，贵一点。",
+      "pinyin": "Zhè shì jìnkǒu shāngpǐn, guì yīdiǎn.",
+      "english": "This is an imported product — it's a bit pricier."
+    }
+  },
+  {
+    "id": "scan",
+    "chinese": "扫",
+    "pinyin": "sǎo",
+    "english": "to scan",
+    "type": "verb",
+    "hsk": 4,
+    "image": "scanning-barcode.webp",
+    "example": {
+      "chinese": "请扫一下条形码。",
+      "pinyin": "Qǐng sǎo yīxià tiáoxíngmǎ.",
+      "english": "Please scan the barcode."
+    }
+  },
+  {
+    "id": "checkout",
+    "chinese": "收银台",
+    "pinyin": "shōuyíntái",
+    "english": "checkout / cashier counter",
+    "type": "noun",
+    "hsk": 5,
+    "image": "checkout-counter.webp",
+    "example": {
+      "chinese": "收银台在超市入口旁边。",
+      "pinyin": "Shōuyíntái zài chāoshì rùkǒu pángbiān.",
+      "english": "The checkout is next to the supermarket entrance."
+    }
+  },
+  {
+    "id": "shopping-cart",
+    "chinese": "购物车",
+    "pinyin": "gòuwùchē",
+    "english": "shopping cart / trolley",
+    "type": "noun",
+    "hsk": 5,
+    "image": "shopping-cart.webp",
+    "example": {
+      "chinese": "我去拿一辆购物车。",
+      "pinyin": "Wǒ qù ná yī liàng gòuwùchē.",
+      "english": "I'll go grab a shopping trolley."
+    }
+  },
+  {
+    "id": "shopping-basket",
+    "chinese": "购物篮",
+    "pinyin": "gòuwùlán",
+    "english": "shopping basket",
+    "type": "noun",
+    "hsk": 5,
+    "image": "shopping-basket.webp",
+    "example": {
+      "chinese": "东西不多，用购物篮就行了。",
+      "pinyin": "Dōngxi bù duō, yòng gòuwùlán jiù xíng le.",
+      "english": "We don't have much — a basket will do."
+    }
+  },
+  {
+    "id": "shelf",
+    "chinese": "货架",
+    "pinyin": "huòjià",
+    "english": "shelf / shelving",
+    "type": "noun",
+    "hsk": 5,
+    "image": "supermarket-shelf.webp",
+    "example": {
+      "chinese": "酱油在第三个货架上。",
+      "pinyin": "Jiàngyóu zài dì sān gè huòjià shàng.",
+      "english": "The soy sauce is on the third shelf."
+    }
+  },
+  {
+    "id": "membership-card",
+    "chinese": "会员卡",
+    "pinyin": "huìyuánkǎ",
+    "english": "membership card / loyalty card",
+    "type": "noun",
+    "hsk": 5,
+    "image": "membership-card.webp",
+    "example": {
+      "chinese": "有会员卡可以打折。",
+      "pinyin": "Yǒu huìyuánkǎ kěyǐ dǎ zhé.",
+      "english": "You get a discount with a membership card."
+    }
+  },
+  {
+    "id": "plastic-bag",
+    "chinese": "塑料袋",
+    "pinyin": "sùliàodài",
+    "english": "plastic bag",
+    "type": "noun",
+    "hsk": 5,
+    "image": "plastic-bag.webp",
+    "example": {
+      "chinese": "塑料袋要收费的。",
+      "pinyin": "Sùliàodài yào shōufèi de.",
+      "english": "Plastic bags cost extra."
+    }
+  },
+  {
+    "id": "reusable-bag",
+    "chinese": "环保袋",
+    "pinyin": "huánbǎodài",
+    "english": "reusable bag / eco bag",
+    "type": "noun",
+    "hsk": 6,
+    "image": "reusable-bag.webp",
+    "example": {
+      "chinese": "我自己带了环保袋。",
+      "pinyin": "Wǒ zìjǐ dài le huánbǎodài.",
+      "english": "I brought my own reusable bag."
+    }
+  },
+  {
+    "id": "expiry-date",
+    "chinese": "保质期",
+    "pinyin": "bǎozhìqī",
+    "english": "expiry date / best before",
+    "type": "noun",
+    "hsk": 6,
+    "image": "expiry-date.webp",
+    "example": {
+      "chinese": "先查一下保质期。",
+      "pinyin": "Xiān chá yīxià bǎozhìqī.",
+      "english": "Check the expiry date first."
+    }
+  },
+  {
+    "id": "self-checkout",
+    "chinese": "自助结账",
+    "pinyin": "zìzhù jiézhàng",
+    "english": "self-checkout",
+    "type": "noun",
+    "hsk": 6,
+    "image": "self-checkout.webp",
+    "example": {
+      "chinese": "可以用自助结账，不用排队。",
+      "pinyin": "Kěyǐ yòng zìzhù jiézhàng, búyòng páiduì.",
+      "english": "You can use self-checkout — no need to queue."
+    }
+  },
+  {
+    "id": "promotion",
+    "chinese": "促销",
+    "pinyin": "cùxiāo",
+    "english": "promotion / special offer",
+    "type": "noun",
+    "hsk": 5,
+    "image": "promotion-sign.webp",
+    "example": {
+      "chinese": "这款产品正在做促销。",
+      "pinyin": "Zhè kuǎn chǎnpǐn zhèngzài zuò cùxiāo.",
+      "english": "This product is on promotion."
+    }
+  },
+  {
+    "id": "queue",
+    "chinese": "排队",
+    "pinyin": "páiduì",
+    "english": "to queue / to line up",
+    "type": "verb",
+    "hsk": 4,
+    "image": "queue.webp",
+    "example": {
+      "chinese": "收银台要排队。",
+      "pinyin": "Shōuyíntái yào páiduì.",
+      "english": "You need to queue at the checkout."
+    }
+  },
+  {
+    "id": "flour",
+    "chinese": "面粉",
+    "pinyin": "miànfěn",
+    "english": "flour",
+    "type": "noun",
+    "hsk": 5,
+    "image": "flour.webp",
+    "example": {
+      "chinese": "做饺子需要买面粉。",
+      "pinyin": "Zuò jiǎozi xūyào mǎi miànfěn.",
+      "english": "I need to buy flour to make dumplings."
+    }
+  }
+]

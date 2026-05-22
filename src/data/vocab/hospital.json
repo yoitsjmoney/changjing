@@ -1,0 +1,366 @@
+[
+  {
+    "id": "doctor",
+    "chinese": "医生",
+    "pinyin": "yīshēng",
+    "english": "doctor",
+    "type": "noun",
+    "hsk": 2,
+    "image": "doctor.webp",
+    "example": {
+      "chinese": "我需要看医生。",
+      "pinyin": "Wǒ xūyào kàn yīshēng.",
+      "english": "I need to see a doctor."
+    }
+  },
+  {
+    "id": "sick",
+    "chinese": "生病",
+    "pinyin": "shēngbìng",
+    "english": "to be sick / to fall ill",
+    "type": "verb",
+    "hsk": 3,
+    "image": "sick-person.webp",
+    "example": {
+      "chinese": "我生病了，需要休息。",
+      "pinyin": "Wǒ shēngbìng le, xūyào xiūxi.",
+      "english": "I'm sick — I need to rest."
+    }
+  },
+  {
+    "id": "pain",
+    "chinese": "疼",
+    "pinyin": "téng",
+    "english": "pain / to ache",
+    "type": "verb",
+    "hsk": 3,
+    "image": "pain.webp",
+    "example": {
+      "chinese": "很疼，受不了了。",
+      "pinyin": "Hěn téng, shòu bù liǎo le.",
+      "english": "It's very painful — I can't take it."
+    }
+  },
+  {
+    "id": "fever",
+    "chinese": "发烧",
+    "pinyin": "fāshāo",
+    "english": "fever / to have a fever",
+    "type": "verb",
+    "hsk": 3,
+    "image": "fever.webp",
+    "example": {
+      "chinese": "我发烧了，三十八度五。",
+      "pinyin": "Wǒ fāshāo le, sānshíbā dù wǔ.",
+      "english": "I have a fever — 38.5 degrees."
+    }
+  },
+  {
+    "id": "cold",
+    "chinese": "感冒",
+    "pinyin": "gǎnmào",
+    "english": "cold / flu",
+    "type": "noun",
+    "hsk": 3,
+    "image": "common-cold.webp",
+    "example": {
+      "chinese": "我感冒了，头痛流鼻涕。",
+      "pinyin": "Wǒ gǎnmào le, tóutòng liú bítì.",
+      "english": "I have a cold — headache and runny nose."
+    }
+  },
+  {
+    "id": "hospital",
+    "chinese": "医院",
+    "pinyin": "yīyuàn",
+    "english": "hospital",
+    "type": "noun",
+    "hsk": 3,
+    "image": "hospital.webp",
+    "example": {
+      "chinese": "最近的医院在哪里？",
+      "pinyin": "Zuìjìn de yīyuàn zài nǎlǐ?",
+      "english": "Where is the nearest hospital?"
+    }
+  },
+  {
+    "id": "nurse",
+    "chinese": "护士",
+    "pinyin": "hùshi",
+    "english": "nurse",
+    "type": "noun",
+    "hsk": 3,
+    "image": "nurse.webp",
+    "example": {
+      "chinese": "护士帮我量了体温。",
+      "pinyin": "Hùshi bāng wǒ liàng le tǐwēn.",
+      "english": "The nurse took my temperature."
+    }
+  },
+  {
+    "id": "cough",
+    "chinese": "咳嗽",
+    "pinyin": "késou",
+    "english": "cough / to cough",
+    "type": "verb",
+    "hsk": 4,
+    "image": "coughing.webp",
+    "example": {
+      "chinese": "我咳嗽了好几天了。",
+      "pinyin": "Wǒ késou le hǎo jǐ tiān le.",
+      "english": "I've been coughing for several days."
+    }
+  },
+  {
+    "id": "injection",
+    "chinese": "打针",
+    "pinyin": "dǎ zhēn",
+    "english": "injection / to have a jab",
+    "type": "verb",
+    "hsk": 4,
+    "image": "injection.webp",
+    "example": {
+      "chinese": "医生说我需要打针。",
+      "pinyin": "Yīshēng shuō wǒ xūyào dǎ zhēn.",
+      "english": "The doctor said I need an injection."
+    }
+  },
+  {
+    "id": "insurance",
+    "chinese": "保险",
+    "pinyin": "bǎoxiǎn",
+    "english": "insurance",
+    "type": "noun",
+    "hsk": 4,
+    "image": "insurance-card.webp",
+    "example": {
+      "chinese": "我有医疗保险，可以报销吗？",
+      "pinyin": "Wǒ yǒu yīliáo bǎoxiǎn, kěyǐ bàoxiāo ma?",
+      "english": "I have medical insurance — can I claim?"
+    }
+  },
+  {
+    "id": "cost",
+    "chinese": "费用",
+    "pinyin": "fèiyòng",
+    "english": "cost / fee",
+    "type": "noun",
+    "hsk": 4,
+    "image": "medical-bill.webp",
+    "example": {
+      "chinese": "这次看诊的费用是多少？",
+      "pinyin": "Zhè cì kànzhěn de fèiyòng shì duōshao?",
+      "english": "How much is the consultation fee?"
+    }
+  },
+  {
+    "id": "register",
+    "chinese": "挂号",
+    "pinyin": "guàhào",
+    "english": "to register / to book in (hospital)",
+    "type": "verb",
+    "hsk": 5,
+    "image": "hospital-registration.webp",
+    "example": {
+      "chinese": "先去挂号，再等叫号。",
+      "pinyin": "Xiān qù guàhào, zài děng jiào hào.",
+      "english": "Register first, then wait for your number to be called."
+    }
+  },
+  {
+    "id": "appointment",
+    "chinese": "预约",
+    "pinyin": "yùyuē",
+    "english": "appointment / to book",
+    "type": "verb",
+    "hsk": 5,
+    "image": "appointment.webp",
+    "example": {
+      "chinese": "我想预约明天上午的门诊。",
+      "pinyin": "Wǒ xiǎng yùyuē míngtiān shàngwǔ de ménzhěn.",
+      "english": "I'd like to book an outpatient appointment for tomorrow morning."
+    }
+  },
+  {
+    "id": "emergency",
+    "chinese": "急诊",
+    "pinyin": "jízhěn",
+    "english": "emergency / A&E",
+    "type": "noun",
+    "hsk": 5,
+    "image": "emergency-room.webp",
+    "example": {
+      "chinese": "我需要去急诊，情况很紧急。",
+      "pinyin": "Wǒ xūyào qù jízhěn, qíngkuàng hěn jǐnjí.",
+      "english": "I need to go to A&E — it's urgent."
+    }
+  },
+  {
+    "id": "outpatient",
+    "chinese": "门诊",
+    "pinyin": "ménzhěn",
+    "english": "outpatient clinic",
+    "type": "noun",
+    "hsk": 5,
+    "image": "outpatient-clinic.webp",
+    "example": {
+      "chinese": "内科门诊在二楼。",
+      "pinyin": "Nèikē ménzhěn zài èr lóu.",
+      "english": "The internal medicine outpatient clinic is on the second floor."
+    }
+  },
+  {
+    "id": "prescription",
+    "chinese": "处方",
+    "pinyin": "chǔfāng",
+    "english": "prescription",
+    "type": "noun",
+    "hsk": 5,
+    "image": "prescription.webp",
+    "example": {
+      "chinese": "医生给了我一张处方。",
+      "pinyin": "Yīshēng gěi le wǒ yī zhāng chǔfāng.",
+      "english": "The doctor gave me a prescription."
+    }
+  },
+  {
+    "id": "surgery",
+    "chinese": "手术",
+    "pinyin": "shǒushù",
+    "english": "surgery / operation",
+    "type": "noun",
+    "hsk": 5,
+    "image": "surgery.webp",
+    "example": {
+      "chinese": "医生说我需要做手术。",
+      "pinyin": "Yīshēng shuō wǒ xūyào zuò shǒushù.",
+      "english": "The doctor says I need surgery."
+    }
+  },
+  {
+    "id": "blood-test",
+    "chinese": "验血",
+    "pinyin": "yàn xuè",
+    "english": "blood test",
+    "type": "noun",
+    "hsk": 5,
+    "image": "blood-test.webp",
+    "example": {
+      "chinese": "医生让我去验血。",
+      "pinyin": "Yīshēng ràng wǒ qù yàn xuè.",
+      "english": "The doctor told me to get a blood test."
+    }
+  },
+  {
+    "id": "blood-pressure",
+    "chinese": "血压",
+    "pinyin": "xuèyā",
+    "english": "blood pressure",
+    "type": "noun",
+    "hsk": 5,
+    "image": "blood-pressure.webp",
+    "example": {
+      "chinese": "我的血压有点高。",
+      "pinyin": "Wǒ de xuèyā yǒudiǎn gāo.",
+      "english": "My blood pressure is a bit high."
+    }
+  },
+  {
+    "id": "xray",
+    "chinese": "X光",
+    "pinyin": "X guāng",
+    "english": "X-ray",
+    "type": "noun",
+    "hsk": 5,
+    "image": "xray.webp",
+    "example": {
+      "chinese": "需要拍一张X光片。",
+      "pinyin": "Xūyào pāi yī zhāng X guāng piàn.",
+      "english": "An X-ray needs to be taken."
+    }
+  },
+  {
+    "id": "drip",
+    "chinese": "打点滴",
+    "pinyin": "dǎ diǎndī",
+    "english": "IV drip",
+    "type": "verb",
+    "hsk": 5,
+    "image": "iv-drip.webp",
+    "example": {
+      "chinese": "医生让我打点滴补液。",
+      "pinyin": "Yīshēng ràng wǒ dǎ diǎndī bǔ yè.",
+      "english": "The doctor put me on a drip to rehydrate."
+    }
+  },
+  {
+    "id": "allergy",
+    "chinese": "过敏",
+    "pinyin": "guòmǐn",
+    "english": "allergy / allergic reaction",
+    "type": "noun",
+    "hsk": 5,
+    "image": "allergic-reaction.webp",
+    "example": {
+      "chinese": "我对青霉素过敏。",
+      "pinyin": "Wǒ duì qīngméisù guòmǐn.",
+      "english": "I'm allergic to penicillin."
+    }
+  },
+  {
+    "id": "diagnosis",
+    "chinese": "诊断",
+    "pinyin": "zhěnduàn",
+    "english": "diagnosis",
+    "type": "noun",
+    "hsk": 5,
+    "image": "diagnosis.webp",
+    "example": {
+      "chinese": "医生的诊断是轻度感冒。",
+      "pinyin": "Yīshēng de zhěnduàn shì qīngdù gǎnmào.",
+      "english": "The doctor's diagnosis is a mild cold."
+    }
+  },
+  {
+    "id": "ward",
+    "chinese": "病房",
+    "pinyin": "bìngfáng",
+    "english": "hospital ward",
+    "type": "noun",
+    "hsk": 5,
+    "image": "hospital-ward.webp",
+    "example": {
+      "chinese": "他住在三楼的病房。",
+      "pinyin": "Tā zhù zài sān lóu de bìngfáng.",
+      "english": "He's in the ward on the third floor."
+    }
+  },
+  {
+    "id": "dizziness",
+    "chinese": "头晕",
+    "pinyin": "tóuyūn",
+    "english": "dizziness / dizzy",
+    "type": "noun",
+    "hsk": 5,
+    "image": "dizzy.webp",
+    "example": {
+      "chinese": "我有点头晕，站起来时更明显。",
+      "pinyin": "Wǒ yǒudiǎn tóuyūn, zhàn qǐlái shí gèng míngxiǎn.",
+      "english": "I feel a bit dizzy — worse when I stand up."
+    }
+  },
+  {
+    "id": "nausea",
+    "chinese": "恶心",
+    "pinyin": "ěxīn",
+    "english": "nausea / nauseous",
+    "type": "noun",
+    "hsk": 5,
+    "image": "nausea.webp",
+    "example": {
+      "chinese": "我觉得很恶心，想吐。",
+      "pinyin": "Wǒ juéde hěn ěxīn, xiǎng tù.",
+      "english": "I feel very nauseous — like I'm going to vomit."
+    }
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "medicine",
+    "chinese": "药",
+    "pinyin": "yào",
+    "english": "medicine / medication",
+    "type": "noun",
+    "hsk": 2,
+    "image": "medicine.webp",
+    "example": {
+      "chinese": "这个药要饭后吃。",
+      "pinyin": "Zhège yào yào fàn hòu chī.",
+      "english": "Take this medicine after meals."
+    }
+  },
+  {
+    "id": "cold-medicine",
+    "chinese": "感冒药",
+    "pinyin": "gǎnmào yào",
+    "english": "cold medicine",
+    "type": "noun",
+    "hsk": 4,
+    "image": "cold-medicine.webp",
+    "example": {
+      "chinese": "我需要买感冒药。",
+      "pinyin": "Wǒ xūyào mǎi gǎnmào yào.",
+      "english": "I need to buy cold medicine."
+    }
+  },
+  {
+    "id": "tablet",
+    "chinese": "药片",
+    "pinyin": "yàopiàn",
+    "english": "tablet / pill",
+    "type": "noun",
+    "hsk": 4,
+    "image": "tablet-pill.webp",
+    "example": {
+      "chinese": "一次吃几片药片？",
+      "pinyin": "Yī cì chī jǐ piàn yàopiàn?",
+      "english": "How many tablets to take at once?"
+    }
+  },
+  {
+    "id": "painkiller",
+    "chinese": "止痛药",
+    "pinyin": "zhǐtòng yào",
+    "english": "painkiller",
+    "type": "noun",
+    "hsk": 5,
+    "image": "painkiller.webp",
+    "example": {
+      "chinese": "有没有止痛药？头很痛。",
+      "pinyin": "Yǒu méiyǒu zhǐtòng yào? Tóu hěn tòng.",
+      "english": "Do you have painkillers? My head is very sore."
+    }
+  },
+  {
+    "id": "fever-medicine",
+    "chinese": "退烧药",
+    "pinyin": "tuìshāo yào",
+    "english": "fever reducer",
+    "type": "noun",
+    "hsk": 5,
+    "image": "fever-medicine.webp",
+    "example": {
+      "chinese": "小孩发烧了，需要退烧药。",
+      "pinyin": "Xiǎohái fāshāo le, xūyào tuìshāo yào.",
+      "english": "The child has a fever — we need fever reducer."
+    }
+  },
+  {
+    "id": "capsule",
+    "chinese": "胶囊",
+    "pinyin": "jiāonáng",
+    "english": "capsule",
+    "type": "noun",
+    "hsk": 5,
+    "image": "capsule.webp",
+    "example": {
+      "chinese": "这个药是胶囊形式的。",
+      "pinyin": "Zhège yào shì jiāonáng xíngshì de.",
+      "english": "This medicine comes in capsule form."
+    }
+  },
+  {
+    "id": "ointment",
+    "chinese": "药膏",
+    "pinyin": "yàogāo",
+    "english": "ointment / cream",
+    "type": "noun",
+    "hsk": 5,
+    "image": "ointment.webp",
+    "example": {
+      "chinese": "这个药膏是消炎用的。",
+      "pinyin": "Zhège yàogāo shì xiāoyán yòng de.",
+      "english": "This ointment is for reducing inflammation."
+    }
+  },
+  {
+    "id": "syrup",
+    "chinese": "糖浆",
+    "pinyin": "tángjiāng",
+    "english": "syrup",
+    "type": "noun",
+    "hsk": 5,
+    "image": "cough-syrup.webp",
+    "example": {
+      "chinese": "儿童用的是糖浆，比较好喂。",
+      "pinyin": "Értóng yòng de shì tángjiāng, bǐjiào hǎo wèi.",
+      "english": "Children's medicine comes in syrup form — easier to give."
+    }
+  },
+  {
+    "id": "band-aid",
+    "chinese": "创可贴",
+    "pinyin": "chuāngkě tiē",
+    "english": "plaster / band-aid",
+    "type": "noun",
+    "hsk": 5,
+    "image": "band-aid.webp",
+    "example": {
+      "chinese": "手指破皮了，需要创可贴。",
+      "pinyin": "Shǒuzhǐ pò pí le, xūyào chuāngkě tiē.",
+      "english": "My finger is grazed — I need a plaster."
+    }
+  },
+  {
+    "id": "vitamin",
+    "chinese": "维生素",
+    "pinyin": "wéishēngsù",
+    "english": "vitamin",
+    "type": "noun",
+    "hsk": 5,
+    "image": "vitamins.webp",
+    "example": {
+      "chinese": "我每天吃维生素C。",
+      "pinyin": "Wǒ měitiān chī wéishēngsù C.",
+      "english": "I take vitamin C every day."
+    }
+  },
+  {
+    "id": "thermometer",
+    "chinese": "体温计",
+    "pinyin": "tǐwēnjì",
+    "english": "thermometer",
+    "type": "noun",
+    "hsk": 5,
+    "image": "thermometer.webp",
+    "example": {
+      "chinese": "用体温计量一下体温。",
+      "pinyin": "Yòng tǐwēnjì liàng yīxià tǐwēn.",
+      "english": "Use the thermometer to check your temperature."
+    }
+  },
+  {
+    "id": "antibiotic",
+    "chinese": "抗生素",
+    "pinyin": "kàngshēngsù",
+    "english": "antibiotic",
+    "type": "noun",
+    "hsk": 6,
+    "image": "antibiotics.webp",
+    "example": {
+      "chinese": "这是处方药——抗生素，需要处方才能买。",
+      "pinyin": "Zhè shì chǔfāng yào——kàngshēngsù, xūyào chǔfāng cái néng mǎi.",
+      "english": "This is a prescription drug — antibiotics require a prescription to buy."
+    }
+  },
+  {
+    "id": "dosage",
+    "chinese": "剂量",
+    "pinyin": "jìliàng",
+    "english": "dosage",
+    "type": "noun",
+    "hsk": 6,
+    "image": "dosage.webp",
+    "example": {
+      "chinese": "按照说明书上的剂量服用。",
+      "pinyin": "Ànzhào shuōmíngshū shàng de jìliàng fúyòng.",
+      "english": "Take it according to the dosage on the instructions."
+    }
+  },
+  {
+    "id": "side-effects",
+    "chinese": "副作用",
+    "pinyin": "fùzuòyòng",
+    "english": "side effects",
+    "type": "noun",
+    "hsk": 6,
+    "image": "side-effects.webp",
+    "example": {
+      "chinese": "这个药有什么副作用？",
+      "pinyin": "Zhège yào yǒu shénme fùzuòyòng?",
+      "english": "What are the side effects of this medicine?"
+    }
+  },
+  {
+    "id": "prescription-drug",
+    "chinese": "处方药",
+    "pinyin": "chǔfāng yào",
+    "english": "prescription drug",
+    "type": "noun",
+    "hsk": 6,
+    "image": "prescription-drugs.webp",
+    "example": {
+      "chinese": "这个是处方药，需要医生开单。",
+      "pinyin": "Zhège shì chǔfāng yào, xūyào yīshēng kāi dān.",
+      "english": "This is a prescription drug — you need a doctor's order."
+    }
+  },
+  {
+    "id": "otc-drug",
+    "chinese": "非处方药",
+    "pinyin": "fēi chǔfāng yào",
+    "english": "over-the-counter medicine",
+    "type": "noun",
+    "hsk": 6,
+    "image": "otc-medicine.webp",
+    "example": {
+      "chinese": "这个是非处方药，直接买就可以。",
+      "pinyin": "Zhège shì fēi chǔfāng yào, zhíjiē mǎi jiù kěyǐ.",
+      "english": "This is over-the-counter — you can buy it directly."
+    }
+  },
+  {
+    "id": "pharmacist",
+    "chinese": "药剂师",
+    "pinyin": "yàojìshī",
+    "english": "pharmacist",
+    "type": "noun",
+    "hsk": 6,
+    "image": "pharmacist.webp",
+    "example": {
+      "chinese": "可以问药剂师推荐什么药。",
+      "pinyin": "Kěyǐ wèn yàojìshī tuījiàn shénme yào.",
+      "english": "You can ask the pharmacist what to recommend."
+    }
+  },
+  {
+    "id": "expired",
+    "chinese": "过期",
+    "pinyin": "guòqī",
+    "english": "expired / past its date",
+    "type": "adjective",
+    "hsk": 5,
+    "image": "expired-medicine.webp",
+    "example": {
+      "chinese": "这个药已经过期了，不能吃。",
+      "pinyin": "Zhège yào yǐjīng guòqī le, bù néng chī.",
+      "english": "This medicine has expired — you can't take it."
+    }
+  },
+  {
+    "id": "blood-pressure-monitor",
+    "chinese": "血压计",
+    "pinyin": "xuèyājì",
+    "english": "blood pressure monitor",
+    "type": "noun",
+    "hsk": 6,
+    "image": "bp-monitor.webp",
+    "example": {
+      "chinese": "家里备一个血压计比较好。",
+      "pinyin": "Jiā lǐ bèi yī gè xuèyājì bǐjiào hǎo.",
+      "english": "It's good to have a blood pressure monitor at home."
+    }
+  },
+  {
+    "id": "mask",
+    "chinese": "口罩",
+    "pinyin": "kǒuzhào",
+    "english": "face mask",
+    "type": "noun",
+    "hsk": 5,
+    "image": "face-mask.webp",
+    "example": {
+      "chinese": "生病出门记得戴口罩。",
+      "pinyin": "Shēngbìng chū mén jìdé dài kǒuzhào.",
+      "english": "Remember to wear a mask when you go out while sick."
+    }
+  }
+]

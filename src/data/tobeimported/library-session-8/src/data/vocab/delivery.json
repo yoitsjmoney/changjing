@@ -1,0 +1,352 @@
+[
+  {
+    "id": "delivery",
+    "chinese": "外卖",
+    "pinyin": "wàimài",
+    "english": "food delivery; takeaway",
+    "type": "noun",
+    "hsk": 4,
+    "image": "delivery.webp",
+    "example": {
+      "chinese": "这个外卖很重要。",
+      "pinyin": "Zhège wàimài hěn zhòngyào.",
+      "english": "This food delivery; takeaway is important."
+    }
+  },
+  {
+    "id": "courier",
+    "chinese": "快递员",
+    "pinyin": "kuàidìyuán",
+    "english": "courier",
+    "type": "noun",
+    "hsk": 5,
+    "image": "courier.webp",
+    "example": {
+      "chinese": "这个快递员很重要。",
+      "pinyin": "Zhège kuàidìyuán hěn zhòngyào.",
+      "english": "This courier is important."
+    }
+  },
+  {
+    "id": "parcel",
+    "chinese": "包裹",
+    "pinyin": "bāoguǒ",
+    "english": "parcel",
+    "type": "noun",
+    "hsk": 5,
+    "image": "parcel.webp",
+    "example": {
+      "chinese": "这个包裹很重要。",
+      "pinyin": "Zhège bāoguǒ hěn zhòngyào.",
+      "english": "This parcel is important."
+    }
+  },
+  {
+    "id": "address",
+    "chinese": "地址",
+    "pinyin": "dìzhǐ",
+    "english": "address",
+    "type": "noun",
+    "hsk": 4,
+    "image": "address.webp",
+    "example": {
+      "chinese": "这个地址很重要。",
+      "pinyin": "Zhège dìzhǐ hěn zhòngyào.",
+      "english": "This address is important."
+    }
+  },
+  {
+    "id": "gate",
+    "chinese": "大门",
+    "pinyin": "dàmén",
+    "english": "main gate",
+    "type": "noun",
+    "hsk": 3,
+    "image": "gate.webp",
+    "example": {
+      "chinese": "这个大门很重要。",
+      "pinyin": "Zhège dàmén hěn zhòngyào.",
+      "english": "This main gate is important."
+    }
+  },
+  {
+    "id": "floor",
+    "chinese": "楼层",
+    "pinyin": "lóucéng",
+    "english": "floor level",
+    "type": "noun",
+    "hsk": 5,
+    "image": "floor.webp",
+    "example": {
+      "chinese": "这个楼层很重要。",
+      "pinyin": "Zhège lóucéng hěn zhòngyào.",
+      "english": "This floor level is important."
+    }
+  },
+  {
+    "id": "elevator",
+    "chinese": "电梯",
+    "pinyin": "diàntī",
+    "english": "elevator",
+    "type": "noun",
+    "hsk": 3,
+    "image": "elevator.webp",
+    "example": {
+      "chinese": "这个电梯很重要。",
+      "pinyin": "Zhège diàntī hěn zhòngyào.",
+      "english": "This elevator is important."
+    }
+  },
+  {
+    "id": "pickup-code",
+    "chinese": "取件码",
+    "pinyin": "qǔjiànmǎ",
+    "english": "pickup code",
+    "type": "noun",
+    "hsk": 5,
+    "image": "pickup-code.webp",
+    "example": {
+      "chinese": "这个取件码很重要。",
+      "pinyin": "Zhège qǔjiànmǎ hěn zhòngyào.",
+      "english": "This pickup code is important."
+    }
+  },
+  {
+    "id": "delivery-fee",
+    "chinese": "配送费",
+    "pinyin": "pèisòngfèi",
+    "english": "delivery fee",
+    "type": "noun",
+    "hsk": 5,
+    "image": "delivery-fee.webp",
+    "example": {
+      "chinese": "这个配送费很重要。",
+      "pinyin": "Zhège pèisòngfèi hěn zhòngyào.",
+      "english": "This delivery fee is important."
+    }
+  },
+  {
+    "id": "order",
+    "chinese": "订单",
+    "pinyin": "dìngdān",
+    "english": "order",
+    "type": "noun",
+    "hsk": 5,
+    "image": "order.webp",
+    "example": {
+      "chinese": "这个订单很重要。",
+      "pinyin": "Zhège dìngdān hěn zhòngyào.",
+      "english": "This order is important."
+    }
+  },
+  {
+    "id": "refund",
+    "chinese": "退款",
+    "pinyin": "tuìkuǎn",
+    "english": "refund",
+    "type": "noun",
+    "hsk": 5,
+    "image": "refund.webp",
+    "example": {
+      "chinese": "这个退款很重要。",
+      "pinyin": "Zhège tuìkuǎn hěn zhòngyào.",
+      "english": "This refund is important."
+    }
+  },
+  {
+    "id": "receipt",
+    "chinese": "收据",
+    "pinyin": "shōujù",
+    "english": "receipt",
+    "type": "noun",
+    "hsk": 5,
+    "image": "receipt.webp",
+    "example": {
+      "chinese": "这个收据很重要。",
+      "pinyin": "Zhège shōujù hěn zhòngyào.",
+      "english": "This receipt is important."
+    }
+  },
+  {
+    "id": "arrive",
+    "chinese": "到达",
+    "pinyin": "dàodá",
+    "english": "to arrive",
+    "type": "verb",
+    "hsk": 3,
+    "image": "arrive.webp",
+    "example": {
+      "chinese": "这个到达很重要。",
+      "pinyin": "Zhège dàodá hěn zhòngyào.",
+      "english": "This to arrive is important."
+    }
+  },
+  {
+    "id": "late",
+    "chinese": "迟到",
+    "pinyin": "chídào",
+    "english": "to be late",
+    "type": "verb",
+    "hsk": 2,
+    "image": "late.webp",
+    "example": {
+      "chinese": "这个迟到很重要。",
+      "pinyin": "Zhège chídào hěn zhòngyào.",
+      "english": "This to be late is important."
+    }
+  },
+  {
+    "id": "contactless",
+    "chinese": "无接触",
+    "pinyin": "wú jiēchù",
+    "english": "contactless",
+    "type": "adjective",
+    "hsk": 6,
+    "image": "contactless.webp",
+    "example": {
+      "chinese": "这个无接触很重要。",
+      "pinyin": "Zhège wú jiēchù hěn zhòngyào.",
+      "english": "This contactless is important."
+    }
+  },
+  {
+    "id": "front-desk",
+    "chinese": "前台",
+    "pinyin": "qiántái",
+    "english": "front desk",
+    "type": "noun",
+    "hsk": 4,
+    "image": "front-desk.webp",
+    "example": {
+      "chinese": "这个前台很重要。",
+      "pinyin": "Zhège qiántái hěn zhòngyào.",
+      "english": "This front desk is important."
+    }
+  },
+  {
+    "id": "security-guard",
+    "chinese": "保安",
+    "pinyin": "bǎoān",
+    "english": "security guard",
+    "type": "noun",
+    "hsk": 5,
+    "image": "security-guard.webp",
+    "example": {
+      "chinese": "这个保安很重要。",
+      "pinyin": "Zhège bǎoān hěn zhòngyào.",
+      "english": "This security guard is important."
+    }
+  },
+  {
+    "id": "leave-at-door",
+    "chinese": "放门口",
+    "pinyin": "fàng ménkǒu",
+    "english": "leave at the door",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "leave-at-door.webp",
+    "example": {
+      "chinese": "这个放门口很重要。",
+      "pinyin": "Zhège fàng ménkǒu hěn zhòngyào.",
+      "english": "This leave at the door is important."
+    }
+  },
+  {
+    "id": "wrong-item",
+    "chinese": "送错了",
+    "pinyin": "sòng cuò le",
+    "english": "delivered wrong item",
+    "type": "phrase",
+    "hsk": 4,
+    "image": "wrong-item.webp",
+    "example": {
+      "chinese": "这个送错了很重要。",
+      "pinyin": "Zhège sòng cuò le hěn zhòngyào.",
+      "english": "This delivered wrong item is important."
+    }
+  },
+  {
+    "id": "spill",
+    "chinese": "洒了",
+    "pinyin": "sǎ le",
+    "english": "spilled",
+    "type": "verb",
+    "hsk": 4,
+    "image": "spill.webp",
+    "example": {
+      "chinese": "这个洒了很重要。",
+      "pinyin": "Zhège sǎ le hěn zhòngyào.",
+      "english": "This spilled is important."
+    }
+  },
+  {
+    "id": "cold",
+    "chinese": "凉了",
+    "pinyin": "liáng le",
+    "english": "gone cold",
+    "type": "adjective",
+    "hsk": 3,
+    "image": "cold.webp",
+    "example": {
+      "chinese": "这个凉了很重要。",
+      "pinyin": "Zhège liáng le hěn zhòngyào.",
+      "english": "This gone cold is important."
+    }
+  },
+  {
+    "id": "delivery-app",
+    "chinese": "外卖平台",
+    "pinyin": "wàimài píngtái",
+    "english": "delivery platform",
+    "type": "noun",
+    "hsk": 5,
+    "image": "delivery-app.webp",
+    "example": {
+      "chinese": "这个外卖平台很重要。",
+      "pinyin": "Zhège wàimài píngtái hěn zhòngyào.",
+      "english": "This delivery platform is important."
+    }
+  },
+  {
+    "id": "merchant",
+    "chinese": "商家",
+    "pinyin": "shāngjiā",
+    "english": "merchant; seller",
+    "type": "noun",
+    "hsk": 5,
+    "image": "merchant.webp",
+    "example": {
+      "chinese": "这个商家很重要。",
+      "pinyin": "Zhège shāngjiā hěn zhòngyào.",
+      "english": "This merchant; seller is important."
+    }
+  },
+  {
+    "id": "rider",
+    "chinese": "骑手",
+    "pinyin": "qíshǒu",
+    "english": "delivery rider",
+    "type": "noun",
+    "hsk": 5,
+    "image": "rider.webp",
+    "example": {
+      "chinese": "这个骑手很重要。",
+      "pinyin": "Zhège qíshǒu hěn zhòngyào.",
+      "english": "This delivery rider is important."
+    }
+  },
+  {
+    "id": "tracking",
+    "chinese": "物流",
+    "pinyin": "wùliú",
+    "english": "logistics; tracking",
+    "type": "noun",
+    "hsk": 5,
+    "image": "tracking.webp",
+    "example": {
+      "chinese": "这个物流很重要。",
+      "pinyin": "Zhège wùliú hěn zhòngyào.",
+      "english": "This logistics; tracking is important."
+    }
+  }
+]

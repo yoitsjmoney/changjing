@@ -1,0 +1,283 @@
+[
+  {
+    "id": "friend",
+    "chinese": "朋友",
+    "pinyin": "péngyou",
+    "english": "friend",
+    "type": "noun",
+    "hsk": 1,
+    "image": "friends.webp",
+    "example": {
+      "chinese": "他是我最好的朋友。",
+      "pinyin": "Tā shì wǒ zuì hǎo de péngyou.",
+      "english": "He is my best friend."
+    }
+  },
+  {
+    "id": "birthday",
+    "chinese": "生日",
+    "pinyin": "shēngrì",
+    "english": "birthday",
+    "type": "noun",
+    "hsk": 2,
+    "image": "birthday.webp",
+    "example": {
+      "chinese": "今天是她的生日，我们去庆祝吧。",
+      "pinyin": "Jīntiān shì tā de shēngrì, wǒmen qù qìngzhù ba.",
+      "english": "Today is her birthday — let's go celebrate."
+    }
+  },
+  {
+    "id": "chat",
+    "chinese": "聊天",
+    "pinyin": "liáotiān",
+    "english": "to chat",
+    "type": "verb",
+    "hsk": 3,
+    "image": "chatting.webp",
+    "example": {
+      "chinese": "我们聊天聊了好几个小时。",
+      "pinyin": "Wǒmen liáotiān liáo le hǎo jǐ gè xiǎoshí.",
+      "english": "We chatted for several hours."
+    }
+  },
+  {
+    "id": "hang-out",
+    "chinese": "出去玩",
+    "pinyin": "chūqù wán",
+    "english": "to hang out / to go out",
+    "type": "verb",
+    "hsk": 3,
+    "image": "hanging-out.webp",
+    "example": {
+      "chinese": "周末我们出去玩吧。",
+      "pinyin": "Zhōumò wǒmen chūqù wán ba.",
+      "english": "Let's hang out this weekend."
+    }
+  },
+  {
+    "id": "free-time",
+    "chinese": "有空",
+    "pinyin": "yǒu kòng",
+    "english": "to be free / to have time",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "free-time.webp",
+    "example": {
+      "chinese": "你周末有空吗？",
+      "pinyin": "Nǐ zhōumò yǒu kòng ma?",
+      "english": "Are you free this weekend?"
+    }
+  },
+  {
+    "id": "relationship",
+    "chinese": "关系",
+    "pinyin": "guānxi",
+    "english": "relationship / connection",
+    "type": "noun",
+    "hsk": 3,
+    "image": "relationship.webp",
+    "example": {
+      "chinese": "我们关系很好，像兄弟一样。",
+      "pinyin": "Wǒmen guānxi hěn hǎo, xiàng xiōngdì yīyàng.",
+      "english": "We have a great relationship — like brothers."
+    }
+  },
+  {
+    "id": "wechat",
+    "chinese": "微信",
+    "pinyin": "Wēixìn",
+    "english": "WeChat",
+    "type": "noun",
+    "hsk": 4,
+    "image": "wechat.webp",
+    "example": {
+      "chinese": "加我微信，我们保持联系。",
+      "pinyin": "Jiā wǒ Wēixìn, wǒmen bǎochí liánxi.",
+      "english": "Add me on WeChat — let's stay in touch."
+    }
+  },
+  {
+    "id": "phone-number",
+    "chinese": "电话号码",
+    "pinyin": "diànhuà hàomǎ",
+    "english": "phone number",
+    "type": "noun",
+    "hsk": 3,
+    "image": "phone-number.webp",
+    "example": {
+      "chinese": "你的电话号码是多少？",
+      "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+      "english": "What's your phone number?"
+    }
+  },
+  {
+    "id": "invite",
+    "chinese": "邀请",
+    "pinyin": "yāoqǐng",
+    "english": "to invite",
+    "type": "verb",
+    "hsk": 4,
+    "image": "invitation.webp",
+    "example": {
+      "chinese": "我想邀请你来我家吃饭。",
+      "pinyin": "Wǒ xiǎng yāoqǐng nǐ lái wǒ jiā chīfàn.",
+      "english": "I'd like to invite you to my place for dinner."
+    }
+  },
+  {
+    "id": "get-to-know",
+    "chinese": "了解",
+    "pinyin": "liǎojiě",
+    "english": "to get to know / to understand",
+    "type": "verb",
+    "hsk": 4,
+    "image": "getting-to-know.webp",
+    "example": {
+      "chinese": "我想更了解你。",
+      "pinyin": "Wǒ xiǎng gèng liǎojiě nǐ.",
+      "english": "I'd like to get to know you better."
+    }
+  },
+  {
+    "id": "scan-qr",
+    "chinese": "扫二维码",
+    "pinyin": "sǎo èrwéimǎ",
+    "english": "to scan a QR code",
+    "type": "verb",
+    "hsk": 5,
+    "image": "scanning-qr.webp",
+    "example": {
+      "chinese": "扫一下我的二维码，就能加我微信了。",
+      "pinyin": "Sǎo yīxià wǒ de èrwéimǎ, jiù néng jiā wǒ Wēixìn le.",
+      "english": "Scan my QR code and you can add me on WeChat."
+    }
+  },
+  {
+    "id": "celebrate",
+    "chinese": "庆祝",
+    "pinyin": "qìngzhù",
+    "english": "to celebrate",
+    "type": "verb",
+    "hsk": 5,
+    "image": "celebrating.webp",
+    "example": {
+      "chinese": "我们一起去庆祝一下！",
+      "pinyin": "Wǒmen yīqǐ qù qìngzhù yīxià!",
+      "english": "Let's go celebrate together!"
+    }
+  },
+  {
+    "id": "hometown",
+    "chinese": "家乡",
+    "pinyin": "jiāxiāng",
+    "english": "hometown",
+    "type": "noun",
+    "hsk": 4,
+    "image": "hometown.webp",
+    "example": {
+      "chinese": "你的家乡是哪里？",
+      "pinyin": "Nǐ de jiāxiāng shì nǎlǐ?",
+      "english": "Where is your hometown?"
+    }
+  },
+  {
+    "id": "single-taken",
+    "chinese": "单身",
+    "pinyin": "dānshēn",
+    "english": "single",
+    "type": "adjective",
+    "hsk": 5,
+    "image": "single.webp",
+    "example": {
+      "chinese": "你现在是单身吗？",
+      "pinyin": "Nǐ xiànzài shì dānshēn ma?",
+      "english": "Are you single at the moment?"
+    }
+  },
+  {
+    "id": "drink-together",
+    "chinese": "喝一杯",
+    "pinyin": "hē yī bēi",
+    "english": "to have a drink",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "drinking-together.webp",
+    "example": {
+      "chinese": "下班后一起喝一杯？",
+      "pinyin": "Xià bān hòu yīqǐ hē yī bēi?",
+      "english": "Drinks after work?",
+      "english": "Fancy a drink after work?"
+    }
+  },
+  {
+    "id": "same-age",
+    "chinese": "同龄",
+    "pinyin": "tónglíng",
+    "english": "same age",
+    "type": "adjective",
+    "hsk": 5,
+    "image": "same-age.webp",
+    "example": {
+      "chinese": "原来我们是同龄人！",
+      "pinyin": "Yuánlái wǒmen shì tónglíng rén!",
+      "english": "Oh, we're the same age!"
+    }
+  },
+  {
+    "id": "introvert-extrovert",
+    "chinese": "性格",
+    "pinyin": "xìnggé",
+    "english": "personality / character",
+    "type": "noun",
+    "hsk": 5,
+    "image": "personality.webp",
+    "example": {
+      "chinese": "她性格很开朗，交朋友很容易。",
+      "pinyin": "Tā xìnggé hěn kāilǎng, jiāo péngyou hěn róngyì.",
+      "english": "She has an outgoing personality — she makes friends easily."
+    }
+  },
+  {
+    "id": "keep-in-touch",
+    "chinese": "保持联系",
+    "pinyin": "bǎochí liánxi",
+    "english": "to keep in touch",
+    "type": "phrase",
+    "hsk": 5,
+    "image": "keeping-in-touch.webp",
+    "example": {
+      "chinese": "我们一定要保持联系。",
+      "pinyin": "Wǒmen yīdìng yào bǎochí liánxi.",
+      "english": "We must definitely keep in touch."
+    }
+  },
+  {
+    "id": "mutual-friend",
+    "chinese": "共同朋友",
+    "pinyin": "gòngtóng péngyou",
+    "english": "mutual friend",
+    "type": "noun",
+    "hsk": 5,
+    "image": "mutual-friend.webp",
+    "example": {
+      "chinese": "我们有共同朋友，真巧。",
+      "pinyin": "Wǒmen yǒu gòngtóng péngyou, zhēn qiǎo.",
+      "english": "We have a mutual friend — what a coincidence."
+    }
+  },
+  {
+    "id": "miss-you",
+    "chinese": "想你",
+    "pinyin": "xiǎng nǐ",
+    "english": "I miss you",
+    "type": "phrase",
+    "hsk": 4,
+    "image": "missing-someone.webp",
+    "example": {
+      "chinese": "好久没见，很想你。",
+      "pinyin": "Hǎojiǔ méi jiàn, hěn xiǎng nǐ.",
+      "english": "Haven't seen you in ages — I've missed you."
+    }
+  }
+]

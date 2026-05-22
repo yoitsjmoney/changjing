@@ -1,0 +1,380 @@
+[
+  {
+    "id": "menu",
+    "chinese": "菜单",
+    "pinyin": "càidān",
+    "english": "menu",
+    "type": "noun",
+    "hsk": 3,
+    "image": "menu.webp",
+    "example": {
+      "chinese": "请给我们看一下菜单。",
+      "pinyin": "Qǐng gěi wǒmen kàn yīxià càidān.",
+      "english": "Please show us the menu."
+    }
+  },
+  {
+    "id": "bill",
+    "chinese": "账单",
+    "pinyin": "zhàngdān",
+    "english": "bill (check)",
+    "type": "noun",
+    "hsk": 5,
+    "image": "bill.webp",
+    "example": {
+      "chinese": "服务员，我们要结账。",
+      "pinyin": "Fúwùyuán, wǒmen yào jiézhàng.",
+      "english": "Waiter, we'd like to pay the bill."
+    }
+  },
+  {
+    "id": "spicy",
+    "chinese": "辣",
+    "pinyin": "là",
+    "english": "spicy",
+    "type": "adjective",
+    "hsk": 3,
+    "image": "spicy.webp",
+    "example": {
+      "chinese": "这个菜很辣吗？",
+      "pinyin": "Zhège cài hěn là ma?",
+      "english": "Is this dish very spicy?"
+    }
+  },
+  {
+    "id": "vegetarian-dish",
+    "chinese": "素菜",
+    "pinyin": "sùcài",
+    "english": "vegetarian dish",
+    "type": "noun",
+    "hsk": 4,
+    "image": "vegetarian-dish.webp",
+    "example": {
+      "chinese": "你们有没有素菜？",
+      "pinyin": "Nǐmen yǒu méiyǒu sùcài?",
+      "english": "Do you have any vegetarian dishes?"
+    }
+  },
+  {
+    "id": "waiter",
+    "chinese": "服务员",
+    "pinyin": "fúwùyuán",
+    "english": "waiter / server",
+    "type": "noun",
+    "hsk": 4,
+    "image": "waiter.webp",
+    "example": {
+      "chinese": "服务员，请加水。",
+      "pinyin": "Fúwùyuán, qǐng jiā shuǐ.",
+      "english": "Waiter, more water please."
+    }
+  },
+  {
+    "id": "table",
+    "chinese": "桌子",
+    "pinyin": "zhuōzi",
+    "english": "table",
+    "type": "noun",
+    "hsk": 2,
+    "image": "table.webp",
+    "example": {
+      "chinese": "我们要一张两个人的桌子。",
+      "pinyin": "Wǒmen yào yī zhāng liǎng gè rén de zhuōzi.",
+      "english": "We'd like a table for two."
+    }
+  },
+  {
+    "id": "water",
+    "chinese": "水",
+    "pinyin": "shuǐ",
+    "english": "water",
+    "type": "noun",
+    "hsk": 1,
+    "image": "water-glass.webp",
+    "example": {
+      "chinese": "请给我一杯水。",
+      "pinyin": "Qǐng gěi wǒ yī bēi shuǐ.",
+      "english": "Please give me a glass of water."
+    }
+  },
+  {
+    "id": "beer",
+    "chinese": "啤酒",
+    "pinyin": "píjiǔ",
+    "english": "beer",
+    "type": "noun",
+    "hsk": 3,
+    "image": "beer.webp",
+    "example": {
+      "chinese": "来两瓶啤酒。",
+      "pinyin": "Lái liǎng píng píjiǔ.",
+      "english": "Bring two bottles of beer."
+    }
+  },
+  {
+    "id": "tea",
+    "chinese": "茶",
+    "pinyin": "chá",
+    "english": "tea",
+    "type": "noun",
+    "hsk": 2,
+    "image": "tea.webp",
+    "example": {
+      "chinese": "请来一壶茶。",
+      "pinyin": "Qǐng lái yī hú chá.",
+      "english": "Please bring a pot of tea."
+    }
+  },
+  {
+    "id": "dish-food",
+    "chinese": "菜",
+    "pinyin": "cài",
+    "english": "dish / food",
+    "type": "noun",
+    "hsk": 2,
+    "image": "dish.webp",
+    "example": {
+      "chinese": "这道菜是招牌菜。",
+      "pinyin": "Zhè dào cài shì zhāopái cài.",
+      "english": "This dish is the signature dish."
+    }
+  },
+  {
+    "id": "order",
+    "chinese": "点菜",
+    "pinyin": "diǎn cài",
+    "english": "to order (food)",
+    "type": "verb",
+    "hsk": 3,
+    "image": "ordering.webp",
+    "example": {
+      "chinese": "我们可以点菜了吗？",
+      "pinyin": "Wǒmen kěyǐ diǎn cài le ma?",
+      "english": "Can we order now?"
+    }
+  },
+  {
+    "id": "pay",
+    "chinese": "买单",
+    "pinyin": "mǎi dān",
+    "english": "to pay the bill",
+    "type": "verb",
+    "hsk": 3,
+    "image": "pay.webp",
+    "example": {
+      "chinese": "服务员，买单！",
+      "pinyin": "Fúwùyuán, mǎi dān!",
+      "english": "Waiter, the bill please!"
+    }
+  },
+  {
+    "id": "not-spicy",
+    "chinese": "不辣",
+    "pinyin": "bú là",
+    "english": "not spicy",
+    "type": "phrase",
+    "hsk": 4,
+    "image": "mild.webp",
+    "example": {
+      "chinese": "请做不辣的，谢谢。",
+      "pinyin": "Qǐng zuò bú là de, xièxie.",
+      "english": "Please make it not spicy, thank you."
+    }
+  },
+  {
+    "id": "delicious",
+    "chinese": "好吃",
+    "pinyin": "hǎo chī",
+    "english": "delicious / tasty",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "delicious.webp",
+    "example": {
+      "chinese": "这个太好吃了！",
+      "pinyin": "Zhège tài hǎo chī le!",
+      "english": "This is so delicious!"
+    }
+  },
+  {
+    "id": "table-for-two",
+    "chinese": "两位",
+    "pinyin": "liǎng wèi",
+    "english": "table for two / two people",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "table-two.webp",
+    "example": {
+      "chinese": "你们几位？——两位。",
+      "pinyin": "Nǐmen jǐ wèi? ——Liǎng wèi.",
+      "english": "How many in your party? ——Two."
+    }
+  },
+  {
+    "id": "reservation",
+    "chinese": "预订",
+    "pinyin": "yùdìng",
+    "english": "reservation",
+    "type": "noun",
+    "hsk": 5,
+    "image": "reservation.webp",
+    "example": {
+      "chinese": "我预订了一张桌子，名字是……",
+      "pinyin": "Wǒ yùdìng le yī zhāng zhuōzi, míngzi shì……",
+      "english": "I have a reservation — the name is…"
+    }
+  },
+  {
+    "id": "recommend",
+    "chinese": "推荐",
+    "pinyin": "tuījiàn",
+    "english": "to recommend",
+    "type": "verb",
+    "hsk": 4,
+    "image": "recommend.webp",
+    "example": {
+      "chinese": "你们有什么推荐的菜？",
+      "pinyin": "Nǐmen yǒu shénme tuījiàn de cài?",
+      "english": "What dishes do you recommend?"
+    }
+  },
+  {
+    "id": "portion-size",
+    "chinese": "份量",
+    "pinyin": "fènliàng",
+    "english": "portion size",
+    "type": "noun",
+    "hsk": 5,
+    "image": "portion.webp",
+    "example": {
+      "chinese": "这道菜的份量够两个人吃吗？",
+      "pinyin": "Zhè dào cài de fènliàng gòu liǎng gè rén chī ma?",
+      "english": "Is the portion size enough for two people?"
+    }
+  },
+  {
+    "id": "allergy",
+    "chinese": "过敏",
+    "pinyin": "guòmǐn",
+    "english": "allergy / allergic",
+    "type": "noun",
+    "hsk": 5,
+    "image": "allergy.webp",
+    "example": {
+      "chinese": "我对花生过敏。",
+      "pinyin": "Wǒ duì huāshēng guòmǐn.",
+      "english": "I'm allergic to peanuts."
+    }
+  },
+  {
+    "id": "takeaway",
+    "chinese": "打包",
+    "pinyin": "dǎ bāo",
+    "english": "to pack up / takeaway",
+    "type": "verb",
+    "hsk": 4,
+    "image": "takeaway-box.webp",
+    "example": {
+      "chinese": "剩下的菜可以打包吗？",
+      "pinyin": "Shèng xià de cài kěyǐ dǎ bāo ma?",
+      "english": "Can we pack up the leftovers?"
+    }
+  },
+  {
+    "id": "separate-bill",
+    "chinese": "分开付",
+    "pinyin": "fēnkāi fù",
+    "english": "split the bill",
+    "type": "phrase",
+    "hsk": 5,
+    "image": "split-bill.webp",
+    "example": {
+      "chinese": "我们分开付，可以吗？",
+      "pinyin": "Wǒmen fēnkāi fù, kěyǐ ma?",
+      "english": "We'd like to split the bill — is that okay?"
+    }
+  },
+  {
+    "id": "wechat-pay",
+    "chinese": "微信支付",
+    "pinyin": "Wēixìn zhīfù",
+    "english": "WeChat Pay",
+    "type": "noun",
+    "hsk": 5,
+    "image": "wechat-pay.webp",
+    "example": {
+      "chinese": "可以用微信支付吗？",
+      "pinyin": "Kěyǐ yòng Wēixìn zhīfù ma?",
+      "english": "Can I pay with WeChat Pay?"
+    }
+  },
+  {
+    "id": "chopsticks-fork",
+    "chinese": "叉子",
+    "pinyin": "chāzi",
+    "english": "fork",
+    "type": "noun",
+    "hsk": 4,
+    "image": "fork.webp",
+    "example": {
+      "chinese": "可以给我一个叉子吗？",
+      "pinyin": "Kěyǐ gěi wǒ yī gè chāzi ma?",
+      "english": "Could I have a fork?"
+    }
+  },
+  {
+    "id": "napkin",
+    "chinese": "纸巾",
+    "pinyin": "zhǐjīn",
+    "english": "napkin / tissue",
+    "type": "noun",
+    "hsk": 4,
+    "image": "napkin.webp",
+    "example": {
+      "chinese": "请多给我几张纸巾。",
+      "pinyin": "Qǐng duō gěi wǒ jǐ zhāng zhǐjīn.",
+      "english": "Please give me a few more napkins."
+    }
+  },
+  {
+    "id": "soup",
+    "chinese": "汤",
+    "pinyin": "tāng",
+    "english": "soup",
+    "type": "noun",
+    "hsk": 3,
+    "image": "soup.webp",
+    "example": {
+      "chinese": "今天的例汤是什么？",
+      "pinyin": "Jīntiān de lì tāng shì shénme?",
+      "english": "What's today's soup of the day?"
+    }
+  },
+  {
+    "id": "vegetarian",
+    "chinese": "素食",
+    "pinyin": "sùshí",
+    "english": "vegetarian / vegan",
+    "type": "noun",
+    "hsk": 5,
+    "image": "vegetarian.webp",
+    "example": {
+      "chinese": "有素食菜单吗？",
+      "pinyin": "Yǒu sùshí càidān ma?",
+      "english": "Do you have a vegetarian menu?"
+    }
+  },
+  {
+    "id": "refill",
+    "chinese": "续杯",
+    "pinyin": "xù bēi",
+    "english": "refill",
+    "type": "verb",
+    "hsk": 6,
+    "image": "refill.webp",
+    "example": {
+      "chinese": "可以帮我续杯吗？",
+      "pinyin": "Kěyǐ bāng wǒ xù bēi ma?",
+      "english": "Could you give me a refill?"
+    }
+  }
+]

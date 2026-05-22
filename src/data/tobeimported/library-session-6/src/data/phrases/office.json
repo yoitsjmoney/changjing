@@ -1,0 +1,156 @@
+[
+  {
+    "id": "lets-have-a-meeting",
+    "chinese": "我们开个会吧，讨论一下。",
+    "pinyin": "Wǒmen kāi gè huì ba, tǎolùn yīxià.",
+    "english": "Let's have a meeting and discuss it.",
+    "tags": ["suggestion", "meeting"]
+  },
+  {
+    "id": "book-a-room",
+    "chinese": "我来预订会议室。",
+    "pinyin": "Wǒ lái yùdìng huìyìshì.",
+    "english": "I'll book the conference room.",
+    "tags": ["request", "meeting"]
+  },
+  {
+    "id": "can-we-schedule-call",
+    "chinese": "我们什么时候可以安排一个电话会议？",
+    "pinyin": "Wǒmen shénme shíhou kěyǐ ānpái yī gè diànhuà huìyì?",
+    "english": "When can we schedule a conference call?",
+    "tags": ["question", "meeting"]
+  },
+  {
+    "id": "ill-send-report",
+    "chinese": "我今天把报告发给你。",
+    "pinyin": "Wǒ jīntiān bǎ bàogào fā gěi nǐ.",
+    "english": "I'll send you the report today.",
+    "tags": ["statement", "follow-up"]
+  },
+  {
+    "id": "deadline-is-friday",
+    "chinese": "截止日期是周五，请尽快完成。",
+    "pinyin": "Jiézhǐ rìqī shì zhōuwǔ, qǐng jǐnkuài wánchéng.",
+    "english": "The deadline is Friday — please finish as soon as possible.",
+    "tags": ["statement", "deadline", "urgent"]
+  },
+  {
+    "id": "working-overtime",
+    "chinese": "今晚要加班，先不回家了。",
+    "pinyin": "Jīn wǎn yào jiābān, xiān bù huí jiā le.",
+    "english": "Working overtime tonight — not going home first.",
+    "tags": ["statement", "overtime"]
+  },
+  {
+    "id": "can-you-review",
+    "chinese": "你能帮我看一下这份文件吗？",
+    "pinyin": "Nǐ néng bāng wǒ kàn yīxià zhè fèn wénjiàn ma?",
+    "english": "Can you help me review this document?",
+    "tags": ["request", "review"]
+  },
+  {
+    "id": "cc-me",
+    "chinese": "发邮件时记得抄送我。",
+    "pinyin": "Fā yóujiàn shí jìdé chāosòng wǒ.",
+    "english": "Remember to CC me on the email.",
+    "tags": ["request", "email"]
+  },
+  {
+    "id": "reply-asap",
+    "chinese": "收到请尽快回复，谢谢。",
+    "pinyin": "Shōu dào qǐng jǐnkuài huífù, xièxie.",
+    "english": "Please reply as soon as you receive this — thanks.",
+    "tags": ["request", "email", "urgent"]
+  },
+  {
+    "id": "printer-jammed",
+    "chinese": "打印机卡纸了，有人会修吗？",
+    "pinyin": "Dǎyìnjī qiǎ zhǐ le, yǒu rén huì xiū ma?",
+    "english": "The printer is jammed — does anyone know how to fix it?",
+    "tags": ["problem", "tech"]
+  },
+  {
+    "id": "computer-crashed",
+    "chinese": "我的电脑死机了，重启中。",
+    "pinyin": "Wǒ de diànnǎo sǐ jī le, chóngqǐ zhōng.",
+    "english": "My computer crashed — it's restarting.",
+    "tags": ["problem", "tech"]
+  },
+  {
+    "id": "apply-for-leave",
+    "chinese": "我想请三天年假，可以吗？",
+    "pinyin": "Wǒ xiǎng qǐng sān tiān niánjià, kěyǐ ma?",
+    "english": "I'd like to take three days of annual leave — is that okay?",
+    "tags": ["request", "leave"]
+  },
+  {
+    "id": "im-on-leave",
+    "chinese": "我这周请假，有事发企业微信。",
+    "pinyin": "Wǒ zhè zhōu qǐngjià, yǒu shì fā qǐyè wēixìn.",
+    "english": "I'm on leave this week — message me on WeCom if needed.",
+    "tags": ["statement", "leave"]
+  },
+  {
+    "id": "reschedule",
+    "chinese": "我们能把会议改期吗？",
+    "pinyin": "Wǒmen néng bǎ huìyì gǎi qī ma?",
+    "english": "Can we reschedule the meeting?",
+    "tags": ["request", "scheduling"]
+  },
+  {
+    "id": "running-late",
+    "chinese": "我迟到五分钟，先开始吧。",
+    "pinyin": "Wǒ chídào wǔ fēnzhōng, xiān kāishǐ ba.",
+    "english": "I'll be five minutes late — go ahead and start.",
+    "tags": ["statement", "late"]
+  },
+  {
+    "id": "contract-signed",
+    "chinese": "合同签好了，可以推进了。",
+    "pinyin": "Hétong qiān hǎo le, kěyǐ tuījìn le.",
+    "english": "The contract is signed — we can move forward.",
+    "tags": ["statement", "progress"]
+  },
+  {
+    "id": "congrats-on-promotion",
+    "chinese": "恭喜升职！你完全值得。",
+    "pinyin": "Gōngxǐ shēngzhí! Nǐ wánquán zhídé.",
+    "english": "Congratulations on the promotion — you totally deserve it.",
+    "tags": ["compliment", "celebration"]
+  },
+  {
+    "id": "do-you-have-a-minute",
+    "chinese": "你现在有空吗？想跟你说件事。",
+    "pinyin": "Nǐ xiànzài yǒu kòng ma? Xiǎng gēn nǐ shuō jiàn shì.",
+    "english": "Do you have a minute? I want to talk to you about something.",
+    "tags": ["question", "informal"]
+  },
+  {
+    "id": "great-job",
+    "chinese": "做得很好！这次的工作质量很高。",
+    "pinyin": "Zuò de hěn hǎo! Zhè cì de gōngzuò zhìliàng hěn gāo.",
+    "english": "Great job — the quality of work this time was very high.",
+    "tags": ["compliment", "feedback"]
+  },
+  {
+    "id": "need-more-time",
+    "chinese": "我需要多一点时间，能延期吗？",
+    "pinyin": "Wǒ xūyào duō yīdiǎn shíjiān, néng yánqī ma?",
+    "english": "I need a bit more time — can we extend the deadline?",
+    "tags": ["request", "deadline"]
+  },
+  {
+    "id": "lets-grab-lunch",
+    "chinese": "一起去吃午饭吧？",
+    "pinyin": "Yīqǐ qù chī wǔfàn ba?",
+    "english": "Shall we go for lunch together?",
+    "tags": ["social", "suggestion"]
+  },
+  {
+    "id": "working-from-home",
+    "chinese": "今天我在家办公。",
+    "pinyin": "Jīntiān wǒ zài jiā bàngōng.",
+    "english": "I'm working from home today.",
+    "tags": ["statement", "wfh"]
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "nice-to-meet-you-phrase",
+    "chinese": "很高兴认识你！",
+    "pinyin": "Hěn gāoxìng rènshi nǐ!",
+    "english": "Nice to meet you!",
+    "tags": ["first-meeting", "formal"]
+  },
+  {
+    "id": "my-name-is-phrase",
+    "chinese": "我叫……，你呢？",
+    "pinyin": "Wǒ jiào……, nǐ ne?",
+    "english": "My name is…, and yours?",
+    "tags": ["first-meeting", "introduction"]
+  },
+  {
+    "id": "im-australian",
+    "chinese": "我是澳大利亚人。",
+    "pinyin": "Wǒ shì Àodàlìyà rén.",
+    "english": "I'm Australian.",
+    "tags": ["introduction", "nationality"]
+  },
+  {
+    "id": "learning-chinese-for-a-while",
+    "chinese": "我学中文学了一年了。",
+    "pinyin": "Wǒ xué Zhōngwén xué le yī nián le.",
+    "english": "I've been learning Chinese for a year.",
+    "tags": ["introduction", "language"]
+  },
+  {
+    "id": "speak-slowly-please",
+    "chinese": "请说慢一点，我的中文不太好。",
+    "pinyin": "Qǐng shuō màn yīdiǎn, wǒ de Zhōngwén bù tài hǎo.",
+    "english": "Please speak a bit slower — my Chinese isn't great.",
+    "tags": ["request", "language-difficulty"]
+  },
+  {
+    "id": "can-you-say-again",
+    "chinese": "你能再说一遍吗？",
+    "pinyin": "Nǐ néng zài shuō yī biàn ma?",
+    "english": "Could you say that again?",
+    "tags": ["request", "clarification"]
+  },
+  {
+    "id": "what-does-this-mean",
+    "chinese": "这是什么意思？",
+    "pinyin": "Zhè shì shénme yìsi?",
+    "english": "What does this mean?",
+    "tags": ["question", "clarification"]
+  },
+  {
+    "id": "how-to-say-in-chinese",
+    "chinese": "……用中文怎么说？",
+    "pinyin": "……yòng Zhōngwén zěnme shuō?",
+    "english": "How do you say … in Chinese?",
+    "tags": ["question", "language"]
+  },
+  {
+    "id": "how-have-you-been",
+    "chinese": "最近怎么样？",
+    "pinyin": "Zuìjìn zěnmeyàng?",
+    "english": "How have things been lately?",
+    "tags": ["question", "catching-up"]
+  },
+  {
+    "id": "not-bad-response",
+    "chinese": "还不错，谢谢你问。",
+    "pinyin": "Hái bùcuò, xièxie nǐ wèn.",
+    "english": "Not bad, thanks for asking.",
+    "tags": ["response", "catching-up"]
+  },
+  {
+    "id": "do-you-speak-english-phrase",
+    "chinese": "你会说英语吗？",
+    "pinyin": "Nǐ huì shuō Yīngyǔ ma?",
+    "english": "Do you speak English?",
+    "tags": ["question", "language"]
+  },
+  {
+    "id": "a-little",
+    "chinese": "我会说一点点。",
+    "pinyin": "Wǒ huì shuō yīdiǎndiǎn.",
+    "english": "I can speak a little.",
+    "tags": ["response", "language"]
+  },
+  {
+    "id": "where-are-you-from-phrase",
+    "chinese": "你是哪里人？",
+    "pinyin": "Nǐ shì nǎlǐ rén?",
+    "english": "Where are you from?",
+    "tags": ["question", "introduction"]
+  },
+  {
+    "id": "long-time-no-see-phrase",
+    "chinese": "好久不见！最近忙吗？",
+    "pinyin": "Hǎojiǔ bú jiàn! Zuìjìn máng ma?",
+    "english": "Long time no see! Have you been busy lately?",
+    "tags": ["catching-up", "familiar"]
+  },
+  {
+    "id": "keep-in-touch",
+    "chinese": "有空多联系！",
+    "pinyin": "Yǒu kòng duō liánxi!",
+    "english": "Keep in touch when you have time!",
+    "tags": ["parting", "friendly"]
+  },
+  {
+    "id": "safe-trip",
+    "chinese": "一路平安！",
+    "pinyin": "Yīlù píng'ān!",
+    "english": "Have a safe journey!",
+    "tags": ["parting", "farewell"]
+  },
+  {
+    "id": "see-you-next-time",
+    "chinese": "下次见！",
+    "pinyin": "Xià cì jiàn!",
+    "english": "See you next time!",
+    "tags": ["parting", "farewell"]
+  },
+  {
+    "id": "your-chinese-is-good",
+    "chinese": "你的中文说得很好！",
+    "pinyin": "Nǐ de Zhōngwén shuō de hěn hǎo!",
+    "english": "You speak Chinese really well!",
+    "tags": ["compliment", "language"]
+  },
+  {
+    "id": "still-learning",
+    "chinese": "还在学，还差得远呢。",
+    "pinyin": "Hái zài xué, hái chà de yuǎn ne.",
+    "english": "Still learning — I've still got a long way to go.",
+    "tags": ["response", "humble", "language"]
+  },
+  {
+    "id": "whats-your-wechat",
+    "chinese": "你的微信号是什么？",
+    "pinyin": "Nǐ de Wēixìn hào shì shénme?",
+    "english": "What's your WeChat?",
+    "tags": ["question", "social-media", "china-specific"]
+  }
+]

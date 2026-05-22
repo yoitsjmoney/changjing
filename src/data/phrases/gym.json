@@ -1,0 +1,202 @@
+[
+  {
+    "id": "where-is-locker-room",
+    "chinese": "更衣室在哪里？",
+    "pinyin": "Gēngyīshì zài nǎlǐ?",
+    "english": "Where is the changing room?",
+    "tags": [
+      "gym",
+      "question"
+    ]
+  },
+  {
+    "id": "how-use-machine",
+    "chinese": "这个器械怎么用？",
+    "pinyin": "Zhège qìxiè zěnme yòng?",
+    "english": "How do I use this machine?",
+    "tags": [
+      "gym",
+      "equipment"
+    ]
+  },
+  {
+    "id": "is-this-seat-free",
+    "chinese": "这里有人用吗？",
+    "pinyin": "Zhèlǐ yǒu rén yòng ma?",
+    "english": "Is someone using this?",
+    "tags": [
+      "gym",
+      "polite"
+    ]
+  },
+  {
+    "id": "can-you-spot-me",
+    "chinese": "你可以帮我保护一下吗？",
+    "pinyin": "Nǐ kěyǐ bāng wǒ bǎohù yíxià ma?",
+    "english": "Can you spot me?",
+    "tags": [
+      "gym",
+      "help"
+    ]
+  },
+  {
+    "id": "i-am-beginner",
+    "chinese": "我是新手。",
+    "pinyin": "Wǒ shì xīnshǒu.",
+    "english": "I am a beginner.",
+    "tags": [
+      "gym",
+      "identity"
+    ]
+  },
+  {
+    "id": "i-want-lose-weight",
+    "chinese": "我想减肥。",
+    "pinyin": "Wǒ xiǎng jiǎnféi.",
+    "english": "I want to lose weight.",
+    "tags": [
+      "gym",
+      "goal"
+    ]
+  },
+  {
+    "id": "i-want-build-muscle",
+    "chinese": "我想增肌。",
+    "pinyin": "Wǒ xiǎng zēngjī.",
+    "english": "I want to build muscle.",
+    "tags": [
+      "gym",
+      "goal"
+    ]
+  },
+  {
+    "id": "too-heavy",
+    "chinese": "这个太重了。",
+    "pinyin": "Zhège tài zhòng le.",
+    "english": "This is too heavy.",
+    "tags": [
+      "gym",
+      "equipment"
+    ]
+  },
+  {
+    "id": "lower-weight",
+    "chinese": "可以调轻一点吗？",
+    "pinyin": "Kěyǐ tiáo qīng yìdiǎn ma?",
+    "english": "Can it be adjusted lighter?",
+    "tags": [
+      "gym",
+      "equipment"
+    ]
+  },
+  {
+    "id": "how-many-sets",
+    "chinese": "做几组？",
+    "pinyin": "Zuò jǐ zǔ?",
+    "english": "How many sets?",
+    "tags": [
+      "gym",
+      "training"
+    ]
+  },
+  {
+    "id": "how-many-reps",
+    "chinese": "每组做几个？",
+    "pinyin": "Měi zǔ zuò jǐ ge?",
+    "english": "How many reps per set?",
+    "tags": [
+      "gym",
+      "training"
+    ]
+  },
+  {
+    "id": "i-need-rest",
+    "chinese": "我需要休息一下。",
+    "pinyin": "Wǒ xūyào xiūxi yíxià.",
+    "english": "I need to rest for a moment.",
+    "tags": [
+      "gym",
+      "health"
+    ]
+  },
+  {
+    "id": "my-knee-hurts",
+    "chinese": "我的膝盖有点疼。",
+    "pinyin": "Wǒ de xīgài yǒudiǎn téng.",
+    "english": "My knee hurts a little.",
+    "tags": [
+      "gym",
+      "health"
+    ]
+  },
+  {
+    "id": "book-class",
+    "chinese": "我想预约一节课。",
+    "pinyin": "Wǒ xiǎng yùyuē yì jié kè.",
+    "english": "I would like to book a class.",
+    "tags": [
+      "gym",
+      "booking"
+    ]
+  },
+  {
+    "id": "membership-price",
+    "chinese": "会员多少钱？",
+    "pinyin": "Huìyuán duōshǎo qián?",
+    "english": "How much is membership?",
+    "tags": [
+      "gym",
+      "money"
+    ]
+  },
+  {
+    "id": "trial-class",
+    "chinese": "可以先体验一次吗？",
+    "pinyin": "Kěyǐ xiān tǐyàn yí cì ma?",
+    "english": "Can I try it once first?",
+    "tags": [
+      "gym",
+      "booking"
+    ]
+  },
+  {
+    "id": "where-shower",
+    "chinese": "淋浴间在哪里？",
+    "pinyin": "Línyùjiān zài nǎlǐ?",
+    "english": "Where is the shower room?",
+    "tags": [
+      "gym",
+      "question"
+    ]
+  },
+  {
+    "id": "finished-using",
+    "chinese": "我用完了。",
+    "pinyin": "Wǒ yòng wán le.",
+    "english": "I am finished using it.",
+    "tags": [
+      "gym",
+      "polite"
+    ]
+  },
+  {
+    "id": "please-wipe-equipment",
+    "chinese": "请擦一下器械。",
+    "pinyin": "Qǐng cā yíxià qìxiè.",
+    "english": "Please wipe the equipment.",
+    "tags": [
+      "gym",
+      "hygiene"
+    ]
+  },
+  {
+    "id": "feel-dizzy",
+    "chinese": "我有点头晕。",
+    "pinyin": "Wǒ yǒudiǎn tóuyūn.",
+    "english": "I feel a bit dizzy.",
+    "tags": [
+      "gym",
+      "health"
+    ]
+  }
+]

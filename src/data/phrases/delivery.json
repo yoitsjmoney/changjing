@@ -1,0 +1,202 @@
+[
+  {
+    "id": "leave-at-door",
+    "chinese": "请放在门口。",
+    "pinyin": "Qǐng fàng zài ménkǒu.",
+    "english": "Please leave it at the door.",
+    "tags": [
+      "delivery",
+      "instruction"
+    ]
+  },
+  {
+    "id": "call-arrive",
+    "chinese": "到了请给我打电话。",
+    "pinyin": "Dào le qǐng gěi wǒ dǎ diànhuà.",
+    "english": "Please call me when you arrive.",
+    "tags": [
+      "delivery",
+      "instruction"
+    ]
+  },
+  {
+    "id": "address-wrong",
+    "chinese": "地址写错了。",
+    "pinyin": "Dìzhǐ xiě cuò le.",
+    "english": "The address was written incorrectly.",
+    "tags": [
+      "delivery",
+      "problem"
+    ]
+  },
+  {
+    "id": "which-gate",
+    "chinese": "你在哪个门？",
+    "pinyin": "Nǐ zài nǎ ge mén?",
+    "english": "Which gate are you at?",
+    "tags": [
+      "delivery",
+      "location"
+    ]
+  },
+  {
+    "id": "pickup-code-is",
+    "chinese": "取件码是……",
+    "pinyin": "Qǔjiànmǎ shì...",
+    "english": "The pickup code is…",
+    "tags": [
+      "delivery",
+      "pickup"
+    ]
+  },
+  {
+    "id": "front-desk",
+    "chinese": "请放在前台。",
+    "pinyin": "Qǐng fàng zài qiántái.",
+    "english": "Please leave it at the front desk.",
+    "tags": [
+      "delivery",
+      "instruction"
+    ]
+  },
+  {
+    "id": "no-contact",
+    "chinese": "可以无接触配送吗？",
+    "pinyin": "Kěyǐ wú jiēchù pèisòng ma?",
+    "english": "Can it be contactless delivery?",
+    "tags": [
+      "delivery",
+      "instruction"
+    ]
+  },
+  {
+    "id": "food-cold",
+    "chinese": "外卖已经凉了。",
+    "pinyin": "Wàimài yǐjīng liáng le.",
+    "english": "The delivery food is already cold.",
+    "tags": [
+      "delivery",
+      "complaint"
+    ]
+  },
+  {
+    "id": "wrong-item",
+    "chinese": "你送错了。",
+    "pinyin": "Nǐ sòng cuò le.",
+    "english": "You delivered the wrong item.",
+    "tags": [
+      "delivery",
+      "complaint"
+    ]
+  },
+  {
+    "id": "not-received",
+    "chinese": "我还没收到。",
+    "pinyin": "Wǒ hái méi shōudào.",
+    "english": "I have not received it yet.",
+    "tags": [
+      "delivery",
+      "problem"
+    ]
+  },
+  {
+    "id": "how-long",
+    "chinese": "还要多久？",
+    "pinyin": "Hái yào duōjiǔ?",
+    "english": "How much longer will it take?",
+    "tags": [
+      "delivery",
+      "time"
+    ]
+  },
+  {
+    "id": "refund-request",
+    "chinese": "我想申请退款。",
+    "pinyin": "Wǒ xiǎng shēnqǐng tuìkuǎn.",
+    "english": "I want to request a refund.",
+    "tags": [
+      "delivery",
+      "refund"
+    ]
+  },
+  {
+    "id": "rider-contact",
+    "chinese": "我联系不到骑手。",
+    "pinyin": "Wǒ liánxì bú dào qíshǒu.",
+    "english": "I cannot contact the rider.",
+    "tags": [
+      "delivery",
+      "problem"
+    ]
+  },
+  {
+    "id": "elevator-broken",
+    "chinese": "电梯坏了。",
+    "pinyin": "Diàntī huài le.",
+    "english": "The elevator is broken.",
+    "tags": [
+      "delivery",
+      "location"
+    ]
+  },
+  {
+    "id": "meet-downstairs",
+    "chinese": "我下楼拿。",
+    "pinyin": "Wǒ xià lóu ná.",
+    "english": "I will come downstairs to get it.",
+    "tags": [
+      "delivery",
+      "pickup"
+    ]
+  },
+  {
+    "id": "parcel-damaged",
+    "chinese": "包裹破了。",
+    "pinyin": "Bāoguǒ pò le.",
+    "english": "The parcel is damaged.",
+    "tags": [
+      "delivery",
+      "complaint"
+    ]
+  },
+  {
+    "id": "delivery-fee-too-high",
+    "chinese": "配送费太贵了。",
+    "pinyin": "Pèisòngfèi tài guì le.",
+    "english": "The delivery fee is too expensive.",
+    "tags": [
+      "delivery",
+      "money"
+    ]
+  },
+  {
+    "id": "tracking-not-updated",
+    "chinese": "物流没有更新。",
+    "pinyin": "Wùliú méiyǒu gēngxīn.",
+    "english": "The tracking has not updated.",
+    "tags": [
+      "delivery",
+      "tracking"
+    ]
+  },
+  {
+    "id": "security-has-it",
+    "chinese": "保安那里有我的包裹。",
+    "pinyin": "Bǎoān nàli yǒu wǒ de bāoguǒ.",
+    "english": "Security has my parcel.",
+    "tags": [
+      "delivery",
+      "pickup"
+    ]
+  },
+  {
+    "id": "thank-you-delivery",
+    "chinese": "谢谢，辛苦了。",
+    "pinyin": "Xièxie, xīnkǔ le.",
+    "english": "Thank you for your hard work.",
+    "tags": [
+      "delivery",
+      "polite"
+    ]
+  }
+]

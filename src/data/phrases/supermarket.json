@@ -1,0 +1,234 @@
+[
+  {
+    "id": "where-is-section",
+    "chinese": "请问……在哪个区？",
+    "pinyin": "Qǐngwèn……zài nǎge qū?",
+    "english": "Excuse me, which section is… in?",
+    "tags": [
+      "question",
+      "navigation",
+      "essential"
+    ]
+  },
+  {
+    "id": "where-is-dairy",
+    "chinese": "牛奶和鸡蛋在哪里？",
+    "pinyin": "Niúnǎi hé jīdàn zài nǎlǐ?",
+    "english": "Where are the milk and eggs?",
+    "tags": [
+      "question",
+      "navigation"
+    ]
+  },
+  {
+    "id": "how-much-is-this",
+    "chinese": "这个多少钱？",
+    "pinyin": "Zhège duōshao qián?",
+    "english": "How much is this?",
+    "tags": [
+      "question",
+      "price",
+      "essential"
+    ]
+  },
+  {
+    "id": "is-this-on-sale",
+    "chinese": "这个在打折吗？",
+    "pinyin": "Zhège zài dǎ zhé ma?",
+    "english": "Is this on sale?",
+    "tags": [
+      "question",
+      "price"
+    ]
+  },
+  {
+    "id": "do-you-have-bigger",
+    "chinese": "有没有大一点的？",
+    "pinyin": "Yǒu méiyǒu dà yīdiǎn de?",
+    "english": "Do you have a bigger one?",
+    "tags": [
+      "question",
+      "size"
+    ]
+  },
+  {
+    "id": "do-you-have-smaller",
+    "chinese": "有没有小包装的？",
+    "pinyin": "Yǒu méiyǒu xiǎo bāozhuāng de?",
+    "english": "Do you have a smaller pack?",
+    "tags": [
+      "question",
+      "size"
+    ]
+  },
+  {
+    "id": "check-expiry-date",
+    "chinese": "我先看一下保质期。",
+    "pinyin": "Wǒ xiān kàn yīxià bǎozhìqī.",
+    "english": "Let me check the expiry date first.",
+    "tags": [
+      "habit",
+      "shopping"
+    ]
+  },
+  {
+    "id": "do-you-have-membership",
+    "chinese": "你有会员卡吗？",
+    "pinyin": "Nǐ yǒu huìyuánkǎ ma?",
+    "english": "Do you have a membership card?",
+    "tags": [
+      "question",
+      "payment"
+    ]
+  },
+  {
+    "id": "scan-my-code",
+    "chinese": "扫我的码。",
+    "pinyin": "Sǎo wǒ de mǎ.",
+    "english": "Scan my code.",
+    "tags": [
+      "payment",
+      "china-specific"
+    ]
+  },
+  {
+    "id": "pay-by-phone",
+    "chinese": "我用手机付款。",
+    "pinyin": "Wǒ yòng shǒujī fùkuǎn.",
+    "english": "I'll pay with my phone.",
+    "tags": [
+      "payment",
+      "china-specific"
+    ]
+  },
+  {
+    "id": "need-a-bag",
+    "chinese": "我需要一个袋子。",
+    "pinyin": "Wǒ xūyào yī gè dàizi.",
+    "english": "I need a bag.",
+    "tags": [
+      "request",
+      "checkout"
+    ]
+  },
+  {
+    "id": "brought-my-own-bag",
+    "chinese": "我自己带了袋子。",
+    "pinyin": "Wǒ zìjǐ dài le dàizi.",
+    "english": "I brought my own bag.",
+    "tags": [
+      "statement",
+      "eco"
+    ]
+  },
+  {
+    "id": "do-you-sell",
+    "chinese": "这里有卖……吗？",
+    "pinyin": "Zhèlǐ yǒu mài……ma?",
+    "english": "Do you sell… here?",
+    "tags": [
+      "question",
+      "finding-items"
+    ]
+  },
+  {
+    "id": "which-aisle",
+    "chinese": "在哪个货架上？",
+    "pinyin": "Zài nǎge huòjià shàng?",
+    "english": "Which shelf is it on?",
+    "tags": [
+      "question",
+      "navigation"
+    ]
+  },
+  {
+    "id": "buy-one-get-one",
+    "chinese": "买一送一是真的吗？",
+    "pinyin": "Mǎi yī sòng yī shì zhēn de ma?",
+    "english": "Is the buy one get one offer real?",
+    "tags": [
+      "question",
+      "promotion"
+    ]
+  },
+  {
+    "id": "how-much-discount",
+    "chinese": "打几折？",
+    "pinyin": "Dǎ jǐ zhé?",
+    "english": "How much of a discount is it?",
+    "tags": [
+      "question",
+      "price"
+    ]
+  },
+  {
+    "id": "where-to-self-checkout",
+    "chinese": "自助结账在哪里？",
+    "pinyin": "Zìzhù jiézhàng zài nǎlǐ?",
+    "english": "Where is the self-checkout?",
+    "tags": [
+      "question",
+      "checkout"
+    ]
+  },
+  {
+    "id": "price-doesnt-match",
+    "chinese": "这个标价好像不对。",
+    "pinyin": "Zhège biāojià hǎoxiàng bú duì.",
+    "english": "The price on the label doesn't look right.",
+    "tags": [
+      "problem",
+      "price"
+    ]
+  },
+  {
+    "id": "can-i-get-receipt",
+    "chinese": "可以给我收据吗？",
+    "pinyin": "Kěyǐ gěi wǒ shōujù ma?",
+    "english": "Can I get a receipt?",
+    "tags": [
+      "checkout",
+      "request"
+    ]
+  },
+  {
+    "id": "is-this-organic",
+    "chinese": "这个是有机的吗？",
+    "pinyin": "Zhège shì yǒujī de ma?",
+    "english": "Is this organic?",
+    "tags": [
+      "question",
+      "food-quality"
+    ]
+  },
+  {
+    "id": "is-this-imported",
+    "chinese": "这个是进口的吗？",
+    "pinyin": "Zhège shì jìnkǒu de ma?",
+    "english": "Is this imported?",
+    "tags": [
+      "question",
+      "food-quality"
+    ]
+  },
+  {
+    "id": "out-of-stock",
+    "chinese": "这个卖完了吗？",
+    "pinyin": "Zhège mài wán le ma?",
+    "english": "Is this sold out?",
+    "tags": [
+      "question",
+      "stock"
+    ]
+  },
+  {
+    "id": "when-restocked",
+    "chinese": "什么时候补货？",
+    "pinyin": "Shénme shíhou bǔ huò?",
+    "english": "When will it be restocked?",
+    "tags": [
+      "question",
+      "stock"
+    ]
+  }
+]

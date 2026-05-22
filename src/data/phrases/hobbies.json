@@ -1,0 +1,208 @@
+[
+  {
+    "id": "what-are-your-hobbies",
+    "chinese": "你有什么爱好？",
+    "pinyin": "Nǐ yǒu shénme àihào?",
+    "english": "What are your hobbies?",
+    "tags": [
+      "question",
+      "getting-to-know",
+      "essential"
+    ]
+  },
+  {
+    "id": "i-love-reading",
+    "chinese": "我平时喜欢看书，什么类型都看。",
+    "pinyin": "Wǒ píngshí xǐhuān kàn shū, shénme lèixíng dōu kàn.",
+    "english": "I love reading in my spare time — all kinds of books.",
+    "tags": [
+      "statement",
+      "reading"
+    ]
+  },
+  {
+    "id": "do-you-play-instrument",
+    "chinese": "你会弹奏什么乐器吗？",
+    "pinyin": "Nǐ huì tánzòu shénme yuèqì ma?",
+    "english": "Do you play any instruments?",
+    "tags": [
+      "question",
+      "music"
+    ]
+  },
+  {
+    "id": "learning-to-cook-chinese",
+    "chinese": "我在学做中国菜，还差得远。",
+    "pinyin": "Wǒ zài xué zuò Zhōngguó cài, hái chà de yuǎn.",
+    "english": "I'm learning to cook Chinese food — still a long way to go.",
+    "tags": [
+      "statement",
+      "cooking",
+      "humble"
+    ]
+  },
+  {
+    "id": "lets-go-hiking",
+    "chinese": "我们一起去爬山怎么样？",
+    "pinyin": "Wǒmen yīqǐ qù pá shān zěnmeyàng?",
+    "english": "How about we go hiking together?",
+    "tags": [
+      "suggestion",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "what-music-do-you-like",
+    "chinese": "你喜欢什么类型的音乐？",
+    "pinyin": "Nǐ xǐhuān shénme lèixíng de yīnyuè?",
+    "english": "What kind of music do you like?",
+    "tags": [
+      "question",
+      "music"
+    ]
+  },
+  {
+    "id": "have-you-seen-this-film",
+    "chinese": "你看过这部电影吗？很好看。",
+    "pinyin": "Nǐ kànguò zhè bù diànyǐng ma? Hěn hǎo kàn.",
+    "english": "Have you seen this film? It's really good.",
+    "tags": [
+      "recommendation",
+      "movies"
+    ]
+  },
+  {
+    "id": "go-to-gym-three-times",
+    "chinese": "我每周去健身房三次，保持体型。",
+    "pinyin": "Wǒ měi zhōu qù jiànshēnfáng sān cì, bǎochí tǐxíng.",
+    "english": "I go to the gym three times a week to stay in shape.",
+    "tags": [
+      "statement",
+      "fitness"
+    ]
+  },
+  {
+    "id": "not-good-but-enjoy",
+    "chinese": "我不太擅长，但很喜欢。",
+    "pinyin": "Wǒ bù tài shàncháng, dàn hěn xǐhuān.",
+    "english": "I'm not very good at it, but I really enjoy it.",
+    "tags": [
+      "statement",
+      "humble",
+      "relatable"
+    ]
+  },
+  {
+    "id": "how-long-have-you-done-that",
+    "chinese": "你学这个多久了？",
+    "pinyin": "Nǐ xué zhège duōjiǔ le?",
+    "english": "How long have you been doing that?",
+    "tags": [
+      "question",
+      "getting-to-know"
+    ]
+  },
+  {
+    "id": "lets-go-karaoke",
+    "chinese": "去唱KTV吧，我好久没去了。",
+    "pinyin": "Qù chàng KTV ba, wǒ hǎojiǔ méi qù le.",
+    "english": "Let's go to karaoke — I haven't been in ages.",
+    "tags": [
+      "suggestion",
+      "social",
+      "china-specific"
+    ]
+  },
+  {
+    "id": "do-you-like-photography",
+    "chinese": "你对摄影感兴趣吗？",
+    "pinyin": "Nǐ duì shèyǐng gǎn xìngqù ma?",
+    "english": "Are you interested in photography?",
+    "tags": [
+      "question",
+      "hobby"
+    ]
+  },
+  {
+    "id": "i-want-to-learn",
+    "chinese": "我一直想学……，有机会要试试。",
+    "pinyin": "Wǒ yīzhí xiǎng xué……, yǒu jīhuì yào shìshi.",
+    "english": "I've always wanted to learn… — I should give it a try.",
+    "tags": [
+      "aspiration",
+      "open-ended"
+    ]
+  },
+  {
+    "id": "i-gave-it-up",
+    "chinese": "我以前学过，后来就放弃了。",
+    "pinyin": "Wǒ yǐqián xuéguò, hòulái jiù fàngqì le.",
+    "english": "I used to do it, but I gave it up.",
+    "tags": [
+      "statement",
+      "past"
+    ]
+  },
+  {
+    "id": "its-relaxing",
+    "chinese": "做这个很放松，能让我忘掉烦恼。",
+    "pinyin": "Zuò zhège hěn fàngsōng, néng ràng wǒ wàngdiào fánnǎo.",
+    "english": "It's very relaxing — it helps me forget my worries.",
+    "tags": [
+      "statement",
+      "wellbeing"
+    ]
+  },
+  {
+    "id": "teach-me-sometime",
+    "chinese": "有机会教我一下吧！",
+    "pinyin": "Yǒu jīhuì jiāo wǒ yīxià ba!",
+    "english": "Teach me sometime — I'd love to learn!",
+    "tags": [
+      "request",
+      "enthusiastic"
+    ]
+  },
+  {
+    "id": "i-go-running",
+    "chinese": "我每天早上跑步，已经坚持半年了。",
+    "pinyin": "Wǒ měitiān zǎoshang pǎobù, yǐjīng jiānchí bàn nián le.",
+    "english": "I run every morning — I've kept it up for six months now.",
+    "tags": [
+      "statement",
+      "fitness",
+      "discipline"
+    ]
+  },
+  {
+    "id": "watch-series",
+    "chinese": "最近在追一部剧，停不下来。",
+    "pinyin": "Zuìjìn zài zhuī yī bù jù, tíng bù xià lái.",
+    "english": "I've been watching a series lately — I can't stop.",
+    "tags": [
+      "statement",
+      "tv",
+      "relatable"
+    ]
+  },
+  {
+    "id": "same-taste",
+    "chinese": "我们口味一样！",
+    "pinyin": "Wǒmen kǒuwèi yīyàng!",
+    "english": "We have the same taste!",
+    "tags": [
+      "exclamation",
+      "connection"
+    ]
+  },
+  {
+    "id": "recommend-something",
+    "chinese": "你有什么好推荐的电影或书吗？",
+    "pinyin": "Nǐ yǒu shénme hǎo tuījiàn de diànyǐng huò shū ma?",
+    "english": "Can you recommend any good films or books?",
+    "tags": [
+      "question",
+      "recommendation"
+    ]
+  }
+]

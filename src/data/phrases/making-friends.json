@@ -1,0 +1,205 @@
+[
+  {
+    "id": "add-wechat",
+    "chinese": "加一下微信吧，方便联系。",
+    "pinyin": "Jiā yīxià Wēixìn ba, fāngbiàn liánxi.",
+    "english": "Let's add each other on WeChat — easier to stay in touch.",
+    "tags": [
+      "essential",
+      "china-specific",
+      "contact"
+    ]
+  },
+  {
+    "id": "scan-my-qr",
+    "chinese": "扫一下我的二维码吧。",
+    "pinyin": "Sǎo yīxià wǒ de èrwéimǎ ba.",
+    "english": "Scan my QR code.",
+    "tags": [
+      "china-specific",
+      "contact"
+    ]
+  },
+  {
+    "id": "are-you-free-weekend",
+    "chinese": "你这个周末有空吗？",
+    "pinyin": "Nǐ zhège zhōumò yǒu kòng ma?",
+    "english": "Are you free this weekend?",
+    "tags": [
+      "question",
+      "planning",
+      "essential"
+    ]
+  },
+  {
+    "id": "lets-grab-a-meal",
+    "chinese": "改天一起吃个饭吧。",
+    "pinyin": "Gǎitiān yīqǐ chī gè fàn ba.",
+    "english": "Let's grab a meal together sometime.",
+    "tags": [
+      "suggestion",
+      "social"
+    ]
+  },
+  {
+    "id": "what-do-you-like-doing",
+    "chinese": "你平时喜欢做什么？",
+    "pinyin": "Nǐ píngshí xǐhuān zuò shénme?",
+    "english": "What do you like doing in your free time?",
+    "tags": [
+      "question",
+      "getting-to-know"
+    ]
+  },
+  {
+    "id": "do-you-live-nearby",
+    "chinese": "你住在附近吗？",
+    "pinyin": "Nǐ zhù zài fùjìn ma?",
+    "english": "Do you live nearby?",
+    "tags": [
+      "question",
+      "getting-to-know"
+    ]
+  },
+  {
+    "id": "how-long-have-you-been-here",
+    "chinese": "你来这里多久了？",
+    "pinyin": "Nǐ lái zhèlǐ duōjiǔ le?",
+    "english": "How long have you been here?",
+    "tags": [
+      "question",
+      "getting-to-know"
+    ]
+  },
+  {
+    "id": "whats-your-hometown",
+    "chinese": "你是哪里人？老家在哪？",
+    "pinyin": "Nǐ shì nǎlǐ rén? Lǎojiā zài nǎ?",
+    "english": "Where are you from? Where's your hometown?",
+    "tags": [
+      "question",
+      "getting-to-know"
+    ]
+  },
+  {
+    "id": "we-should-hang-out",
+    "chinese": "我们有空应该出来玩玩。",
+    "pinyin": "Wǒmen yǒu kòng yīnggāi chūlái wánwán.",
+    "english": "We should hang out when we have time.",
+    "tags": [
+      "suggestion",
+      "social"
+    ]
+  },
+  {
+    "id": "drinks-after-work",
+    "chinese": "下班后一起喝一杯？",
+    "pinyin": "Xià bān hòu yīqǐ hē yī bēi?",
+    "english": "Fancy a drink after work?",
+    "tags": [
+      "suggestion",
+      "social"
+    ]
+  },
+  {
+    "id": "happy-birthday",
+    "chinese": "生日快乐！希望你今年万事顺心。",
+    "pinyin": "Shēngrì kuàilè! Xīwàng nǐ jīnnián wànshì shùnxīn.",
+    "english": "Happy birthday! I hope everything goes smoothly for you this year.",
+    "tags": [
+      "celebration",
+      "birthday"
+    ]
+  },
+  {
+    "id": "nice-meeting-you",
+    "chinese": "很高兴认识你，希望以后多联系。",
+    "pinyin": "Hěn gāoxìng rènshi nǐ, xīwàng yǐhòu duō liánxi.",
+    "english": "Great meeting you — I hope we can stay in touch.",
+    "tags": [
+      "farewell",
+      "first-meeting"
+    ]
+  },
+  {
+    "id": "are-you-single",
+    "chinese": "你现在有对象吗？",
+    "pinyin": "Nǐ xiànzài yǒu duìxiàng ma?",
+    "english": "Are you seeing anyone?",
+    "tags": [
+      "question",
+      "personal"
+    ]
+  },
+  {
+    "id": "small-world",
+    "chinese": "世界真小，原来我们认识同一个人！",
+    "pinyin": "Shìjiè zhēn xiǎo, yuánlái wǒmen rènshi tóngyī gè rén!",
+    "english": "Small world — we know the same person!",
+    "tags": [
+      "exclamation",
+      "connection"
+    ]
+  },
+  {
+    "id": "let-me-know",
+    "chinese": "有空的话跟我说一声。",
+    "pinyin": "Yǒu kòng dehuà gēn wǒ shuō yī shēng.",
+    "english": "Let me know if you're free.",
+    "tags": [
+      "casual",
+      "follow-up"
+    ]
+  },
+  {
+    "id": "we-must-keep-in-touch",
+    "chinese": "一定要保持联系啊。",
+    "pinyin": "Yīdìng yào bǎochí liánxi a.",
+    "english": "We must stay in touch.",
+    "tags": [
+      "farewell",
+      "friendly"
+    ]
+  },
+  {
+    "id": "youre-so-easy-to-talk-to",
+    "chinese": "跟你聊天很舒服，没有压力。",
+    "pinyin": "Gēn nǐ liáotiān hěn shūfu, méiyǒu yālì.",
+    "english": "Chatting with you feels very comfortable — no pressure at all.",
+    "tags": [
+      "compliment",
+      "social"
+    ]
+  },
+  {
+    "id": "come-to-my-place",
+    "chinese": "有空来我家坐坐。",
+    "pinyin": "Yǒu kòng lái wǒ jiā zuò zuò.",
+    "english": "Come hang out at my place when you're free.",
+    "tags": [
+      "invitation",
+      "casual"
+    ]
+  },
+  {
+    "id": "split-costs",
+    "chinese": "今天AA制吧，大家平摊。",
+    "pinyin": "Jīntiān AA zhì ba, dàjiā píngtān.",
+    "english": "Let's go Dutch today — everyone splits the cost.",
+    "tags": [
+      "payment",
+      "social",
+      "china-specific"
+    ]
+  },
+  {
+    "id": "miss-you",
+    "chinese": "好久不见，很想你。",
+    "pinyin": "Hǎojiǔ bú jiàn, hěn xiǎng nǐ.",
+    "english": "Haven't seen you in ages — I've missed you.",
+    "tags": [
+      "catching-up",
+      "warm"
+    ]
+  }
+]

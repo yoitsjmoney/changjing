@@ -1,0 +1,352 @@
+[
+  {
+    "id": "phone",
+    "chinese": "电话",
+    "pinyin": "diànhuà",
+    "english": "phone; telephone",
+    "type": "noun",
+    "hsk": 1,
+    "image": "phone.webp",
+    "example": {
+      "chinese": "这个电话很重要。",
+      "pinyin": "Zhège diànhuà hěn zhòngyào.",
+      "english": "This phone; telephone is important."
+    }
+  },
+  {
+    "id": "mobile-phone",
+    "chinese": "手机",
+    "pinyin": "shǒujī",
+    "english": "mobile phone",
+    "type": "noun",
+    "hsk": 1,
+    "image": "mobile-phone.webp",
+    "example": {
+      "chinese": "这个手机很重要。",
+      "pinyin": "Zhège shǒujī hěn zhòngyào.",
+      "english": "This mobile phone is important."
+    }
+  },
+  {
+    "id": "call",
+    "chinese": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "english": "to make a phone call",
+    "type": "verb",
+    "hsk": 2,
+    "image": "call.webp",
+    "example": {
+      "chinese": "这个打电话很重要。",
+      "pinyin": "Zhège dǎ diànhuà hěn zhòngyào.",
+      "english": "This to make a phone call is important."
+    }
+  },
+  {
+    "id": "answer-call",
+    "chinese": "接电话",
+    "pinyin": "jiē diànhuà",
+    "english": "to answer the phone",
+    "type": "verb",
+    "hsk": 3,
+    "image": "answer-call.webp",
+    "example": {
+      "chinese": "这个接电话很重要。",
+      "pinyin": "Zhège jiē diànhuà hěn zhòngyào.",
+      "english": "This to answer the phone is important."
+    }
+  },
+  {
+    "id": "hang-up",
+    "chinese": "挂电话",
+    "pinyin": "guà diànhuà",
+    "english": "to hang up",
+    "type": "verb",
+    "hsk": 4,
+    "image": "hang-up.webp",
+    "example": {
+      "chinese": "这个挂电话很重要。",
+      "pinyin": "Zhège guà diànhuà hěn zhòngyào.",
+      "english": "This to hang up is important."
+    }
+  },
+  {
+    "id": "message",
+    "chinese": "短信",
+    "pinyin": "duǎnxìn",
+    "english": "text message",
+    "type": "noun",
+    "hsk": 4,
+    "image": "message.webp",
+    "example": {
+      "chinese": "这个短信很重要。",
+      "pinyin": "Zhège duǎnxìn hěn zhòngyào.",
+      "english": "This text message is important."
+    }
+  },
+  {
+    "id": "voicemail",
+    "chinese": "语音信箱",
+    "pinyin": "yǔyīn xìnxiāng",
+    "english": "voicemail",
+    "type": "noun",
+    "hsk": 6,
+    "image": "voicemail.webp",
+    "example": {
+      "chinese": "这个语音信箱很重要。",
+      "pinyin": "Zhège yǔyīn xìnxiāng hěn zhòngyào.",
+      "english": "This voicemail is important."
+    }
+  },
+  {
+    "id": "signal",
+    "chinese": "信号",
+    "pinyin": "xìnhào",
+    "english": "signal",
+    "type": "noun",
+    "hsk": 4,
+    "image": "signal.webp",
+    "example": {
+      "chinese": "这个信号很重要。",
+      "pinyin": "Zhège xìnhào hěn zhòngyào.",
+      "english": "This signal is important."
+    }
+  },
+  {
+    "id": "battery",
+    "chinese": "电量",
+    "pinyin": "diànliàng",
+    "english": "battery level",
+    "type": "noun",
+    "hsk": 5,
+    "image": "battery.webp",
+    "example": {
+      "chinese": "这个电量很重要。",
+      "pinyin": "Zhège diànliàng hěn zhòngyào.",
+      "english": "This battery level is important."
+    }
+  },
+  {
+    "id": "charger",
+    "chinese": "充电器",
+    "pinyin": "chōngdiànqì",
+    "english": "charger",
+    "type": "noun",
+    "hsk": 4,
+    "image": "charger.webp",
+    "example": {
+      "chinese": "这个充电器很重要。",
+      "pinyin": "Zhège chōngdiànqì hěn zhòngyào.",
+      "english": "This charger is important."
+    }
+  },
+  {
+    "id": "wrong-number",
+    "chinese": "打错了",
+    "pinyin": "dǎ cuò le",
+    "english": "dialed wrong",
+    "type": "phrase",
+    "hsk": 3,
+    "image": "wrong-number.webp",
+    "example": {
+      "chinese": "这个打错了很重要。",
+      "pinyin": "Zhège dǎ cuò le hěn zhòngyào.",
+      "english": "This dialed wrong is important."
+    }
+  },
+  {
+    "id": "busy-line",
+    "chinese": "占线",
+    "pinyin": "zhànxiàn",
+    "english": "line busy",
+    "type": "verb",
+    "hsk": 5,
+    "image": "busy-line.webp",
+    "example": {
+      "chinese": "这个占线很重要。",
+      "pinyin": "Zhège zhànxiàn hěn zhòngyào.",
+      "english": "This line busy is important."
+    }
+  },
+  {
+    "id": "speakerphone",
+    "chinese": "免提",
+    "pinyin": "miǎntí",
+    "english": "speakerphone",
+    "type": "noun",
+    "hsk": 5,
+    "image": "speakerphone.webp",
+    "example": {
+      "chinese": "这个免提很重要。",
+      "pinyin": "Zhège miǎntí hěn zhòngyào.",
+      "english": "This speakerphone is important."
+    }
+  },
+  {
+    "id": "contact",
+    "chinese": "联系人",
+    "pinyin": "liánxìrén",
+    "english": "contact person",
+    "type": "noun",
+    "hsk": 4,
+    "image": "contact.webp",
+    "example": {
+      "chinese": "这个联系人很重要。",
+      "pinyin": "Zhège liánxìrén hěn zhòngyào.",
+      "english": "This contact person is important."
+    }
+  },
+  {
+    "id": "phone-number",
+    "chinese": "电话号码",
+    "pinyin": "diànhuà hàomǎ",
+    "english": "phone number",
+    "type": "noun",
+    "hsk": 2,
+    "image": "phone-number.webp",
+    "example": {
+      "chinese": "这个电话号码很重要。",
+      "pinyin": "Zhège diànhuà hàomǎ hěn zhòngyào.",
+      "english": "This phone number is important."
+    }
+  },
+  {
+    "id": "area-code",
+    "chinese": "区号",
+    "pinyin": "qūhào",
+    "english": "area code",
+    "type": "noun",
+    "hsk": 5,
+    "image": "area-code.webp",
+    "example": {
+      "chinese": "这个区号很重要。",
+      "pinyin": "Zhège qūhào hěn zhòngyào.",
+      "english": "This area code is important."
+    }
+  },
+  {
+    "id": "missed-call",
+    "chinese": "未接来电",
+    "pinyin": "wèi jiē láidiàn",
+    "english": "missed call",
+    "type": "noun",
+    "hsk": 5,
+    "image": "missed-call.webp",
+    "example": {
+      "chinese": "这个未接来电很重要。",
+      "pinyin": "Zhège wèi jiē láidiàn hěn zhòngyào.",
+      "english": "This missed call is important."
+    }
+  },
+  {
+    "id": "return-call",
+    "chinese": "回电话",
+    "pinyin": "huí diànhuà",
+    "english": "to call back",
+    "type": "verb",
+    "hsk": 3,
+    "image": "return-call.webp",
+    "example": {
+      "chinese": "这个回电话很重要。",
+      "pinyin": "Zhège huí diànhuà hěn zhòngyào.",
+      "english": "This to call back is important."
+    }
+  },
+  {
+    "id": "speak",
+    "chinese": "说话",
+    "pinyin": "shuōhuà",
+    "english": "to speak",
+    "type": "verb",
+    "hsk": 1,
+    "image": "speak.webp",
+    "example": {
+      "chinese": "这个说话很重要。",
+      "pinyin": "Zhège shuōhuà hěn zhòngyào.",
+      "english": "This to speak is important."
+    }
+  },
+  {
+    "id": "hear-clearly",
+    "chinese": "听清楚",
+    "pinyin": "tīng qīngchu",
+    "english": "to hear clearly",
+    "type": "verb",
+    "hsk": 4,
+    "image": "hear-clearly.webp",
+    "example": {
+      "chinese": "这个听清楚很重要。",
+      "pinyin": "Zhège tīng qīngchu hěn zhòngyào.",
+      "english": "This to hear clearly is important."
+    }
+  },
+  {
+    "id": "volume",
+    "chinese": "音量",
+    "pinyin": "yīnliàng",
+    "english": "volume",
+    "type": "noun",
+    "hsk": 4,
+    "image": "volume.webp",
+    "example": {
+      "chinese": "这个音量很重要。",
+      "pinyin": "Zhège yīnliàng hěn zhòngyào.",
+      "english": "This volume is important."
+    }
+  },
+  {
+    "id": "mute",
+    "chinese": "静音",
+    "pinyin": "jìngyīn",
+    "english": "mute",
+    "type": "verb",
+    "hsk": 5,
+    "image": "mute.webp",
+    "example": {
+      "chinese": "这个静音很重要。",
+      "pinyin": "Zhège jìngyīn hěn zhòngyào.",
+      "english": "This mute is important."
+    }
+  },
+  {
+    "id": "video-call",
+    "chinese": "视频通话",
+    "pinyin": "shìpín tōnghuà",
+    "english": "video call",
+    "type": "noun",
+    "hsk": 5,
+    "image": "video-call.webp",
+    "example": {
+      "chinese": "这个视频通话很重要。",
+      "pinyin": "Zhège shìpín tōnghuà hěn zhòngyào.",
+      "english": "This video call is important."
+    }
+  },
+  {
+    "id": "wechat-call",
+    "chinese": "微信电话",
+    "pinyin": "Wēixìn diànhuà",
+    "english": "WeChat call",
+    "type": "noun",
+    "hsk": 4,
+    "image": "wechat-call.webp",
+    "example": {
+      "chinese": "这个微信电话很重要。",
+      "pinyin": "Zhège Wēixìn diànhuà hěn zhòngyào.",
+      "english": "This WeChat call is important."
+    }
+  },
+  {
+    "id": "customer-service",
+    "chinese": "客服",
+    "pinyin": "kèfú",
+    "english": "customer service",
+    "type": "noun",
+    "hsk": 5,
+    "image": "customer-service.webp",
+    "example": {
+      "chinese": "这个客服很重要。",
+      "pinyin": "Zhège kèfú hěn zhòngyào.",
+      "english": "This customer service is important."
+    }
+  }
+]

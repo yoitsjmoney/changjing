@@ -1,0 +1,203 @@
+[
+  {
+    "id": "please-sit-down",
+    "chinese": "请坐，不要客气。",
+    "pinyin": "Qǐng zuò, búyào kèqi.",
+    "english": "Please sit down — make yourself at home.",
+    "tags": [
+      "hosting",
+      "welcoming"
+    ]
+  },
+  {
+    "id": "make-yourself-at-home",
+    "chinese": "当自己家，随便一点。",
+    "pinyin": "Dàng zìjǐ jiā, suíbiàn yīdiǎn.",
+    "english": "Treat it like your own home — relax.",
+    "tags": [
+      "hosting",
+      "welcoming"
+    ]
+  },
+  {
+    "id": "whats-on-tv",
+    "chinese": "今晚有什么好看的电视？",
+    "pinyin": "Jīn wǎn yǒu shénme hǎo kàn de diànshì?",
+    "english": "Is there anything good on TV tonight?",
+    "tags": [
+      "question",
+      "entertainment"
+    ]
+  },
+  {
+    "id": "change-channel",
+    "chinese": "换个台吧，这个不好看。",
+    "pinyin": "Huàn gè tái ba, zhège bù hǎo kàn.",
+    "english": "Let's change the channel — this isn't good.",
+    "tags": [
+      "request",
+      "tv"
+    ]
+  },
+  {
+    "id": "turn-down-tv",
+    "chinese": "电视声音太大，调小一点。",
+    "pinyin": "Diànshì shēngyīn tài dà, tiáo xiǎo yīdiǎn.",
+    "english": "The TV is too loud — turn it down.",
+    "tags": [
+      "request",
+      "volume"
+    ]
+  },
+  {
+    "id": "turn-up-tv",
+    "chinese": "声音太小了，调大一点。",
+    "pinyin": "Shēngyīn tài xiǎo le, tiáo dà yīdiǎn.",
+    "english": "The sound is too low — turn it up.",
+    "tags": [
+      "request",
+      "volume"
+    ]
+  },
+  {
+    "id": "where-is-remote",
+    "chinese": "遥控器在哪里？",
+    "pinyin": "Yáokòngqì zài nǎlǐ?",
+    "english": "Where's the remote?",
+    "tags": [
+      "question",
+      "finding-things"
+    ]
+  },
+  {
+    "id": "wifi-password",
+    "chinese": "无线网络的密码是多少？",
+    "pinyin": "Wúxiàn wǎngluò de mìmǎ shì duōshao?",
+    "english": "What's the Wi-Fi password?",
+    "tags": [
+      "question",
+      "hosting",
+      "essential"
+    ]
+  },
+  {
+    "id": "internet-not-working",
+    "chinese": "网络又断了。",
+    "pinyin": "Wǎngluò yòu duàn le.",
+    "english": "The internet's gone out again.",
+    "tags": [
+      "problem",
+      "tech"
+    ]
+  },
+  {
+    "id": "restart-router",
+    "chinese": "把路由器重启一下。",
+    "pinyin": "Bǎ lùyóuqì chóngqǐ yīxià.",
+    "english": "Restart the router.",
+    "tags": [
+      "tech",
+      "solution"
+    ]
+  },
+  {
+    "id": "lets-tidy-up",
+    "chinese": "客人要来了，我们整理一下吧。",
+    "pinyin": "Kèrén yào lái le, wǒmen zhěnglǐ yīxià ba.",
+    "english": "Guests are coming — let's tidy up.",
+    "tags": [
+      "chores",
+      "hosting"
+    ]
+  },
+  {
+    "id": "vacuum-the-floor",
+    "chinese": "用吸尘器把地板清理一下。",
+    "pinyin": "Yòng xīchénqì bǎ dìbǎn qīnglǐ yīxià.",
+    "english": "Run the vacuum over the floor.",
+    "tags": [
+      "chores",
+      "cleaning"
+    ]
+  },
+  {
+    "id": "stain-on-carpet",
+    "chinese": "地毯上有污渍。",
+    "pinyin": "Dìtǎn shàng yǒu wūzì.",
+    "english": "There's a stain on the carpet.",
+    "tags": [
+      "problem",
+      "cleaning"
+    ]
+  },
+  {
+    "id": "water-the-plant",
+    "chinese": "这盆植物该浇水了。",
+    "pinyin": "Zhè pén zhíwù gāi jiāo shuǐ le.",
+    "english": "This plant needs watering.",
+    "tags": [
+      "chores",
+      "reminder"
+    ]
+  },
+  {
+    "id": "turn-on-aircon",
+    "chinese": "开一下空调，有点热。",
+    "pinyin": "Kāi yīxià kōngtiáo, yǒudiǎn rè.",
+    "english": "Turn on the AC — it's a bit hot.",
+    "tags": [
+      "request",
+      "comfort"
+    ]
+  },
+  {
+    "id": "connect-bluetooth",
+    "chinese": "把音响连上蓝牙。",
+    "pinyin": "Bǎ yīnxiǎng lián shàng lányá.",
+    "english": "Connect the speaker via Bluetooth.",
+    "tags": [
+      "tech",
+      "request"
+    ]
+  },
+  {
+    "id": "want-to-watch-movie",
+    "chinese": "今晚想看电影吗？",
+    "pinyin": "Jīn wǎn xiǎng kàn diànyǐng ma?",
+    "english": "Do you want to watch a movie tonight?",
+    "tags": [
+      "suggestion",
+      "entertainment"
+    ]
+  },
+  {
+    "id": "ill-sit-here",
+    "chinese": "我就坐这里，好吗？",
+    "pinyin": "Wǒ jiù zuò zhèlǐ, hǎo ma?",
+    "english": "I'll sit here — is that okay?",
+    "tags": [
+      "statement",
+      "guest"
+    ]
+  },
+  {
+    "id": "just-relax",
+    "chinese": "今天不用做什么，放松就好。",
+    "pinyin": "Jīntiān búyòng zuò shénme, fàngsōng jiù hǎo.",
+    "english": "Nothing to do today — just relax.",
+    "tags": [
+      "reassurance",
+      "leisure"
+    ]
+  },
+  {
+    "id": "turn-off-tv-sleeping",
+    "chinese": "睡觉了，把电视关掉。",
+    "pinyin": "Shuìjiào le, bǎ diànshì guān diào.",
+    "english": "Time to sleep — turn off the TV.",
+    "tags": [
+      "bedtime",
+      "request"
+    ]
+  }
+]

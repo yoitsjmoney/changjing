@@ -1,0 +1,203 @@
+[
+  {
+    "id": "going-to-shower",
+    "chinese": "我去洗澡了。",
+    "pinyin": "Wǒ qù xǐzǎo le.",
+    "english": "I'm going to have a shower.",
+    "tags": [
+      "routine",
+      "statement"
+    ]
+  },
+  {
+    "id": "is-bathroom-free",
+    "chinese": "浴室有人吗？",
+    "pinyin": "Yùshì yǒu rén ma?",
+    "english": "Is the bathroom free?",
+    "tags": [
+      "question",
+      "sharing"
+    ]
+  },
+  {
+    "id": "im-in-bathroom",
+    "chinese": "我在洗澡，等一下！",
+    "pinyin": "Wǒ zài xǐzǎo, děng yīxià!",
+    "english": "I'm in the shower — just a minute!",
+    "tags": [
+      "statement",
+      "busy"
+    ]
+  },
+  {
+    "id": "water-too-hot",
+    "chinese": "水太烫了，调冷一点。",
+    "pinyin": "Shuǐ tài tàng le, tiáo lěng yīdiǎn.",
+    "english": "The water is too hot — turn it cooler.",
+    "tags": [
+      "problem",
+      "temperature"
+    ]
+  },
+  {
+    "id": "water-too-cold",
+    "chinese": "水太冷了，还没热。",
+    "pinyin": "Shuǐ tài lěng le, hái méi rè.",
+    "english": "The water is too cold — it hasn't warmed up yet.",
+    "tags": [
+      "problem",
+      "temperature"
+    ]
+  },
+  {
+    "id": "no-hot-water",
+    "chinese": "怎么没有热水？",
+    "pinyin": "Zěnme méiyǒu rèshuǐ?",
+    "english": "Why is there no hot water?",
+    "tags": [
+      "problem",
+      "urgent"
+    ]
+  },
+  {
+    "id": "out-of-toilet-paper",
+    "chinese": "卫生纸用完了，记得买。",
+    "pinyin": "Wèishēngzhǐ yòng wán le, jìdé mǎi.",
+    "english": "The toilet paper is finished — remember to buy more.",
+    "tags": [
+      "problem",
+      "shopping"
+    ]
+  },
+  {
+    "id": "toilet-blocked",
+    "chinese": "马桶堵了。",
+    "pinyin": "Mǎtǒng dǔ le.",
+    "english": "The toilet is blocked.",
+    "tags": [
+      "problem",
+      "urgent"
+    ]
+  },
+  {
+    "id": "toilet-wont-flush",
+    "chinese": "马桶冲不下去了。",
+    "pinyin": "Mǎtǒng chōng bù xià qù le.",
+    "english": "The toilet won't flush.",
+    "tags": [
+      "problem",
+      "repair"
+    ]
+  },
+  {
+    "id": "tap-dripping",
+    "chinese": "水龙头在漏水，要修。",
+    "pinyin": "Shuǐlóngtóu zài lòu shuǐ, yào xiū.",
+    "english": "The tap is dripping — it needs fixing.",
+    "tags": [
+      "problem",
+      "repair"
+    ]
+  },
+  {
+    "id": "drain-blocked",
+    "chinese": "下水道堵了，水排不出去。",
+    "pinyin": "Xiàshuǐdào dǔ le, shuǐ pái bù chū qù.",
+    "english": "The drain is blocked — the water won't drain.",
+    "tags": [
+      "problem",
+      "repair"
+    ]
+  },
+  {
+    "id": "mirror-steamed-up",
+    "chinese": "镜子起雾了，看不清楚。",
+    "pinyin": "Jìngzi qǐ wù le, kàn bù qīngchǔ.",
+    "english": "The mirror has steamed up — can't see clearly.",
+    "tags": [
+      "statement",
+      "observation"
+    ]
+  },
+  {
+    "id": "where-is-my-towel",
+    "chinese": "我的毛巾在哪里？",
+    "pinyin": "Wǒ de máojīn zài nǎlǐ?",
+    "english": "Where is my towel?",
+    "tags": [
+      "question",
+      "finding-things"
+    ]
+  },
+  {
+    "id": "shampoo-finished",
+    "chinese": "洗发水快用完了，要买。",
+    "pinyin": "Xǐfàshuǐ kuài yòng wán le, yào mǎi.",
+    "english": "The shampoo is almost finished — need to buy more.",
+    "tags": [
+      "statement",
+      "shopping"
+    ]
+  },
+  {
+    "id": "need-to-shave",
+    "chinese": "我该刮胡子了。",
+    "pinyin": "Wǒ gāi guā húzi le.",
+    "english": "I need to shave.",
+    "tags": [
+      "routine",
+      "grooming"
+    ]
+  },
+  {
+    "id": "brush-teeth-reminder",
+    "chinese": "刷牙了吗？",
+    "pinyin": "Shuā yá le ma?",
+    "english": "Have you brushed your teeth?",
+    "tags": [
+      "routine",
+      "reminder"
+    ]
+  },
+  {
+    "id": "taking-a-bath",
+    "chinese": "我想泡个澡放松一下。",
+    "pinyin": "Wǒ xiǎng pào gè zǎo fàngsōng yīxià.",
+    "english": "I want to have a bath to relax.",
+    "tags": [
+      "statement",
+      "relaxation"
+    ]
+  },
+  {
+    "id": "shower-pressure-low",
+    "chinese": "淋浴的水压好小。",
+    "pinyin": "Línyù de shuǐ yā hǎo xiǎo.",
+    "english": "The shower pressure is really low.",
+    "tags": [
+      "problem",
+      "shower"
+    ]
+  },
+  {
+    "id": "apply-moisturiser",
+    "chinese": "洗完脸记得涂乳液。",
+    "pinyin": "Xǐ wán liǎn jìdé tú rǔyè.",
+    "english": "Remember to put on moisturiser after washing your face.",
+    "tags": [
+      "routine",
+      "skincare"
+    ]
+  },
+  {
+    "id": "where-is-toilet",
+    "chinese": "请问洗手间在哪里？",
+    "pinyin": "Qǐngwèn xǐshǒujiān zài nǎlǐ?",
+    "english": "Excuse me, where is the toilet?",
+    "tags": [
+      "question",
+      "essential",
+      "public"
+    ]
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "left",
+    "chinese": "左",
+    "pinyin": "zuǒ",
+    "english": "left",
+    "type": "noun",
+    "hsk": 2,
+    "image": "left-arrow.webp",
+    "example": {
+      "chinese": "向左走。",
+      "pinyin": "Xiàng zuǒ zǒu.",
+      "english": "Walk to the left."
+    }
+  },
+  {
+    "id": "right",
+    "chinese": "右",
+    "pinyin": "yòu",
+    "english": "right",
+    "type": "noun",
+    "hsk": 2,
+    "image": "right-arrow.webp",
+    "example": {
+      "chinese": "在路口向右转。",
+      "pinyin": "Zài lùkǒu xiàng yòu zhuǎn.",
+      "english": "Turn right at the intersection."
+    }
+  },
+  {
+    "id": "far",
+    "chinese": "远",
+    "pinyin": "yuǎn",
+    "english": "far",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "far-distance.webp",
+    "example": {
+      "chinese": "离这里远吗？",
+      "pinyin": "Lí zhèlǐ yuǎn ma?",
+      "english": "Is it far from here?"
+    }
+  },
+  {
+    "id": "near",
+    "chinese": "近",
+    "pinyin": "jìn",
+    "english": "near / close",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "near-distance.webp",
+    "example": {
+      "chinese": "很近，走路五分钟。",
+      "pinyin": "Hěn jìn, zǒulù wǔ fēnzhōng.",
+      "english": "Very close — five minutes on foot."
+    }
+  },
+  {
+    "id": "road",
+    "chinese": "路",
+    "pinyin": "lù",
+    "english": "road / street",
+    "type": "noun",
+    "hsk": 2,
+    "image": "road.webp",
+    "example": {
+      "chinese": "沿着这条路走。",
+      "pinyin": "Yánzhe zhè tiáo lù zǒu.",
+      "english": "Follow this road."
+    }
+  },
+  {
+    "id": "walk",
+    "chinese": "走路",
+    "pinyin": "zǒulù",
+    "english": "to walk",
+    "type": "verb",
+    "hsk": 2,
+    "image": "walking.webp",
+    "example": {
+      "chinese": "走路要多久？",
+      "pinyin": "Zǒulù yào duōjiǔ?",
+      "english": "How long does it take to walk?"
+    }
+  },
+  {
+    "id": "map",
+    "chinese": "地图",
+    "pinyin": "dìtú",
+    "english": "map",
+    "type": "noun",
+    "hsk": 3,
+    "image": "map.webp",
+    "example": {
+      "chinese": "你可以在地图上给我指一下吗？",
+      "pinyin": "Nǐ kěyǐ zài dìtú shàng gěi wǒ zhǐ yīxià ma?",
+      "english": "Could you point it out on the map for me?"
+    }
+  },
+  {
+    "id": "bridge",
+    "chinese": "桥",
+    "pinyin": "qiáo",
+    "english": "bridge",
+    "type": "noun",
+    "hsk": 3,
+    "image": "bridge.webp",
+    "example": {
+      "chinese": "过了桥就到了。",
+      "pinyin": "Guò le qiáo jiù dào le.",
+      "english": "Once you cross the bridge you'll be there."
+    }
+  },
+  {
+    "id": "cross-road",
+    "chinese": "过马路",
+    "pinyin": "guò mǎlù",
+    "english": "to cross the road",
+    "type": "verb",
+    "hsk": 3,
+    "image": "crossing-road.webp",
+    "example": {
+      "chinese": "在这里过马路，然后右转。",
+      "pinyin": "Zài zhèlǐ guò mǎlù, ránhòu yòu zhuǎn.",
+      "english": "Cross the road here, then turn right."
+    }
+  },
+  {
+    "id": "north",
+    "chinese": "北",
+    "pinyin": "běi",
+    "english": "north",
+    "type": "noun",
+    "hsk": 3,
+    "image": "compass-north.webp",
+    "example": {
+      "chinese": "往北走五百米。",
+      "pinyin": "Wǎng běi zǒu wǔbǎi mǐ.",
+      "english": "Walk 500 metres north."
+    }
+  },
+  {
+    "id": "south",
+    "chinese": "南",
+    "pinyin": "nán",
+    "english": "south",
+    "type": "noun",
+    "hsk": 3,
+    "image": "compass-south.webp",
+    "example": {
+      "chinese": "火车站在城市南边。",
+      "pinyin": "Huǒchē zhàn zài chéngshì nán biān.",
+      "english": "The train station is on the south side of the city."
+    }
+  },
+  {
+    "id": "east",
+    "chinese": "东",
+    "pinyin": "dōng",
+    "english": "east",
+    "type": "noun",
+    "hsk": 3,
+    "image": "compass-east.webp",
+    "example": {
+      "chinese": "向东走两百米。",
+      "pinyin": "Xiàng dōng zǒu liǎngbǎi mǐ.",
+      "english": "Walk 200 metres east."
+    }
+  },
+  {
+    "id": "west",
+    "chinese": "西",
+    "pinyin": "xī",
+    "english": "west",
+    "type": "noun",
+    "hsk": 3,
+    "image": "compass-west.webp",
+    "example": {
+      "chinese": "超市在西边。",
+      "pinyin": "Chāoshì zài xī biān.",
+      "english": "The supermarket is to the west."
+    }
+  },
+  {
+    "id": "traffic-light",
+    "chinese": "红绿灯",
+    "pinyin": "hónglǜdēng",
+    "english": "traffic light",
+    "type": "noun",
+    "hsk": 4,
+    "image": "traffic-light.webp",
+    "example": {
+      "chinese": "在第二个红绿灯左转。",
+      "pinyin": "Zài dì èr gè hónglǜdēng zuǒ zhuǎn.",
+      "english": "Turn left at the second traffic light."
+    }
+  },
+  {
+    "id": "intersection",
+    "chinese": "路口",
+    "pinyin": "lùkǒu",
+    "english": "intersection / junction",
+    "type": "noun",
+    "hsk": 4,
+    "image": "intersection.webp",
+    "example": {
+      "chinese": "到路口往右转。",
+      "pinyin": "Dào lùkǒu wǎng yòu zhuǎn.",
+      "english": "Turn right when you reach the intersection."
+    }
+  },
+  {
+    "id": "street",
+    "chinese": "街道",
+    "pinyin": "jiēdào",
+    "english": "street",
+    "type": "noun",
+    "hsk": 4,
+    "image": "street.webp",
+    "example": {
+      "chinese": "你走错街道了。",
+      "pinyin": "Nǐ zǒu cuò jiēdào le.",
+      "english": "You've turned down the wrong street."
+    }
+  },
+  {
+    "id": "building",
+    "chinese": "楼",
+    "pinyin": "lóu",
+    "english": "building / floor",
+    "type": "noun",
+    "hsk": 3,
+    "image": "building.webp",
+    "example": {
+      "chinese": "就是那栋红色的楼。",
+      "pinyin": "Jiù shì nà dòng hóngsè de lóu.",
+      "english": "It's that red building over there."
+    }
+  },
+  {
+    "id": "lost",
+    "chinese": "迷路",
+    "pinyin": "mílù",
+    "english": "lost / to get lost",
+    "type": "verb",
+    "hsk": 4,
+    "image": "lost.webp",
+    "example": {
+      "chinese": "我迷路了，能帮我吗？",
+      "pinyin": "Wǒ mílù le, néng bāng wǒ ma?",
+      "english": "I'm lost — can you help me?"
+    }
+  },
+  {
+    "id": "opposite",
+    "chinese": "对面",
+    "pinyin": "duìmiàn",
+    "english": "opposite / across from",
+    "type": "noun",
+    "hsk": 4,
+    "image": "opposite-side.webp",
+    "example": {
+      "chinese": "银行就在超市对面。",
+      "pinyin": "Yínháng jiù zài chāoshì duìmiàn.",
+      "english": "The bank is right across from the supermarket."
+    }
+  },
+  {
+    "id": "next-to",
+    "chinese": "旁边",
+    "pinyin": "pángbiān",
+    "english": "next to / beside",
+    "type": "noun",
+    "hsk": 3,
+    "image": "next-to.webp",
+    "example": {
+      "chinese": "药店就在医院旁边。",
+      "pinyin": "Yàodiàn jiù zài yīyuàn pángbiān.",
+      "english": "The pharmacy is right next to the hospital."
+    }
+  },
+  {
+    "id": "landmark",
+    "chinese": "地标",
+    "pinyin": "dìbiāo",
+    "english": "landmark",
+    "type": "noun",
+    "hsk": 6,
+    "image": "landmark.webp",
+    "example": {
+      "chinese": "以那栋高楼为地标。",
+      "pinyin": "Yǐ nà dòng gāo lóu wéi dìbiāo.",
+      "english": "Use that tall building as a landmark."
+    }
+  },
+  {
+    "id": "metres",
+    "chinese": "米",
+    "pinyin": "mǐ",
+    "english": "metres",
+    "type": "noun",
+    "hsk": 3,
+    "image": "distance-metres.webp",
+    "example": {
+      "chinese": "再走两百米就到了。",
+      "pinyin": "Zài zǒu liǎngbǎi mǐ jiù dào le.",
+      "english": "Walk another 200 metres and you'll be there."
+    }
+  },
+  {
+    "id": "around-the-corner",
+    "chinese": "拐角",
+    "pinyin": "guǎijiǎo",
+    "english": "corner / around the corner",
+    "type": "noun",
+    "hsk": 5,
+    "image": "corner.webp",
+    "example": {
+      "chinese": "转过拐角就是了。",
+      "pinyin": "Zhuǎnguò guǎijiǎo jiù shì le.",
+      "english": "It's just around the corner."
+    }
+  },
+  {
+    "id": "google-maps",
+    "chinese": "导航",
+    "pinyin": "dǎoháng",
+    "english": "navigation / GPS",
+    "type": "noun",
+    "hsk": 5,
+    "image": "navigation-app.webp",
+    "example": {
+      "chinese": "我用手机导航找到了。",
+      "pinyin": "Wǒ yòng shǒujī dǎoháng zhǎodào le.",
+      "english": "I found it using my phone's GPS."
+    }
+  }
+]

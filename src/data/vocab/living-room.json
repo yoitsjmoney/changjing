@@ -1,0 +1,310 @@
+[
+  {
+    "id": "sit",
+    "chinese": "坐",
+    "pinyin": "zuò",
+    "english": "to sit",
+    "type": "verb",
+    "hsk": 1,
+    "image": "sitting.webp",
+    "example": {
+      "chinese": "请坐，不要客气。",
+      "pinyin": "Qǐng zuò, búyào kèqi.",
+      "english": "Please sit down — make yourself at home."
+    }
+  },
+  {
+    "id": "tv",
+    "chinese": "电视",
+    "pinyin": "diànshì",
+    "english": "TV / television",
+    "type": "noun",
+    "hsk": 2,
+    "image": "television.webp",
+    "example": {
+      "chinese": "晚上我喜欢看电视。",
+      "pinyin": "Wǎnshang wǒ xǐhuān kàn diànshì.",
+      "english": "I like watching TV in the evenings."
+    }
+  },
+  {
+    "id": "watch-tv",
+    "chinese": "看电视",
+    "pinyin": "kàn diànshì",
+    "english": "to watch TV",
+    "type": "verb",
+    "hsk": 2,
+    "image": "watching-tv.webp",
+    "example": {
+      "chinese": "你在看什么电视节目？",
+      "pinyin": "Nǐ zài kàn shénme diànshì jiémù?",
+      "english": "What TV programme are you watching?"
+    }
+  },
+  {
+    "id": "sofa",
+    "chinese": "沙发",
+    "pinyin": "shāfā",
+    "english": "sofa / couch",
+    "type": "noun",
+    "hsk": 3,
+    "image": "sofa.webp",
+    "example": {
+      "chinese": "我躺在沙发上休息。",
+      "pinyin": "Wǒ tǎng zài shāfā shàng xiūxi.",
+      "english": "I'm lying on the sofa resting."
+    }
+  },
+  {
+    "id": "relax",
+    "chinese": "放松",
+    "pinyin": "fàngsōng",
+    "english": "to relax",
+    "type": "verb",
+    "hsk": 4,
+    "image": "relaxing.webp",
+    "example": {
+      "chinese": "下班后想放松一下。",
+      "pinyin": "Xià bān hòu xiǎng fàngsōng yīxià.",
+      "english": "I want to relax after work."
+    }
+  },
+  {
+    "id": "clean-up",
+    "chinese": "打扫",
+    "pinyin": "dǎsǎo",
+    "english": "to clean / to tidy",
+    "type": "verb",
+    "hsk": 4,
+    "image": "cleaning.webp",
+    "example": {
+      "chinese": "周末把客厅打扫一下。",
+      "pinyin": "Zhōumò bǎ kètīng dǎsǎo yīxià.",
+      "english": "Let's give the living room a clean at the weekend."
+    }
+  },
+  {
+    "id": "remote-control",
+    "chinese": "遥控器",
+    "pinyin": "yáokòngqì",
+    "english": "remote control",
+    "type": "noun",
+    "hsk": 4,
+    "image": "remote-control.webp",
+    "example": {
+      "chinese": "遥控器在哪里，找不到。",
+      "pinyin": "Yáokòngqì zài nǎlǐ, zhǎo bú dào.",
+      "english": "Where's the remote control — I can't find it."
+    }
+  },
+  {
+    "id": "change-channel",
+    "chinese": "换台",
+    "pinyin": "huàn tái",
+    "english": "to change channel",
+    "type": "verb",
+    "hsk": 4,
+    "image": "changing-channel.webp",
+    "example": {
+      "chinese": "这个不好看，换台吧。",
+      "pinyin": "Zhège bù hǎo kàn, huàn tái ba.",
+      "english": "This isn't good — let's change the channel."
+    }
+  },
+  {
+    "id": "bookshelf",
+    "chinese": "书架",
+    "pinyin": "shūjià",
+    "english": "bookshelf",
+    "type": "noun",
+    "hsk": 4,
+    "image": "bookshelf.webp",
+    "example": {
+      "chinese": "书放在书架上就好。",
+      "pinyin": "Shū fàng zài shūjià shàng jiù hǎo.",
+      "english": "Just put the book on the bookshelf."
+    }
+  },
+  {
+    "id": "noisy",
+    "chinese": "吵",
+    "pinyin": "chǎo",
+    "english": "noisy / loud",
+    "type": "adjective",
+    "hsk": 4,
+    "image": "noisy.webp",
+    "example": {
+      "chinese": "电视声音太吵了，调小一点。",
+      "pinyin": "Diànshì shēngyīn tài chǎo le, tiáo xiǎo yīdiǎn.",
+      "english": "The TV is too loud — turn it down a bit."
+    }
+  },
+  {
+    "id": "carpet",
+    "chinese": "地毯",
+    "pinyin": "dìtǎn",
+    "english": "carpet / rug",
+    "type": "noun",
+    "hsk": 5,
+    "image": "carpet.webp",
+    "example": {
+      "chinese": "地毯上有污渍，要清洗。",
+      "pinyin": "Dìtǎn shàng yǒu wūzì, yào qīngxǐ.",
+      "english": "There's a stain on the carpet — it needs cleaning."
+    }
+  },
+  {
+    "id": "speaker",
+    "chinese": "音响",
+    "pinyin": "yīnxiǎng",
+    "english": "speaker / sound system",
+    "type": "noun",
+    "hsk": 5,
+    "image": "speaker.webp",
+    "example": {
+      "chinese": "把音响连上蓝牙。",
+      "pinyin": "Bǎ yīnxiǎng lián shàng lányá.",
+      "english": "Connect the speaker via Bluetooth."
+    }
+  },
+  {
+    "id": "coffee-table",
+    "chinese": "茶几",
+    "pinyin": "chájī",
+    "english": "coffee table",
+    "type": "noun",
+    "hsk": 5,
+    "image": "coffee-table.webp",
+    "example": {
+      "chinese": "把杯子放在茶几上。",
+      "pinyin": "Bǎ bēizi fàng zài chájī shàng.",
+      "english": "Put the cup on the coffee table."
+    }
+  },
+  {
+    "id": "vacuum",
+    "chinese": "吸尘器",
+    "pinyin": "xīchénqì",
+    "english": "vacuum cleaner",
+    "type": "noun",
+    "hsk": 5,
+    "image": "vacuum-cleaner.webp",
+    "example": {
+      "chinese": "用吸尘器把地板吸一下。",
+      "pinyin": "Yòng xīchénqì bǎ dìbǎn xī yīxià.",
+      "english": "Give the floor a vacuum with the vacuum cleaner."
+    }
+  },
+  {
+    "id": "air-purifier",
+    "chinese": "空气净化器",
+    "pinyin": "kōngqì jìnghuà qì",
+    "english": "air purifier",
+    "type": "noun",
+    "hsk": 6,
+    "image": "air-purifier.webp",
+    "example": {
+      "chinese": "开一下空气净化器。",
+      "pinyin": "Kāi yīxià kōngqì jìnghuà qì.",
+      "english": "Turn on the air purifier."
+    }
+  },
+  {
+    "id": "cushion",
+    "chinese": "靠垫",
+    "pinyin": "kàodiàn",
+    "english": "cushion",
+    "type": "noun",
+    "hsk": 5,
+    "image": "cushion.webp",
+    "example": {
+      "chinese": "沙发上多放几个靠垫更舒服。",
+      "pinyin": "Shāfā shàng duō fàng jǐ gè kàodiàn gèng shūfu.",
+      "english": "More cushions on the sofa makes it more comfortable."
+    }
+  },
+  {
+    "id": "volume-up",
+    "chinese": "调大声音",
+    "pinyin": "tiáo dà shēngyīn",
+    "english": "to turn up the volume",
+    "type": "verb",
+    "hsk": 4,
+    "image": "volume-up.webp",
+    "example": {
+      "chinese": "声音太小了，调大一点。",
+      "pinyin": "Shēngyīn tài xiǎo le, tiáo dà yīdiǎn.",
+      "english": "The sound is too low — turn it up a bit."
+    }
+  },
+  {
+    "id": "volume-down",
+    "chinese": "调小声音",
+    "pinyin": "tiáo xiǎo shēngyīn",
+    "english": "to turn down the volume",
+    "type": "verb",
+    "hsk": 4,
+    "image": "volume-down.webp",
+    "example": {
+      "chinese": "太吵了，调小一点。",
+      "pinyin": "Tài chǎo le, tiáo xiǎo yīdiǎn.",
+      "english": "Too noisy — turn it down a bit."
+    }
+  },
+  {
+    "id": "wifi",
+    "chinese": "无线网络",
+    "pinyin": "wúxiàn wǎngluò",
+    "english": "Wi-Fi",
+    "type": "noun",
+    "hsk": 5,
+    "image": "wifi.webp",
+    "example": {
+      "chinese": "无线网络密码是多少？",
+      "pinyin": "Wúxiàn wǎngluò mìmǎ shì duōshao?",
+      "english": "What's the Wi-Fi password?"
+    }
+  },
+  {
+    "id": "plant",
+    "chinese": "植物",
+    "pinyin": "zhíwù",
+    "english": "plant",
+    "type": "noun",
+    "hsk": 4,
+    "image": "indoor-plant.webp",
+    "example": {
+      "chinese": "这盆植物要浇水了。",
+      "pinyin": "Zhè pén zhíwù yào jiāo shuǐ le.",
+      "english": "This plant needs watering."
+    }
+  },
+  {
+    "id": "tidy-up",
+    "chinese": "整理",
+    "pinyin": "zhěnglǐ",
+    "english": "to tidy up / to organise",
+    "type": "verb",
+    "hsk": 4,
+    "image": "tidying-up.webp",
+    "example": {
+      "chinese": "客人来之前把客厅整理一下。",
+      "pinyin": "Kèrén lái zhīqián bǎ kètīng zhěnglǐ yīxià.",
+      "english": "Tidy up the living room before the guests arrive."
+    }
+  },
+  {
+    "id": "game-console",
+    "chinese": "游戏机",
+    "pinyin": "yóuxìjī",
+    "english": "game console",
+    "type": "noun",
+    "hsk": 5,
+    "image": "game-console.webp",
+    "example": {
+      "chinese": "游戏机的手柄没电了。",
+      "pinyin": "Yóuxìjī de shǒubǐng méi diàn le.",
+      "english": "The game controller has run out of battery."
+    }
+  }
+]

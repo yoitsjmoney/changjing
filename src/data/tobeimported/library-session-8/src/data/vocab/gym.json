@@ -1,0 +1,352 @@
+[
+  {
+    "id": "gym",
+    "chinese": "健身房",
+    "pinyin": "jiànshēnfáng",
+    "english": "gym",
+    "type": "noun",
+    "hsk": 4,
+    "image": "gym.webp",
+    "example": {
+      "chinese": "我下班后去健身房。",
+      "pinyin": "Wǒ xiàbān hòu qù jiànshēnfáng.",
+      "english": "I go to the gym after work."
+    }
+  },
+  {
+    "id": "exercise",
+    "chinese": "运动",
+    "pinyin": "yùndòng",
+    "english": "exercise; sport",
+    "type": "verb",
+    "hsk": 2,
+    "image": "exercise.webp",
+    "example": {
+      "chinese": "你每天运动吗？",
+      "pinyin": "Nǐ měitiān yùndòng ma?",
+      "english": "Do you exercise every day?"
+    }
+  },
+  {
+    "id": "run",
+    "chinese": "跑步",
+    "pinyin": "pǎobù",
+    "english": "to run; jogging",
+    "type": "verb",
+    "hsk": 2,
+    "image": "run.webp",
+    "example": {
+      "chinese": "我喜欢早上跑步。",
+      "pinyin": "Wǒ xǐhuan zǎoshang pǎobù.",
+      "english": "I like running in the morning."
+    }
+  },
+  {
+    "id": "treadmill",
+    "chinese": "跑步机",
+    "pinyin": "pǎobùjī",
+    "english": "treadmill",
+    "type": "noun",
+    "hsk": 4,
+    "image": "treadmill.webp",
+    "example": {
+      "chinese": "跑步机坏了。",
+      "pinyin": "Pǎobùjī huài le.",
+      "english": "The treadmill is broken."
+    }
+  },
+  {
+    "id": "dumbbell",
+    "chinese": "哑铃",
+    "pinyin": "yǎlíng",
+    "english": "dumbbell",
+    "type": "noun",
+    "hsk": 5,
+    "image": "dumbbell.webp",
+    "example": {
+      "chinese": "这对哑铃太重了。",
+      "pinyin": "Zhè duì yǎlíng tài zhòng le.",
+      "english": "This pair of dumbbells is too heavy."
+    }
+  },
+  {
+    "id": "barbell",
+    "chinese": "杠铃",
+    "pinyin": "gànglíng",
+    "english": "barbell",
+    "type": "noun",
+    "hsk": 6,
+    "image": "barbell.webp",
+    "example": {
+      "chinese": "他在练杠铃。",
+      "pinyin": "Tā zài liàn gànglíng.",
+      "english": "He is training with a barbell."
+    }
+  },
+  {
+    "id": "weight",
+    "chinese": "重量",
+    "pinyin": "zhòngliàng",
+    "english": "weight",
+    "type": "noun",
+    "hsk": 4,
+    "image": "weight.webp",
+    "example": {
+      "chinese": "这个重量适合我。",
+      "pinyin": "Zhège zhòngliàng shìhé wǒ.",
+      "english": "This weight suits me."
+    }
+  },
+  {
+    "id": "muscle",
+    "chinese": "肌肉",
+    "pinyin": "jīròu",
+    "english": "muscle",
+    "type": "noun",
+    "hsk": 4,
+    "image": "muscle.webp",
+    "example": {
+      "chinese": "我的腿部肌肉很酸。",
+      "pinyin": "Wǒ de tuǐbù jīròu hěn suān.",
+      "english": "My leg muscles are sore."
+    }
+  },
+  {
+    "id": "strength",
+    "chinese": "力量",
+    "pinyin": "lìliang",
+    "english": "strength",
+    "type": "noun",
+    "hsk": 4,
+    "image": "strength.webp",
+    "example": {
+      "chinese": "力量训练很重要。",
+      "pinyin": "Lìliang xùnliàn hěn zhòngyào.",
+      "english": "Strength training is important."
+    }
+  },
+  {
+    "id": "stretch",
+    "chinese": "拉伸",
+    "pinyin": "lāshēn",
+    "english": "to stretch",
+    "type": "verb",
+    "hsk": 5,
+    "image": "stretch.webp",
+    "example": {
+      "chinese": "运动前要拉伸。",
+      "pinyin": "Yùndòng qián yào lāshēn.",
+      "english": "You should stretch before exercising."
+    }
+  },
+  {
+    "id": "warm-up",
+    "chinese": "热身",
+    "pinyin": "rèshēn",
+    "english": "warm up",
+    "type": "verb",
+    "hsk": 4,
+    "image": "warm-up.webp",
+    "example": {
+      "chinese": "先热身十分钟。",
+      "pinyin": "Xiān rèshēn shí fēnzhōng.",
+      "english": "Warm up for ten minutes first."
+    }
+  },
+  {
+    "id": "sweat",
+    "chinese": "出汗",
+    "pinyin": "chūhàn",
+    "english": "to sweat",
+    "type": "verb",
+    "hsk": 4,
+    "image": "sweat.webp",
+    "example": {
+      "chinese": "我出了很多汗。",
+      "pinyin": "Wǒ chū le hěn duō hàn.",
+      "english": "I sweated a lot."
+    }
+  },
+  {
+    "id": "coach",
+    "chinese": "教练",
+    "pinyin": "jiàoliàn",
+    "english": "coach; trainer",
+    "type": "noun",
+    "hsk": 4,
+    "image": "coach.webp",
+    "example": {
+      "chinese": "教练帮我调整动作。",
+      "pinyin": "Jiàoliàn bāng wǒ tiáozhěng dòngzuò.",
+      "english": "The trainer helped me adjust my movement."
+    }
+  },
+  {
+    "id": "membership-card",
+    "chinese": "会员卡",
+    "pinyin": "huìyuánkǎ",
+    "english": "membership card",
+    "type": "noun",
+    "hsk": 5,
+    "image": "membership-card.webp",
+    "example": {
+      "chinese": "我忘带会员卡了。",
+      "pinyin": "Wǒ wàng dài huìyuánkǎ le.",
+      "english": "I forgot to bring my membership card."
+    }
+  },
+  {
+    "id": "locker",
+    "chinese": "储物柜",
+    "pinyin": "chǔwùguì",
+    "english": "locker",
+    "type": "noun",
+    "hsk": 5,
+    "image": "locker.webp",
+    "example": {
+      "chinese": "储物柜在哪里？",
+      "pinyin": "Chǔwùguì zài nǎlǐ?",
+      "english": "Where are the lockers?"
+    }
+  },
+  {
+    "id": "shower-room",
+    "chinese": "淋浴间",
+    "pinyin": "línyùjiān",
+    "english": "shower room",
+    "type": "noun",
+    "hsk": 5,
+    "image": "shower-room.webp",
+    "example": {
+      "chinese": "淋浴间在二楼。",
+      "pinyin": "Línyùjiān zài èr lóu.",
+      "english": "The shower room is on the second floor."
+    }
+  },
+  {
+    "id": "mat",
+    "chinese": "垫子",
+    "pinyin": "diànzi",
+    "english": "mat",
+    "type": "noun",
+    "hsk": 4,
+    "image": "mat.webp",
+    "example": {
+      "chinese": "请给我一张垫子。",
+      "pinyin": "Qǐng gěi wǒ yì zhāng diànzi.",
+      "english": "Please give me a mat."
+    }
+  },
+  {
+    "id": "yoga",
+    "chinese": "瑜伽",
+    "pinyin": "yújiā",
+    "english": "yoga",
+    "type": "noun",
+    "hsk": 4,
+    "image": "yoga.webp",
+    "example": {
+      "chinese": "她每周练瑜伽。",
+      "pinyin": "Tā měi zhōu liàn yújiā.",
+      "english": "She practices yoga every week."
+    }
+  },
+  {
+    "id": "swimming",
+    "chinese": "游泳",
+    "pinyin": "yóuyǒng",
+    "english": "swimming",
+    "type": "verb",
+    "hsk": 2,
+    "image": "swimming.webp",
+    "example": {
+      "chinese": "游泳对身体很好。",
+      "pinyin": "Yóuyǒng duì shēntǐ hěn hǎo.",
+      "english": "Swimming is good for the body."
+    }
+  },
+  {
+    "id": "class",
+    "chinese": "课程",
+    "pinyin": "kèchéng",
+    "english": "class; course",
+    "type": "noun",
+    "hsk": 4,
+    "image": "class.webp",
+    "example": {
+      "chinese": "今天有动感单车课程。",
+      "pinyin": "Jīntiān yǒu dònggǎn dānchē kèchéng.",
+      "english": "There is a spinning class today."
+    }
+  },
+  {
+    "id": "appointment",
+    "chinese": "预约",
+    "pinyin": "yùyuē",
+    "english": "appointment; to book",
+    "type": "verb",
+    "hsk": 4,
+    "image": "appointment.webp",
+    "example": {
+      "chinese": "我想预约私教课。",
+      "pinyin": "Wǒ xiǎng yùyuē sījiào kè.",
+      "english": "I want to book a personal training session."
+    }
+  },
+  {
+    "id": "injury",
+    "chinese": "受伤",
+    "pinyin": "shòushāng",
+    "english": "to get injured",
+    "type": "verb",
+    "hsk": 4,
+    "image": "injury.webp",
+    "example": {
+      "chinese": "不要勉强，可能会受伤。",
+      "pinyin": "Bú yào miǎnqiǎng, kěnéng huì shòushāng.",
+      "english": "Do not force it; you might get injured."
+    }
+  },
+  {
+    "id": "relax",
+    "chinese": "放松",
+    "pinyin": "fàngsōng",
+    "english": "to relax",
+    "type": "verb",
+    "hsk": 3,
+    "image": "relax.webp",
+    "example": {
+      "chinese": "运动后要放松。",
+      "pinyin": "Yùndòng hòu yào fàngsōng.",
+      "english": "Relax after exercising."
+    }
+  },
+  {
+    "id": "fitness",
+    "chinese": "健身",
+    "pinyin": "jiànshēn",
+    "english": "fitness; to work out",
+    "type": "verb",
+    "hsk": 4,
+    "image": "fitness.webp",
+    "example": {
+      "chinese": "健身让我更有精神。",
+      "pinyin": "Jiànshēn ràng wǒ gèng yǒu jīngshén.",
+      "english": "Working out gives me more energy."
+    }
+  },
+  {
+    "id": "protein",
+    "chinese": "蛋白质",
+    "pinyin": "dànbáizhì",
+    "english": "protein",
+    "type": "noun",
+    "hsk": 5,
+    "image": "protein.webp",
+    "example": {
+      "chinese": "鸡蛋有很多蛋白质。",
+      "pinyin": "Jīdàn yǒu hěn duō dànbáizhì.",
+      "english": "Eggs have a lot of protein."
+    }
+  }
+]

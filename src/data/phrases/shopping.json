@@ -1,0 +1,202 @@
+[
+  {
+    "id": "how-much",
+    "chinese": "这个多少钱？",
+    "pinyin": "Zhège duōshǎo qián?",
+    "english": "How much is this?",
+    "tags": [
+      "shopping",
+      "price"
+    ]
+  },
+  {
+    "id": "cheaper",
+    "chinese": "可以便宜一点吗？",
+    "pinyin": "Kěyǐ piányi yìdiǎn ma?",
+    "english": "Can it be a little cheaper?",
+    "tags": [
+      "shopping",
+      "bargain"
+    ]
+  },
+  {
+    "id": "try-on",
+    "chinese": "我可以试穿吗？",
+    "pinyin": "Wǒ kěyǐ shìchuān ma?",
+    "english": "Can I try it on?",
+    "tags": [
+      "shopping",
+      "clothes"
+    ]
+  },
+  {
+    "id": "bigger-size",
+    "chinese": "有大一点的尺码吗？",
+    "pinyin": "Yǒu dà yìdiǎn de chǐmǎ ma?",
+    "english": "Do you have a larger size?",
+    "tags": [
+      "shopping",
+      "size"
+    ]
+  },
+  {
+    "id": "smaller-size",
+    "chinese": "有小一点的尺码吗？",
+    "pinyin": "Yǒu xiǎo yìdiǎn de chǐmǎ ma?",
+    "english": "Do you have a smaller size?",
+    "tags": [
+      "shopping",
+      "size"
+    ]
+  },
+  {
+    "id": "other-color",
+    "chinese": "有别的颜色吗？",
+    "pinyin": "Yǒu bié de yánsè ma?",
+    "english": "Do you have another colour?",
+    "tags": [
+      "shopping",
+      "color"
+    ]
+  },
+  {
+    "id": "too-expensive",
+    "chinese": "太贵了。",
+    "pinyin": "Tài guì le.",
+    "english": "It is too expensive.",
+    "tags": [
+      "shopping",
+      "price"
+    ]
+  },
+  {
+    "id": "quality-good",
+    "chinese": "质量很好。",
+    "pinyin": "Zhìliàng hěn hǎo.",
+    "english": "The quality is very good.",
+    "tags": [
+      "shopping",
+      "quality"
+    ]
+  },
+  {
+    "id": "pay-wechat",
+    "chinese": "可以微信支付吗？",
+    "pinyin": "Kěyǐ Wēixìn zhīfù ma?",
+    "english": "Can I pay with WeChat Pay?",
+    "tags": [
+      "shopping",
+      "payment"
+    ]
+  },
+  {
+    "id": "pay-alipay",
+    "chinese": "可以用支付宝吗？",
+    "pinyin": "Kěyǐ yòng Zhīfùbǎo ma?",
+    "english": "Can I use Alipay?",
+    "tags": [
+      "shopping",
+      "payment"
+    ]
+  },
+  {
+    "id": "need-receipt",
+    "chinese": "请给我发票。",
+    "pinyin": "Qǐng gěi wǒ fāpiào.",
+    "english": "Please give me a receipt/invoice.",
+    "tags": [
+      "shopping",
+      "payment"
+    ]
+  },
+  {
+    "id": "where-cashier",
+    "chinese": "收银台在哪里？",
+    "pinyin": "Shōuyíntái zài nǎlǐ?",
+    "english": "Where is the checkout?",
+    "tags": [
+      "shopping",
+      "location"
+    ]
+  },
+  {
+    "id": "sold-out",
+    "chinese": "这个卖完了吗？",
+    "pinyin": "Zhège mài wán le ma?",
+    "english": "Is this sold out?",
+    "tags": [
+      "shopping",
+      "stock"
+    ]
+  },
+  {
+    "id": "just-looking",
+    "chinese": "我只是看看。",
+    "pinyin": "Wǒ zhǐ shì kànkan.",
+    "english": "I am just looking.",
+    "tags": [
+      "shopping",
+      "polite"
+    ]
+  },
+  {
+    "id": "return-this",
+    "chinese": "我想退货。",
+    "pinyin": "Wǒ xiǎng tuìhuò.",
+    "english": "I want to return this.",
+    "tags": [
+      "shopping",
+      "returns"
+    ]
+  },
+  {
+    "id": "exchange-this",
+    "chinese": "我想换货。",
+    "pinyin": "Wǒ xiǎng huànhuò.",
+    "english": "I want to exchange this.",
+    "tags": [
+      "shopping",
+      "returns"
+    ]
+  },
+  {
+    "id": "fits-well",
+    "chinese": "这个很合适。",
+    "pinyin": "Zhège hěn héshì.",
+    "english": "This fits well.",
+    "tags": [
+      "shopping",
+      "clothes"
+    ]
+  },
+  {
+    "id": "does-not-fit",
+    "chinese": "这个不合身。",
+    "pinyin": "Zhège bù héshēn.",
+    "english": "This does not fit.",
+    "tags": [
+      "shopping",
+      "clothes"
+    ]
+  },
+  {
+    "id": "any-discount",
+    "chinese": "今天有打折吗？",
+    "pinyin": "Jīntiān yǒu dǎzhé ma?",
+    "english": "Is there a discount today?",
+    "tags": [
+      "shopping",
+      "discount"
+    ]
+  },
+  {
+    "id": "ill-take-it",
+    "chinese": "我要这个。",
+    "pinyin": "Wǒ yào zhège.",
+    "english": "I will take this.",
+    "tags": [
+      "shopping",
+      "buy"
+    ]
+  }
+]

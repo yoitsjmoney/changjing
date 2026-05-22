@@ -1,0 +1,352 @@
+[
+  {
+    "id": "shop",
+    "chinese": "商店",
+    "pinyin": "shāngdiàn",
+    "english": "shop",
+    "type": "noun",
+    "hsk": 2,
+    "image": "shop.webp",
+    "example": {
+      "chinese": "这个商店很重要。",
+      "pinyin": "Zhège shāngdiàn hěn zhòngyào.",
+      "english": "This shop is important."
+    }
+  },
+  {
+    "id": "mall",
+    "chinese": "商场",
+    "pinyin": "shāngchǎng",
+    "english": "shopping mall",
+    "type": "noun",
+    "hsk": 4,
+    "image": "mall.webp",
+    "example": {
+      "chinese": "这个商场很重要。",
+      "pinyin": "Zhège shāngchǎng hěn zhòngyào.",
+      "english": "This shopping mall is important."
+    }
+  },
+  {
+    "id": "market",
+    "chinese": "市场",
+    "pinyin": "shìchǎng",
+    "english": "market",
+    "type": "noun",
+    "hsk": 3,
+    "image": "market.webp",
+    "example": {
+      "chinese": "这个市场很重要。",
+      "pinyin": "Zhège shìchǎng hěn zhòngyào.",
+      "english": "This market is important."
+    }
+  },
+  {
+    "id": "clothes",
+    "chinese": "衣服",
+    "pinyin": "yīfu",
+    "english": "clothes",
+    "type": "noun",
+    "hsk": 1,
+    "image": "clothes.webp",
+    "example": {
+      "chinese": "这个衣服很重要。",
+      "pinyin": "Zhège yīfu hěn zhòngyào.",
+      "english": "This clothes is important."
+    }
+  },
+  {
+    "id": "shoes",
+    "chinese": "鞋",
+    "pinyin": "xié",
+    "english": "shoes",
+    "type": "noun",
+    "hsk": 2,
+    "image": "shoes.webp",
+    "example": {
+      "chinese": "这个鞋很重要。",
+      "pinyin": "Zhège xié hěn zhòngyào.",
+      "english": "This shoes is important."
+    }
+  },
+  {
+    "id": "size",
+    "chinese": "尺码",
+    "pinyin": "chǐmǎ",
+    "english": "size",
+    "type": "noun",
+    "hsk": 5,
+    "image": "size.webp",
+    "example": {
+      "chinese": "这个尺码很重要。",
+      "pinyin": "Zhège chǐmǎ hěn zhòngyào.",
+      "english": "This size is important."
+    }
+  },
+  {
+    "id": "color",
+    "chinese": "颜色",
+    "pinyin": "yánsè",
+    "english": "colour",
+    "type": "noun",
+    "hsk": 2,
+    "image": "color.webp",
+    "example": {
+      "chinese": "这个颜色很重要。",
+      "pinyin": "Zhège yánsè hěn zhòngyào.",
+      "english": "This colour is important."
+    }
+  },
+  {
+    "id": "price",
+    "chinese": "价格",
+    "pinyin": "jiàgé",
+    "english": "price",
+    "type": "noun",
+    "hsk": 3,
+    "image": "price.webp",
+    "example": {
+      "chinese": "这个价格很重要。",
+      "pinyin": "Zhège jiàgé hěn zhòngyào.",
+      "english": "This price is important."
+    }
+  },
+  {
+    "id": "discount",
+    "chinese": "打折",
+    "pinyin": "dǎzhé",
+    "english": "discount",
+    "type": "verb",
+    "hsk": 4,
+    "image": "discount.webp",
+    "example": {
+      "chinese": "这个打折很重要。",
+      "pinyin": "Zhège dǎzhé hěn zhòngyào.",
+      "english": "This discount is important."
+    }
+  },
+  {
+    "id": "cashier",
+    "chinese": "收银员",
+    "pinyin": "shōuyínyuán",
+    "english": "cashier",
+    "type": "noun",
+    "hsk": 5,
+    "image": "cashier.webp",
+    "example": {
+      "chinese": "这个收银员很重要。",
+      "pinyin": "Zhège shōuyínyuán hěn zhòngyào.",
+      "english": "This cashier is important."
+    }
+  },
+  {
+    "id": "fitting-room",
+    "chinese": "试衣间",
+    "pinyin": "shìyījiān",
+    "english": "fitting room",
+    "type": "noun",
+    "hsk": 5,
+    "image": "fitting-room.webp",
+    "example": {
+      "chinese": "这个试衣间很重要。",
+      "pinyin": "Zhège shìyījiān hěn zhòngyào.",
+      "english": "This fitting room is important."
+    }
+  },
+  {
+    "id": "try-on",
+    "chinese": "试穿",
+    "pinyin": "shìchuān",
+    "english": "to try on clothes",
+    "type": "verb",
+    "hsk": 5,
+    "image": "try-on.webp",
+    "example": {
+      "chinese": "这个试穿很重要。",
+      "pinyin": "Zhège shìchuān hěn zhòngyào.",
+      "english": "This to try on clothes is important."
+    }
+  },
+  {
+    "id": "pay",
+    "chinese": "付款",
+    "pinyin": "fùkuǎn",
+    "english": "to pay",
+    "type": "verb",
+    "hsk": 5,
+    "image": "pay.webp",
+    "example": {
+      "chinese": "这个付款很重要。",
+      "pinyin": "Zhège fùkuǎn hěn zhòngyào.",
+      "english": "This to pay is important."
+    }
+  },
+  {
+    "id": "cash",
+    "chinese": "现金",
+    "pinyin": "xiànjīn",
+    "english": "cash",
+    "type": "noun",
+    "hsk": 3,
+    "image": "cash.webp",
+    "example": {
+      "chinese": "这个现金很重要。",
+      "pinyin": "Zhège xiànjīn hěn zhòngyào.",
+      "english": "This cash is important."
+    }
+  },
+  {
+    "id": "card",
+    "chinese": "银行卡",
+    "pinyin": "yínhángkǎ",
+    "english": "bank card",
+    "type": "noun",
+    "hsk": 4,
+    "image": "card.webp",
+    "example": {
+      "chinese": "这个银行卡很重要。",
+      "pinyin": "Zhège yínhángkǎ hěn zhòngyào.",
+      "english": "This bank card is important."
+    }
+  },
+  {
+    "id": "alipay",
+    "chinese": "支付宝",
+    "pinyin": "Zhīfùbǎo",
+    "english": "Alipay",
+    "type": "noun",
+    "hsk": 4,
+    "image": "alipay.webp",
+    "example": {
+      "chinese": "这个支付宝很重要。",
+      "pinyin": "Zhège Zhīfùbǎo hěn zhòngyào.",
+      "english": "This Alipay is important."
+    }
+  },
+  {
+    "id": "wechat-pay",
+    "chinese": "微信支付",
+    "pinyin": "Wēixìn zhīfù",
+    "english": "WeChat Pay",
+    "type": "noun",
+    "hsk": 4,
+    "image": "wechat-pay.webp",
+    "example": {
+      "chinese": "这个微信支付很重要。",
+      "pinyin": "Zhège Wēixìn zhīfù hěn zhòngyào.",
+      "english": "This WeChat Pay is important."
+    }
+  },
+  {
+    "id": "receipt",
+    "chinese": "发票",
+    "pinyin": "fāpiào",
+    "english": "invoice; receipt",
+    "type": "noun",
+    "hsk": 5,
+    "image": "receipt.webp",
+    "example": {
+      "chinese": "这个发票很重要。",
+      "pinyin": "Zhège fāpiào hěn zhòngyào.",
+      "english": "This invoice; receipt is important."
+    }
+  },
+  {
+    "id": "return-goods",
+    "chinese": "退货",
+    "pinyin": "tuìhuò",
+    "english": "return goods",
+    "type": "verb",
+    "hsk": 5,
+    "image": "return-goods.webp",
+    "example": {
+      "chinese": "这个退货很重要。",
+      "pinyin": "Zhège tuìhuò hěn zhòngyào.",
+      "english": "This return goods is important."
+    }
+  },
+  {
+    "id": "exchange-goods",
+    "chinese": "换货",
+    "pinyin": "huànhuò",
+    "english": "exchange goods",
+    "type": "verb",
+    "hsk": 5,
+    "image": "exchange-goods.webp",
+    "example": {
+      "chinese": "这个换货很重要。",
+      "pinyin": "Zhège huànhuò hěn zhòngyào.",
+      "english": "This exchange goods is important."
+    }
+  },
+  {
+    "id": "quality",
+    "chinese": "质量",
+    "pinyin": "zhìliàng",
+    "english": "quality",
+    "type": "noun",
+    "hsk": 4,
+    "image": "quality.webp",
+    "example": {
+      "chinese": "这个质量很重要。",
+      "pinyin": "Zhège zhìliàng hěn zhòngyào.",
+      "english": "This quality is important."
+    }
+  },
+  {
+    "id": "brand",
+    "chinese": "品牌",
+    "pinyin": "pǐnpái",
+    "english": "brand",
+    "type": "noun",
+    "hsk": 5,
+    "image": "brand.webp",
+    "example": {
+      "chinese": "这个品牌很重要。",
+      "pinyin": "Zhège pǐnpái hěn zhòngyào.",
+      "english": "This brand is important."
+    }
+  },
+  {
+    "id": "expensive",
+    "chinese": "贵",
+    "pinyin": "guì",
+    "english": "expensive",
+    "type": "adjective",
+    "hsk": 1,
+    "image": "expensive.webp",
+    "example": {
+      "chinese": "这个贵很重要。",
+      "pinyin": "Zhège guì hěn zhòngyào.",
+      "english": "This expensive is important."
+    }
+  },
+  {
+    "id": "cheap",
+    "chinese": "便宜",
+    "pinyin": "piányi",
+    "english": "cheap",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "cheap.webp",
+    "example": {
+      "chinese": "这个便宜很重要。",
+      "pinyin": "Zhège piányi hěn zhòngyào.",
+      "english": "This cheap is important."
+    }
+  },
+  {
+    "id": "sold-out",
+    "chinese": "卖完了",
+    "pinyin": "mài wán le",
+    "english": "sold out",
+    "type": "phrase",
+    "hsk": 4,
+    "image": "sold-out.webp",
+    "example": {
+      "chinese": "这个卖完了很重要。",
+      "pinyin": "Zhège mài wán le hěn zhòngyào.",
+      "english": "This sold out is important."
+    }
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "may-come-in",
+    "chinese": "我可以进来吗？",
+    "pinyin": "Wǒ kěyǐ jìnlái ma?",
+    "english": "May I come in?",
+    "tags": [
+      "classroom",
+      "polite"
+    ]
+  },
+  {
+    "id": "dont-understand",
+    "chinese": "我不明白。",
+    "pinyin": "Wǒ bù míngbai.",
+    "english": "I do not understand.",
+    "tags": [
+      "classroom",
+      "learning"
+    ]
+  },
+  {
+    "id": "repeat-please",
+    "chinese": "请再说一遍。",
+    "pinyin": "Qǐng zài shuō yí biàn.",
+    "english": "Please say it again.",
+    "tags": [
+      "classroom",
+      "request"
+    ]
+  },
+  {
+    "id": "speak-slower",
+    "chinese": "请说慢一点。",
+    "pinyin": "Qǐng shuō màn yìdiǎn.",
+    "english": "Please speak more slowly.",
+    "tags": [
+      "classroom",
+      "request"
+    ]
+  },
+  {
+    "id": "how-say-chinese",
+    "chinese": "这个用中文怎么说？",
+    "pinyin": "Zhège yòng Zhōngwén zěnme shuō?",
+    "english": "How do you say this in Chinese?",
+    "tags": [
+      "classroom",
+      "question"
+    ]
+  },
+  {
+    "id": "what-mean",
+    "chinese": "这是什么意思？",
+    "pinyin": "Zhè shì shénme yìsi?",
+    "english": "What does this mean?",
+    "tags": [
+      "classroom",
+      "question"
+    ]
+  },
+  {
+    "id": "write-board",
+    "chinese": "请写在黑板上。",
+    "pinyin": "Qǐng xiě zài hēibǎn shàng.",
+    "english": "Please write it on the board.",
+    "tags": [
+      "classroom",
+      "request"
+    ]
+  },
+  {
+    "id": "raise-question",
+    "chinese": "我有一个问题。",
+    "pinyin": "Wǒ yǒu yí ge wèntí.",
+    "english": "I have a question.",
+    "tags": [
+      "classroom",
+      "question"
+    ]
+  },
+  {
+    "id": "homework-what",
+    "chinese": "今天的作业是什么？",
+    "pinyin": "Jīntiān de zuòyè shì shénme?",
+    "english": "What is today’s homework?",
+    "tags": [
+      "classroom",
+      "homework"
+    ]
+  },
+  {
+    "id": "exam-when",
+    "chinese": "什么时候考试？",
+    "pinyin": "Shénme shíhou kǎoshì?",
+    "english": "When is the exam?",
+    "tags": [
+      "classroom",
+      "exam"
+    ]
+  },
+  {
+    "id": "can-use-dictionary",
+    "chinese": "可以用词典吗？",
+    "pinyin": "Kěyǐ yòng cídiǎn ma?",
+    "english": "Can I use a dictionary?",
+    "tags": [
+      "classroom",
+      "study"
+    ]
+  },
+  {
+    "id": "group-work",
+    "chinese": "我们要小组讨论。",
+    "pinyin": "Wǒmen yào xiǎozǔ tǎolùn.",
+    "english": "We need to have a group discussion.",
+    "tags": [
+      "classroom",
+      "activity"
+    ]
+  },
+  {
+    "id": "read-aloud",
+    "chinese": "请朗读这句话。",
+    "pinyin": "Qǐng lǎngdú zhè jù huà.",
+    "english": "Please read this sentence aloud.",
+    "tags": [
+      "classroom",
+      "activity"
+    ]
+  },
+  {
+    "id": "correct-pronunciation",
+    "chinese": "请帮我纠正发音。",
+    "pinyin": "Qǐng bāng wǒ jiūzhèng fāyīn.",
+    "english": "Please help correct my pronunciation.",
+    "tags": [
+      "classroom",
+      "pronunciation"
+    ]
+  },
+  {
+    "id": "borrow-pen",
+    "chinese": "我可以借一支笔吗？",
+    "pinyin": "Wǒ kěyǐ jiè yì zhī bǐ ma?",
+    "english": "Can I borrow a pen?",
+    "tags": [
+      "classroom",
+      "request"
+    ]
+  },
+  {
+    "id": "late-apology",
+    "chinese": "对不起，我迟到了。",
+    "pinyin": "Duìbuqǐ, wǒ chídào le.",
+    "english": "Sorry, I am late.",
+    "tags": [
+      "classroom",
+      "polite"
+    ]
+  },
+  {
+    "id": "answer-question",
+    "chinese": "我来回答这个问题。",
+    "pinyin": "Wǒ lái huídá zhège wèntí.",
+    "english": "I will answer this question.",
+    "tags": [
+      "classroom",
+      "participation"
+    ]
+  },
+  {
+    "id": "page-number",
+    "chinese": "请翻到第十页。",
+    "pinyin": "Qǐng fān dào dì shí yè.",
+    "english": "Please turn to page ten.",
+    "tags": [
+      "classroom",
+      "instruction"
+    ]
+  },
+  {
+    "id": "class-over",
+    "chinese": "下课了。",
+    "pinyin": "Xiàkè le.",
+    "english": "Class is over.",
+    "tags": [
+      "classroom",
+      "time"
+    ]
+  },
+  {
+    "id": "class-start",
+    "chinese": "上课了。",
+    "pinyin": "Shàngkè le.",
+    "english": "Class has started.",
+    "tags": [
+      "classroom",
+      "time"
+    ]
+  }
+]

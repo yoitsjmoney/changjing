@@ -1,0 +1,352 @@
+[
+  {
+    "id": "street-food",
+    "chinese": "小吃",
+    "pinyin": "xiǎochī",
+    "english": "street food / snack",
+    "type": "noun",
+    "hsk": 3,
+    "image": "street-food.webp",
+    "example": {
+      "chinese": "我在学习“小吃”这个词。",
+      "pinyin": "Wǒ zài xuéxí “小吃” zhège cí.",
+      "english": "I am learning the word “street food / snack”."
+    }
+  },
+  {
+    "id": "food-stall",
+    "chinese": "摊位",
+    "pinyin": "tānwèi",
+    "english": "stall",
+    "type": "noun",
+    "hsk": 5,
+    "image": "food-stall.webp",
+    "example": {
+      "chinese": "我在学习“摊位”这个词。",
+      "pinyin": "Wǒ zài xuéxí “摊位” zhège cí.",
+      "english": "I am learning the word “stall”."
+    }
+  },
+  {
+    "id": "vendor",
+    "chinese": "摊主",
+    "pinyin": "tānzhǔ",
+    "english": "stall owner",
+    "type": "noun",
+    "hsk": 5,
+    "image": "vendor.webp",
+    "example": {
+      "chinese": "我在学习“摊主”这个词。",
+      "pinyin": "Wǒ zài xuéxí “摊主” zhège cí.",
+      "english": "I am learning the word “stall owner”."
+    }
+  },
+  {
+    "id": "night-market",
+    "chinese": "夜市",
+    "pinyin": "yèshì",
+    "english": "night market",
+    "type": "noun",
+    "hsk": 4,
+    "image": "night-market.webp",
+    "example": {
+      "chinese": "我在学习“夜市”这个词。",
+      "pinyin": "Wǒ zài xuéxí “夜市” zhège cí.",
+      "english": "I am learning the word “night market”."
+    }
+  },
+  {
+    "id": "skewer",
+    "chinese": "串儿",
+    "pinyin": "chuànr",
+    "english": "skewer",
+    "type": "noun",
+    "hsk": 5,
+    "image": "skewer.webp",
+    "example": {
+      "chinese": "我在学习“串儿”这个词。",
+      "pinyin": "Wǒ zài xuéxí “串儿” zhège cí.",
+      "english": "I am learning the word “skewer”."
+    }
+  },
+  {
+    "id": "baozi",
+    "chinese": "包子",
+    "pinyin": "bāozi",
+    "english": "steamed bun",
+    "type": "noun",
+    "hsk": 3,
+    "image": "baozi.webp",
+    "example": {
+      "chinese": "我在学习“包子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “包子” zhège cí.",
+      "english": "I am learning the word “steamed bun”."
+    }
+  },
+  {
+    "id": "jianbing",
+    "chinese": "煎饼",
+    "pinyin": "jiānbing",
+    "english": "Chinese crepe",
+    "type": "noun",
+    "hsk": 5,
+    "image": "jianbing.webp",
+    "example": {
+      "chinese": "我在学习“煎饼”这个词。",
+      "pinyin": "Wǒ zài xuéxí “煎饼” zhège cí.",
+      "english": "I am learning the word “Chinese crepe”."
+    }
+  },
+  {
+    "id": "dumpling",
+    "chinese": "饺子",
+    "pinyin": "jiǎozi",
+    "english": "dumpling",
+    "type": "noun",
+    "hsk": 2,
+    "image": "dumpling.webp",
+    "example": {
+      "chinese": "我在学习“饺子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “饺子” zhège cí.",
+      "english": "I am learning the word “dumpling”."
+    }
+  },
+  {
+    "id": "noodles",
+    "chinese": "面条",
+    "pinyin": "miàntiáo",
+    "english": "noodles",
+    "type": "noun",
+    "hsk": 2,
+    "image": "noodles.webp",
+    "example": {
+      "chinese": "我在学习“面条”这个词。",
+      "pinyin": "Wǒ zài xuéxí “面条” zhège cí.",
+      "english": "I am learning the word “noodles”."
+    }
+  },
+  {
+    "id": "fried-rice",
+    "chinese": "炒饭",
+    "pinyin": "chǎofàn",
+    "english": "fried rice",
+    "type": "noun",
+    "hsk": 4,
+    "image": "fried-rice.webp",
+    "example": {
+      "chinese": "我在学习“炒饭”这个词。",
+      "pinyin": "Wǒ zài xuéxí “炒饭” zhège cí.",
+      "english": "I am learning the word “fried rice”."
+    }
+  },
+  {
+    "id": "hotpot",
+    "chinese": "火锅",
+    "pinyin": "huǒguō",
+    "english": "hot pot",
+    "type": "noun",
+    "hsk": 4,
+    "image": "hotpot.webp",
+    "example": {
+      "chinese": "我在学习“火锅”这个词。",
+      "pinyin": "Wǒ zài xuéxí “火锅” zhège cí.",
+      "english": "I am learning the word “hot pot”."
+    }
+  },
+  {
+    "id": "stinky-tofu",
+    "chinese": "臭豆腐",
+    "pinyin": "chòu dòufu",
+    "english": "stinky tofu",
+    "type": "noun",
+    "hsk": 5,
+    "image": "stinky-tofu.webp",
+    "example": {
+      "chinese": "我在学习“臭豆腐”这个词。",
+      "pinyin": "Wǒ zài xuéxí “臭豆腐” zhège cí.",
+      "english": "I am learning the word “stinky tofu”."
+    }
+  },
+  {
+    "id": "malatang",
+    "chinese": "麻辣烫",
+    "pinyin": "málàtàng",
+    "english": "spicy hot pot soup",
+    "type": "noun",
+    "hsk": 6,
+    "image": "malatang.webp",
+    "example": {
+      "chinese": "我在学习“麻辣烫”这个词。",
+      "pinyin": "Wǒ zài xuéxí “麻辣烫” zhège cí.",
+      "english": "I am learning the word “spicy hot pot soup”."
+    }
+  },
+  {
+    "id": "soy-sauce",
+    "chinese": "酱油",
+    "pinyin": "jiàngyóu",
+    "english": "soy sauce",
+    "type": "noun",
+    "hsk": 4,
+    "image": "soy-sauce.webp",
+    "example": {
+      "chinese": "我在学习“酱油”这个词。",
+      "pinyin": "Wǒ zài xuéxí “酱油” zhège cí.",
+      "english": "I am learning the word “soy sauce”."
+    }
+  },
+  {
+    "id": "chili",
+    "chinese": "辣椒",
+    "pinyin": "làjiāo",
+    "english": "chili",
+    "type": "noun",
+    "hsk": 4,
+    "image": "chili.webp",
+    "example": {
+      "chinese": "我在学习“辣椒”这个词。",
+      "pinyin": "Wǒ zài xuéxí “辣椒” zhège cí.",
+      "english": "I am learning the word “chili”."
+    }
+  },
+  {
+    "id": "garlic",
+    "chinese": "蒜",
+    "pinyin": "suàn",
+    "english": "garlic",
+    "type": "noun",
+    "hsk": 4,
+    "image": "garlic.webp",
+    "example": {
+      "chinese": "我在学习“蒜”这个词。",
+      "pinyin": "Wǒ zài xuéxí “蒜” zhège cí.",
+      "english": "I am learning the word “garlic”."
+    }
+  },
+  {
+    "id": "napkin",
+    "chinese": "纸巾",
+    "pinyin": "zhǐjīn",
+    "english": "napkin/tissue",
+    "type": "noun",
+    "hsk": 3,
+    "image": "napkin.webp",
+    "example": {
+      "chinese": "我在学习“纸巾”这个词。",
+      "pinyin": "Wǒ zài xuéxí “纸巾” zhège cí.",
+      "english": "I am learning the word “napkin/tissue”."
+    }
+  },
+  {
+    "id": "chopsticks",
+    "chinese": "筷子",
+    "pinyin": "kuàizi",
+    "english": "chopsticks",
+    "type": "noun",
+    "hsk": 3,
+    "image": "chopsticks.webp",
+    "example": {
+      "chinese": "我在学习“筷子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “筷子” zhège cí.",
+      "english": "I am learning the word “chopsticks”."
+    }
+  },
+  {
+    "id": "bowl",
+    "chinese": "碗",
+    "pinyin": "wǎn",
+    "english": "bowl",
+    "type": "noun",
+    "hsk": 2,
+    "image": "bowl.webp",
+    "example": {
+      "chinese": "我在学习“碗”这个词。",
+      "pinyin": "Wǒ zài xuéxí “碗” zhège cí.",
+      "english": "I am learning the word “bowl”."
+    }
+  },
+  {
+    "id": "bag",
+    "chinese": "袋子",
+    "pinyin": "dàizi",
+    "english": "bag",
+    "type": "noun",
+    "hsk": 3,
+    "image": "bag.webp",
+    "example": {
+      "chinese": "我在学习“袋子”这个词。",
+      "pinyin": "Wǒ zài xuéxí “袋子” zhège cí.",
+      "english": "I am learning the word “bag”."
+    }
+  },
+  {
+    "id": "to-grill",
+    "chinese": "烤",
+    "pinyin": "kǎo",
+    "english": "to grill / roast",
+    "type": "verb",
+    "hsk": 3,
+    "image": "to-grill.webp",
+    "example": {
+      "chinese": "我在学习“烤”这个词。",
+      "pinyin": "Wǒ zài xuéxí “烤” zhège cí.",
+      "english": "I am learning the word “to grill / roast”."
+    }
+  },
+  {
+    "id": "to-fry",
+    "chinese": "炸",
+    "pinyin": "zhá",
+    "english": "to deep-fry",
+    "type": "verb",
+    "hsk": 4,
+    "image": "to-fry.webp",
+    "example": {
+      "chinese": "我在学习“炸”这个词。",
+      "pinyin": "Wǒ zài xuéxí “炸” zhège cí.",
+      "english": "I am learning the word “to deep-fry”."
+    }
+  },
+  {
+    "id": "spicy",
+    "chinese": "辣",
+    "pinyin": "là",
+    "english": "spicy",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "spicy.webp",
+    "example": {
+      "chinese": "我在学习“辣”这个词。",
+      "pinyin": "Wǒ zài xuéxí “辣” zhège cí.",
+      "english": "I am learning the word “spicy”."
+    }
+  },
+  {
+    "id": "fragrant",
+    "chinese": "香",
+    "pinyin": "xiāng",
+    "english": "fragrant / tasty-smelling",
+    "type": "adjective",
+    "hsk": 3,
+    "image": "fragrant.webp",
+    "example": {
+      "chinese": "我在学习“香”这个词。",
+      "pinyin": "Wǒ zài xuéxí “香” zhège cí.",
+      "english": "I am learning the word “fragrant / tasty-smelling”."
+    }
+  },
+  {
+    "id": "cheap",
+    "chinese": "便宜",
+    "pinyin": "piányi",
+    "english": "cheap",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "cheap.webp",
+    "example": {
+      "chinese": "我在学习“便宜”这个词。",
+      "pinyin": "Wǒ zài xuéxí “便宜” zhège cí.",
+      "english": "I am learning the word “cheap”."
+    }
+  }
+]

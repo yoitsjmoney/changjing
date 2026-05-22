@@ -1,0 +1,632 @@
+[
+  {
+    "id": "broccoli",
+    "chinese": "西兰花",
+    "pinyin": "xīlánhuā",
+    "english": "broccoli",
+    "type": "noun",
+    "hsk": 6,
+    "image": "broccoli.webp",
+    "example": {
+      "chinese": "我想买一些西兰花。",
+      "pinyin": "Wǒ xiǎng mǎi yīxiē xīlánhuā.",
+      "english": "I want to buy some broccoli."
+    }
+  },
+  {
+    "id": "knife",
+    "chinese": "刀",
+    "pinyin": "dāo",
+    "english": "knife",
+    "type": "noun",
+    "hsk": 3,
+    "image": "knife.webp",
+    "example": {
+      "chinese": "这把刀很锋利。",
+      "pinyin": "Zhè bǎ dāo hěn fēnglì.",
+      "english": "This knife is very sharp."
+    }
+  },
+  {
+    "id": "cutting-board",
+    "chinese": "砧板",
+    "pinyin": "zhēnbǎn",
+    "english": "cutting board",
+    "type": "noun",
+    "hsk": 6,
+    "image": "cutting-board.webp",
+    "example": {
+      "chinese": "请把洋葱放在砧板上切。",
+      "pinyin": "Qǐng bǎ yángcōng fàng zài zhēnbǎn shàng qiē.",
+      "english": "Please put the onion on the cutting board and chop it."
+    }
+  },
+  {
+    "id": "pot",
+    "chinese": "锅",
+    "pinyin": "guō",
+    "english": "pot / wok",
+    "type": "noun",
+    "hsk": 3,
+    "image": "pot.webp",
+    "example": {
+      "chinese": "汤在锅里。",
+      "pinyin": "Tāng zài guō li.",
+      "english": "The soup is in the pot."
+    }
+  },
+  {
+    "id": "salt",
+    "chinese": "盐",
+    "pinyin": "yán",
+    "english": "salt",
+    "type": "noun",
+    "hsk": 2,
+    "image": "salt.webp",
+    "example": {
+      "chinese": "汤里少放一点盐。",
+      "pinyin": "Tāng li shǎo fàng yīdiǎnr yán.",
+      "english": "Use a little less salt in the soup."
+    }
+  },
+  {
+    "id": "refrigerator",
+    "chinese": "冰箱",
+    "pinyin": "bīngxiāng",
+    "english": "refrigerator",
+    "type": "noun",
+    "hsk": 4,
+    "image": "refrigerator.webp",
+    "example": {
+      "chinese": "牛奶在冰箱里。",
+      "pinyin": "Niúnǎi zài bīngxiāng li.",
+      "english": "The milk is in the refrigerator."
+    }
+  },
+  {
+    "id": "rice",
+    "chinese": "米饭",
+    "pinyin": "mǐfàn",
+    "english": "rice",
+    "type": "noun",
+    "hsk": 1,
+    "image": "rice.webp",
+    "example": {
+      "chinese": "你想吃米饭还是面条？",
+      "pinyin": "Nǐ xiǎng chī mǐfàn háishi miàntiáo?",
+      "english": "Do you want to eat rice or noodles?"
+    }
+  },
+  {
+    "id": "noodles",
+    "chinese": "面条",
+    "pinyin": "miàntiáo",
+    "english": "noodles",
+    "type": "noun",
+    "hsk": 2,
+    "image": "noodles.webp",
+    "example": {
+      "chinese": "面条煮好了。",
+      "pinyin": "Miàntiáo zhǔ hǎo le.",
+      "english": "The noodles are done."
+    }
+  },
+  {
+    "id": "egg",
+    "chinese": "鸡蛋",
+    "pinyin": "jīdàn",
+    "english": "egg",
+    "type": "noun",
+    "hsk": 2,
+    "image": "egg.webp",
+    "example": {
+      "chinese": "我每天早上吃一个鸡蛋。",
+      "pinyin": "Wǒ měitiān zǎoshang chī yī gè jīdàn.",
+      "english": "I eat one egg every morning."
+    }
+  },
+  {
+    "id": "fish",
+    "chinese": "鱼",
+    "pinyin": "yú",
+    "english": "fish",
+    "type": "noun",
+    "hsk": 2,
+    "image": "fish.webp",
+    "example": {
+      "chinese": "这条鱼很新鲜。",
+      "pinyin": "Zhè tiáo yú hěn xīnxiān.",
+      "english": "This fish is very fresh."
+    }
+  },
+  {
+    "id": "bowl",
+    "chinese": "碗",
+    "pinyin": "wǎn",
+    "english": "bowl",
+    "type": "noun",
+    "hsk": 2,
+    "image": "bowl.webp",
+    "example": {
+      "chinese": "给我一个碗。",
+      "pinyin": "Gěi wǒ yī gè wǎn.",
+      "english": "Give me a bowl."
+    }
+  },
+  {
+    "id": "chopsticks",
+    "chinese": "筷子",
+    "pinyin": "kuàizi",
+    "english": "chopsticks",
+    "type": "noun",
+    "hsk": 2,
+    "image": "chopsticks.webp",
+    "example": {
+      "chinese": "你会用筷子吗？",
+      "pinyin": "Nǐ huì yòng kuàizi ma?",
+      "english": "Can you use chopsticks?"
+    }
+  },
+  {
+    "id": "wash",
+    "chinese": "洗",
+    "pinyin": "xǐ",
+    "english": "to wash",
+    "type": "verb",
+    "hsk": 2,
+    "image": "wash-vegetables.webp",
+    "example": {
+      "chinese": "先把蔬菜洗干净。",
+      "pinyin": "Xiān bǎ shūcài xǐ gānjìng.",
+      "english": "First wash the vegetables clean."
+    }
+  },
+  {
+    "id": "chicken",
+    "chinese": "鸡肉",
+    "pinyin": "jīròu",
+    "english": "chicken",
+    "type": "noun",
+    "hsk": 3,
+    "image": "chicken.webp",
+    "example": {
+      "chinese": "这个鸡肉要炒多久？",
+      "pinyin": "Zhège jīròu yào chǎo duōjiǔ?",
+      "english": "How long should I stir-fry this chicken?"
+    }
+  },
+  {
+    "id": "pork",
+    "chinese": "猪肉",
+    "pinyin": "zhūròu",
+    "english": "pork",
+    "type": "noun",
+    "hsk": 3,
+    "image": "pork.webp",
+    "example": {
+      "chinese": "红烧猪肉很好吃。",
+      "pinyin": "Hóngshāo zhūròu hěn hǎo chī.",
+      "english": "Braised pork is delicious."
+    }
+  },
+  {
+    "id": "beef",
+    "chinese": "牛肉",
+    "pinyin": "niúròu",
+    "english": "beef",
+    "type": "noun",
+    "hsk": 3,
+    "image": "beef.webp",
+    "example": {
+      "chinese": "我想吃牛肉炒饭。",
+      "pinyin": "Wǒ xiǎng chī niúròu chǎofàn.",
+      "english": "I want to eat beef fried rice."
+    }
+  },
+  {
+    "id": "potato",
+    "chinese": "土豆",
+    "pinyin": "tǔdòu",
+    "english": "potato",
+    "type": "noun",
+    "hsk": 3,
+    "image": "potato.webp",
+    "example": {
+      "chinese": "把土豆切成小块。",
+      "pinyin": "Bǎ tǔdòu qiē chéng xiǎo kuài.",
+      "english": "Cut the potato into small pieces."
+    }
+  },
+  {
+    "id": "tomato",
+    "chinese": "西红柿",
+    "pinyin": "xīhóngshì",
+    "english": "tomato",
+    "type": "noun",
+    "hsk": 3,
+    "image": "tomato.webp",
+    "example": {
+      "chinese": "西红柿炒鸡蛋是我最喜欢的菜。",
+      "pinyin": "Xīhóngshì chǎo jīdàn shì wǒ zuì xǐhuān de cài.",
+      "english": "Tomato and egg stir-fry is my favourite dish."
+    }
+  },
+  {
+    "id": "oil",
+    "chinese": "油",
+    "pinyin": "yóu",
+    "english": "oil",
+    "type": "noun",
+    "hsk": 3,
+    "image": "oil.webp",
+    "example": {
+      "chinese": "锅里放一点油。",
+      "pinyin": "Guō lǐ fàng yīdiǎn yóu.",
+      "english": "Put a little oil in the wok."
+    }
+  },
+  {
+    "id": "sugar",
+    "chinese": "糖",
+    "pinyin": "táng",
+    "english": "sugar",
+    "type": "noun",
+    "hsk": 3,
+    "image": "sugar.webp",
+    "example": {
+      "chinese": "加一勺糖。",
+      "pinyin": "Jiā yī sháo táng.",
+      "english": "Add one spoonful of sugar."
+    }
+  },
+  {
+    "id": "plate",
+    "chinese": "盘子",
+    "pinyin": "pánzi",
+    "english": "plate",
+    "type": "noun",
+    "hsk": 3,
+    "image": "plate.webp",
+    "example": {
+      "chinese": "把菜盛到盘子里。",
+      "pinyin": "Bǎ cài chéng dào pánzi lǐ.",
+      "english": "Dish the food onto the plate."
+    }
+  },
+  {
+    "id": "add",
+    "chinese": "加",
+    "pinyin": "jiā",
+    "english": "to add",
+    "type": "verb",
+    "hsk": 3,
+    "image": "add-ingredient.webp",
+    "example": {
+      "chinese": "再加一点酱油。",
+      "pinyin": "Zài jiā yīdiǎn jiàngyóu.",
+      "english": "Add a little more soy sauce."
+    }
+  },
+  {
+    "id": "carrot",
+    "chinese": "胡萝卜",
+    "pinyin": "húluóbo",
+    "english": "carrot",
+    "type": "noun",
+    "hsk": 4,
+    "image": "carrot.webp",
+    "example": {
+      "chinese": "胡萝卜对眼睛很好。",
+      "pinyin": "Húluóbo duì yǎnjīng hěn hǎo.",
+      "english": "Carrots are good for your eyes."
+    }
+  },
+  {
+    "id": "cucumber",
+    "chinese": "黄瓜",
+    "pinyin": "huángguā",
+    "english": "cucumber",
+    "type": "noun",
+    "hsk": 4,
+    "image": "cucumber.webp",
+    "example": {
+      "chinese": "拍黄瓜是一道凉菜。",
+      "pinyin": "Pāi huángguā shì yī dào liángcài.",
+      "english": "Smashed cucumber is a cold dish."
+    }
+  },
+  {
+    "id": "cabbage",
+    "chinese": "白菜",
+    "pinyin": "báicài",
+    "english": "cabbage / bok choy",
+    "type": "noun",
+    "hsk": 4,
+    "image": "cabbage.webp",
+    "example": {
+      "chinese": "白菜很便宜，很好吃。",
+      "pinyin": "Báicài hěn piányí, hěn hǎo chī.",
+      "english": "Cabbage is cheap and delicious."
+    }
+  },
+  {
+    "id": "tofu",
+    "chinese": "豆腐",
+    "pinyin": "dòufu",
+    "english": "tofu",
+    "type": "noun",
+    "hsk": 4,
+    "image": "tofu.webp",
+    "example": {
+      "chinese": "麻婆豆腐很辣。",
+      "pinyin": "Mápó dòufu hěn là.",
+      "english": "Mapo tofu is very spicy."
+    }
+  },
+  {
+    "id": "soy-sauce",
+    "chinese": "酱油",
+    "pinyin": "jiàngyóu",
+    "english": "soy sauce",
+    "type": "noun",
+    "hsk": 4,
+    "image": "soy-sauce.webp",
+    "example": {
+      "chinese": "加两勺酱油。",
+      "pinyin": "Jiā liǎng sháo jiàngyóu.",
+      "english": "Add two spoonfuls of soy sauce."
+    }
+  },
+  {
+    "id": "stir-fry",
+    "chinese": "炒",
+    "pinyin": "chǎo",
+    "english": "to stir-fry",
+    "type": "verb",
+    "hsk": 4,
+    "image": "stir-fry.webp",
+    "example": {
+      "chinese": "用大火炒两分钟。",
+      "pinyin": "Yòng dàhuǒ chǎo liǎng fēnzhōng.",
+      "english": "Stir-fry on high heat for two minutes."
+    }
+  },
+  {
+    "id": "boil",
+    "chinese": "煮",
+    "pinyin": "zhǔ",
+    "english": "to boil / to cook in water",
+    "type": "verb",
+    "hsk": 4,
+    "image": "boil.webp",
+    "example": {
+      "chinese": "把鸡蛋煮十分钟。",
+      "pinyin": "Bǎ jīdàn zhǔ shí fēnzhōng.",
+      "english": "Boil the eggs for ten minutes."
+    }
+  },
+  {
+    "id": "chop",
+    "chinese": "切",
+    "pinyin": "qiē",
+    "english": "to chop / to cut",
+    "type": "verb",
+    "hsk": 4,
+    "image": "chop.webp",
+    "example": {
+      "chinese": "把洋葱切碎。",
+      "pinyin": "Bǎ yángcōng qiē suì.",
+      "english": "Chop the onion finely."
+    }
+  },
+  {
+    "id": "taste",
+    "chinese": "尝",
+    "pinyin": "cháng",
+    "english": "to taste / to try",
+    "type": "verb",
+    "hsk": 4,
+    "image": "taste.webp",
+    "example": {
+      "chinese": "你尝一下，味道怎么样？",
+      "pinyin": "Nǐ cháng yīxià, wèidào zěnmeyàng?",
+      "english": "Try a taste — how does it taste?"
+    }
+  },
+  {
+    "id": "garlic",
+    "chinese": "大蒜",
+    "pinyin": "dàsuàn",
+    "english": "garlic",
+    "type": "noun",
+    "hsk": 5,
+    "image": "garlic.webp",
+    "example": {
+      "chinese": "先把大蒜爆香。",
+      "pinyin": "Xiān bǎ dàsuàn bào xiāng.",
+      "english": "First fry the garlic until fragrant."
+    }
+  },
+  {
+    "id": "ginger",
+    "chinese": "姜",
+    "pinyin": "jiāng",
+    "english": "ginger",
+    "type": "noun",
+    "hsk": 5,
+    "image": "ginger.webp",
+    "example": {
+      "chinese": "加几片姜去腥。",
+      "pinyin": "Jiā jǐ piàn jiāng qù xīng.",
+      "english": "Add a few slices of ginger to remove the fishy smell."
+    }
+  },
+  {
+    "id": "spring-onion",
+    "chinese": "葱",
+    "pinyin": "cōng",
+    "english": "spring onion",
+    "type": "noun",
+    "hsk": 5,
+    "image": "spring-onion.webp",
+    "example": {
+      "chinese": "最后撒上葱花。",
+      "pinyin": "Zuìhòu sǎ shàng cōnghuā.",
+      "english": "Finally sprinkle on chopped spring onion."
+    }
+  },
+  {
+    "id": "onion",
+    "chinese": "洋葱",
+    "pinyin": "yángcōng",
+    "english": "onion",
+    "type": "noun",
+    "hsk": 5,
+    "image": "onion.webp",
+    "example": {
+      "chinese": "切洋葱会让人流泪。",
+      "pinyin": "Qiē yángcōng huì ràng rén liú lèi.",
+      "english": "Cutting onions makes people cry."
+    }
+  },
+  {
+    "id": "mushroom",
+    "chinese": "蘑菇",
+    "pinyin": "mógu",
+    "english": "mushroom",
+    "type": "noun",
+    "hsk": 5,
+    "image": "mushroom.webp",
+    "example": {
+      "chinese": "我喜欢在汤里放蘑菇。",
+      "pinyin": "Wǒ xǐhuān zài tāng lǐ fàng mógu.",
+      "english": "I like putting mushrooms in soup."
+    }
+  },
+  {
+    "id": "vinegar",
+    "chinese": "醋",
+    "pinyin": "cù",
+    "english": "vinegar",
+    "type": "noun",
+    "hsk": 5,
+    "image": "vinegar.webp",
+    "example": {
+      "chinese": "加一点醋，味道更好。",
+      "pinyin": "Jiā yīdiǎn cù, wèidào gèng hǎo.",
+      "english": "Add a little vinegar — it tastes even better."
+    }
+  },
+  {
+    "id": "stove",
+    "chinese": "炉子",
+    "pinyin": "lúzi",
+    "english": "stove",
+    "type": "noun",
+    "hsk": 5,
+    "image": "stove.webp",
+    "example": {
+      "chinese": "把炉子关掉。",
+      "pinyin": "Bǎ lúzi guān diào.",
+      "english": "Turn off the stove."
+    }
+  },
+  {
+    "id": "rice-cooker",
+    "chinese": "电饭锅",
+    "pinyin": "diànfànguō",
+    "english": "rice cooker",
+    "type": "noun",
+    "hsk": 5,
+    "image": "rice-cooker.webp",
+    "example": {
+      "chinese": "米已经放进电饭锅了。",
+      "pinyin": "Mǐ yǐjīng fàng jìn diànfànguō le.",
+      "english": "The rice is already in the rice cooker."
+    }
+  },
+  {
+    "id": "steam",
+    "chinese": "蒸",
+    "pinyin": "zhēng",
+    "english": "to steam",
+    "type": "verb",
+    "hsk": 5,
+    "image": "steam.webp",
+    "example": {
+      "chinese": "蒸鱼要蒸多久？",
+      "pinyin": "Zhēng yú yào zhēng duōjiǔ?",
+      "english": "How long does the fish need to steam?"
+    }
+  },
+  {
+    "id": "shrimp",
+    "chinese": "虾",
+    "pinyin": "xiā",
+    "english": "shrimp / prawn",
+    "type": "noun",
+    "hsk": 5,
+    "image": "shrimp.webp",
+    "example": {
+      "chinese": "这只虾很大。",
+      "pinyin": "Zhè zhī xiā hěn dà.",
+      "english": "This prawn is very large."
+    }
+  },
+  {
+    "id": "wok",
+    "chinese": "炒锅",
+    "pinyin": "chǎoguō",
+    "english": "wok",
+    "type": "noun",
+    "hsk": 6,
+    "image": "wok.webp",
+    "example": {
+      "chinese": "用炒锅做饭更香。",
+      "pinyin": "Yòng chǎoguō zuòfàn gèng xiāng.",
+      "english": "Cooking in a wok makes the food more fragrant."
+    }
+  },
+  {
+    "id": "chopping-board",
+    "chinese": "砧板",
+    "pinyin": "zhēnbǎn",
+    "english": "chopping board",
+    "type": "noun",
+    "hsk": 6,
+    "image": "chopping-board.webp",
+    "example": {
+      "chinese": "把肉放在砧板上切。",
+      "pinyin": "Bǎ ròu fàng zài zhēnbǎn shàng qiē.",
+      "english": "Put the meat on the chopping board and cut it."
+    }
+  },
+  {
+    "id": "spatula",
+    "chinese": "锅铲",
+    "pinyin": "guōchǎn",
+    "english": "spatula / wok turner",
+    "type": "noun",
+    "hsk": 6,
+    "image": "spatula.webp",
+    "example": {
+      "chinese": "用锅铲把菜翻炒均匀。",
+      "pinyin": "Yòng guōchǎn bǎ cài fānchǎo jūnyún.",
+      "english": "Use the spatula to stir-fry the vegetables evenly."
+    }
+  },
+  {
+    "id": "marinate",
+    "chinese": "腌",
+    "pinyin": "yān",
+    "english": "to marinate",
+    "type": "verb",
+    "hsk": 6,
+    "image": "marinate.webp",
+    "example": {
+      "chinese": "鸡肉需要腌三十分钟。",
+      "pinyin": "Jīròu xūyào yān sānshí fēnzhōng.",
+      "english": "The chicken needs to marinate for thirty minutes."
+    }
+  }
+]

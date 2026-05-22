@@ -1,0 +1,204 @@
+[
+  {
+    "id": "one-latte",
+    "chinese": "请给我一杯拿铁。",
+    "pinyin": "Qǐng gěi wǒ yì bēi nátiě.",
+    "english": "Please give me a latte.",
+    "tags": [
+      "cafe",
+      "ordering"
+    ]
+  },
+  {
+    "id": "iced-americano",
+    "chinese": "我要一杯冰美式。",
+    "pinyin": "Wǒ yào yì bēi bīng Měishì.",
+    "english": "I would like an iced Americano.",
+    "tags": [
+      "cafe",
+      "ordering"
+    ]
+  },
+  {
+    "id": "less-sugar",
+    "chinese": "可以少糖吗？",
+    "pinyin": "Kěyǐ shǎo táng ma?",
+    "english": "Can it be less sweet?",
+    "tags": [
+      "cafe",
+      "preference"
+    ]
+  },
+  {
+    "id": "no-ice",
+    "chinese": "不要冰，谢谢。",
+    "pinyin": "Bú yào bīng, xièxie.",
+    "english": "No ice, thank you.",
+    "tags": [
+      "cafe",
+      "preference"
+    ]
+  },
+  {
+    "id": "oat-milk-extra",
+    "chinese": "换燕麦奶要加钱吗？",
+    "pinyin": "Huàn yànmài nǎi yào jiā qián ma?",
+    "english": "Does changing to oat milk cost extra?",
+    "tags": [
+      "cafe",
+      "question"
+    ]
+  },
+  {
+    "id": "dine-in",
+    "chinese": "我在这里喝。",
+    "pinyin": "Wǒ zài zhèlǐ hē.",
+    "english": "I will drink it here.",
+    "tags": [
+      "cafe",
+      "service"
+    ]
+  },
+  {
+    "id": "takeaway",
+    "chinese": "我要打包。",
+    "pinyin": "Wǒ yào dǎbāo.",
+    "english": "I want it to go.",
+    "tags": [
+      "cafe",
+      "service"
+    ]
+  },
+  {
+    "id": "wifi-password",
+    "chinese": "请问无线网密码是多少？",
+    "pinyin": "Qǐngwèn wúxiànwǎng mìmǎ shì duōshǎo?",
+    "english": "Excuse me, what is the Wi-Fi password?",
+    "tags": [
+      "cafe",
+      "question"
+    ]
+  },
+  {
+    "id": "where-socket",
+    "chinese": "这里有插座吗？",
+    "pinyin": "Zhèlǐ yǒu chāzuò ma?",
+    "english": "Is there a power outlet here?",
+    "tags": [
+      "cafe",
+      "question"
+    ]
+  },
+  {
+    "id": "menu-please",
+    "chinese": "可以看一下菜单吗？",
+    "pinyin": "Kěyǐ kàn yíxià càidān ma?",
+    "english": "May I look at the menu?",
+    "tags": [
+      "cafe",
+      "ordering"
+    ]
+  },
+  {
+    "id": "recommend-drink",
+    "chinese": "你推荐什么饮料？",
+    "pinyin": "Nǐ tuījiàn shénme yǐnliào?",
+    "english": "What drink do you recommend?",
+    "tags": [
+      "cafe",
+      "question"
+    ]
+  },
+  {
+    "id": "pay-by-wechat",
+    "chinese": "可以用微信支付吗？",
+    "pinyin": "Kěyǐ yòng Wēixìn zhīfù ma?",
+    "english": "Can I pay with WeChat Pay?",
+    "tags": [
+      "cafe",
+      "payment",
+      "china"
+    ]
+  },
+  {
+    "id": "pay-by-alipay",
+    "chinese": "支付宝可以吗？",
+    "pinyin": "Zhīfùbǎo kěyǐ ma?",
+    "english": "Is Alipay okay?",
+    "tags": [
+      "cafe",
+      "payment",
+      "china"
+    ]
+  },
+  {
+    "id": "receipt-please",
+    "chinese": "请给我小票。",
+    "pinyin": "Qǐng gěi wǒ xiǎopiào.",
+    "english": "Please give me the receipt.",
+    "tags": [
+      "cafe",
+      "payment"
+    ]
+  },
+  {
+    "id": "too-hot",
+    "chinese": "这杯咖啡有点太热。",
+    "pinyin": "Zhè bēi kāfēi yǒudiǎn tài rè.",
+    "english": "This coffee is a bit too hot.",
+    "tags": [
+      "cafe",
+      "feedback"
+    ]
+  },
+  {
+    "id": "wrong-order",
+    "chinese": "不好意思，我点的不是这个。",
+    "pinyin": "Bù hǎoyìsi, wǒ diǎn de bú shì zhège.",
+    "english": "Sorry, this is not what I ordered.",
+    "tags": [
+      "cafe",
+      "problem"
+    ]
+  },
+  {
+    "id": "sit-by-window",
+    "chinese": "我想坐在窗边。",
+    "pinyin": "Wǒ xiǎng zuò zài chuāng biān.",
+    "english": "I want to sit by the window.",
+    "tags": [
+      "cafe",
+      "seating"
+    ]
+  },
+  {
+    "id": "wait-friend",
+    "chinese": "我在等朋友。",
+    "pinyin": "Wǒ zài děng péngyou.",
+    "english": "I am waiting for a friend.",
+    "tags": [
+      "cafe",
+      "social"
+    ]
+  },
+  {
+    "id": "study-here",
+    "chinese": "我下午想在咖啡馆学习。",
+    "pinyin": "Wǒ xiàwǔ xiǎng zài kāfēiguǎn xuéxí.",
+    "english": "I want to study at the café this afternoon.",
+    "tags": [
+      "cafe",
+      "study"
+    ]
+  },
+  {
+    "id": "another-cup",
+    "chinese": "我还想再点一杯。",
+    "pinyin": "Wǒ hái xiǎng zài diǎn yì bēi.",
+    "english": "I would like to order another cup.",
+    "tags": [
+      "cafe",
+      "ordering"
+    ]
+  }
+]

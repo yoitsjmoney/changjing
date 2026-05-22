@@ -1,0 +1,338 @@
+[
+  {
+    "id": "fast",
+    "chinese": "快",
+    "pinyin": "kuài",
+    "english": "fast / quick",
+    "type": "adjective",
+    "hsk": 1,
+    "image": "fast.webp",
+    "example": {
+      "chinese": "请开快一点。",
+      "pinyin": "Qǐng kāi kuài yīdiǎn.",
+      "english": "Please drive a little faster."
+    }
+  },
+  {
+    "id": "slow",
+    "chinese": "慢",
+    "pinyin": "màn",
+    "english": "slow",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "slow.webp",
+    "example": {
+      "chinese": "请开慢一点，不急。",
+      "pinyin": "Qǐng kāi màn yīdiǎn, bù jí.",
+      "english": "Please drive a little slower — no rush."
+    }
+  },
+  {
+    "id": "arrive",
+    "chinese": "到",
+    "pinyin": "dào",
+    "english": "to arrive / to reach",
+    "type": "verb",
+    "hsk": 1,
+    "image": "arrive.webp",
+    "example": {
+      "chinese": "我们到了吗？",
+      "pinyin": "Wǒmen dào le ma?",
+      "english": "Have we arrived?"
+    }
+  },
+  {
+    "id": "stop",
+    "chinese": "停",
+    "pinyin": "tíng",
+    "english": "to stop",
+    "type": "verb",
+    "hsk": 3,
+    "image": "stop.webp",
+    "example": {
+      "chinese": "就在这里停吧。",
+      "pinyin": "Jiù zài zhèlǐ tíng ba.",
+      "english": "Stop right here, please."
+    }
+  },
+  {
+    "id": "turn-left",
+    "chinese": "左转",
+    "pinyin": "zuǒ zhuǎn",
+    "english": "turn left",
+    "type": "verb",
+    "hsk": 3,
+    "image": "turn-left.webp",
+    "example": {
+      "chinese": "前面左转。",
+      "pinyin": "Qiánmiàn zuǒ zhuǎn.",
+      "english": "Turn left up ahead."
+    }
+  },
+  {
+    "id": "turn-right",
+    "chinese": "右转",
+    "pinyin": "yòu zhuǎn",
+    "english": "turn right",
+    "type": "verb",
+    "hsk": 3,
+    "image": "turn-right.webp",
+    "example": {
+      "chinese": "红绿灯那里右转。",
+      "pinyin": "Hónglǜdēng nàlǐ yòu zhuǎn.",
+      "english": "Turn right at the traffic light."
+    }
+  },
+  {
+    "id": "taxi",
+    "chinese": "出租车",
+    "pinyin": "chūzūchē",
+    "english": "taxi",
+    "type": "noun",
+    "hsk": 3,
+    "image": "taxi.webp",
+    "example": {
+      "chinese": "我想叫一辆出租车。",
+      "pinyin": "Wǒ xiǎng jiào yī liàng chūzūchē.",
+      "english": "I'd like to call a taxi."
+    }
+  },
+  {
+    "id": "driver",
+    "chinese": "司机",
+    "pinyin": "sījī",
+    "english": "driver",
+    "type": "noun",
+    "hsk": 3,
+    "image": "driver.webp",
+    "example": {
+      "chinese": "司机师傅，麻烦你了。",
+      "pinyin": "Sījī shīfu, máfan nǐ le.",
+      "english": "Driver, thank you for your trouble."
+    }
+  },
+  {
+    "id": "traffic",
+    "chinese": "交通",
+    "pinyin": "jiāotōng",
+    "english": "traffic",
+    "type": "noun",
+    "hsk": 4,
+    "image": "traffic.webp",
+    "example": {
+      "chinese": "今天交通很堵。",
+      "pinyin": "Jīntiān jiāotōng hěn dǔ.",
+      "english": "Traffic is very congested today."
+    }
+  },
+  {
+    "id": "address",
+    "chinese": "地址",
+    "pinyin": "dìzhǐ",
+    "english": "address",
+    "type": "noun",
+    "hsk": 4,
+    "image": "address.webp",
+    "example": {
+      "chinese": "我把地址发给你。",
+      "pinyin": "Wǒ bǎ dìzhǐ fā gěi nǐ.",
+      "english": "I'll send you the address."
+    }
+  },
+  {
+    "id": "receipt",
+    "chinese": "发票",
+    "pinyin": "fāpiào",
+    "english": "receipt / invoice",
+    "type": "noun",
+    "hsk": 4,
+    "image": "receipt.webp",
+    "example": {
+      "chinese": "可以给我一张发票吗？",
+      "pinyin": "Kěyǐ gěi wǒ yī zhāng fāpiào ma?",
+      "english": "Could I have a receipt?"
+    }
+  },
+  {
+    "id": "nearby",
+    "chinese": "附近",
+    "pinyin": "fùjìn",
+    "english": "nearby / in the vicinity",
+    "type": "adverb",
+    "hsk": 4,
+    "image": "nearby.webp",
+    "example": {
+      "chinese": "附近有没有停车场？",
+      "pinyin": "Fùjìn yǒu méiyǒu tíngchēchǎng?",
+      "english": "Is there a car park nearby?"
+    }
+  },
+  {
+    "id": "fare",
+    "chinese": "车费",
+    "pinyin": "chēfèi",
+    "english": "fare / cab fare",
+    "type": "noun",
+    "hsk": 5,
+    "image": "taxi-fare.webp",
+    "example": {
+      "chinese": "车费大概多少钱？",
+      "pinyin": "Chēfèi dàgài duōshao qián?",
+      "english": "About how much is the fare?"
+    }
+  },
+  {
+    "id": "traffic-jam",
+    "chinese": "堵车",
+    "pinyin": "dǔchē",
+    "english": "traffic jam",
+    "type": "noun",
+    "hsk": 5,
+    "image": "traffic-jam.webp",
+    "example": {
+      "chinese": "前面堵车了，我们换条路走吧。",
+      "pinyin": "Qiánmiàn dǔchē le, wǒmen huàn tiáo lù zǒu ba.",
+      "english": "There's a jam ahead — let's take a different route."
+    }
+  },
+  {
+    "id": "seatbelt",
+    "chinese": "安全带",
+    "pinyin": "ānquándài",
+    "english": "seatbelt",
+    "type": "noun",
+    "hsk": 5,
+    "image": "seatbelt.webp",
+    "example": {
+      "chinese": "请系好安全带。",
+      "pinyin": "Qǐng jì hǎo ānquándài.",
+      "english": "Please fasten your seatbelt."
+    }
+  },
+  {
+    "id": "destination",
+    "chinese": "目的地",
+    "pinyin": "mùdìdì",
+    "english": "destination",
+    "type": "noun",
+    "hsk": 5,
+    "image": "destination.webp",
+    "example": {
+      "chinese": "我们的目的地是机场。",
+      "pinyin": "Wǒmen de mùdìdì shì jīchǎng.",
+      "english": "Our destination is the airport."
+    }
+  },
+  {
+    "id": "didi",
+    "chinese": "滴滴",
+    "pinyin": "Dīdī",
+    "english": "DiDi (ride-hailing app)",
+    "type": "noun",
+    "hsk": 6,
+    "image": "didi-app.webp",
+    "example": {
+      "chinese": "我用滴滴叫了一辆车。",
+      "pinyin": "Wǒ yòng Dīdī jiào le yī liàng chē.",
+      "english": "I ordered a car using DiDi."
+    }
+  },
+  {
+    "id": "meter",
+    "chinese": "计价器",
+    "pinyin": "jìjiàqì",
+    "english": "meter (taxi)",
+    "type": "noun",
+    "hsk": 6,
+    "image": "taxi-meter.webp",
+    "example": {
+      "chinese": "请打表。",
+      "pinyin": "Qǐng dǎ biǎo.",
+      "english": "Please turn on the meter."
+    }
+  },
+  {
+    "id": "air-con",
+    "chinese": "空调",
+    "pinyin": "kōngtiáo",
+    "english": "air conditioning",
+    "type": "noun",
+    "hsk": 4,
+    "image": "air-con.webp",
+    "example": {
+      "chinese": "可以开一下空调吗？",
+      "pinyin": "Kěyǐ kāi yīxià kōngtiáo ma?",
+      "english": "Could you turn on the air con?"
+    }
+  },
+  {
+    "id": "trunk",
+    "chinese": "后备箱",
+    "pinyin": "hòubèixiāng",
+    "english": "boot / trunk",
+    "type": "noun",
+    "hsk": 6,
+    "image": "car-trunk.webp",
+    "example": {
+      "chinese": "能帮我打开后备箱吗？",
+      "pinyin": "Néng bāng wǒ dǎkāi hòubèixiāng ma?",
+      "english": "Could you open the boot for me?"
+    }
+  },
+  {
+    "id": "luggage",
+    "chinese": "行李",
+    "pinyin": "xíngli",
+    "english": "luggage / baggage",
+    "type": "noun",
+    "hsk": 4,
+    "image": "luggage.webp",
+    "example": {
+      "chinese": "我有两件行李。",
+      "pinyin": "Wǒ yǒu liǎng jiàn xíngli.",
+      "english": "I have two pieces of luggage."
+    }
+  },
+  {
+    "id": "in-a-hurry",
+    "chinese": "赶时间",
+    "pinyin": "gǎn shíjiān",
+    "english": "in a hurry / rushing",
+    "type": "phrase",
+    "hsk": 5,
+    "image": "rushing.webp",
+    "example": {
+      "chinese": "我赶时间，可以走快点吗？",
+      "pinyin": "Wǒ gǎn shíjiān, kěyǐ zǒu kuài diǎn ma?",
+      "english": "I'm in a hurry — can we go a bit faster?"
+    }
+  },
+  {
+    "id": "highway",
+    "chinese": "高速公路",
+    "pinyin": "gāosù gōnglù",
+    "english": "highway / motorway",
+    "type": "noun",
+    "hsk": 5,
+    "image": "highway.webp",
+    "example": {
+      "chinese": "走高速公路会快一些。",
+      "pinyin": "Zǒu gāosù gōnglù huì kuài yīxiē.",
+      "english": "Taking the highway will be a bit faster."
+    }
+  },
+  {
+    "id": "go-straight",
+    "chinese": "直走",
+    "pinyin": "zhí zǒu",
+    "english": "go straight",
+    "type": "verb",
+    "hsk": 3,
+    "image": "go-straight.webp",
+    "example": {
+      "chinese": "先直走，然后右转。",
+      "pinyin": "Xiān zhí zǒu, ránhòu yòu zhuǎn.",
+      "english": "Go straight first, then turn right."
+    }
+  }
+]

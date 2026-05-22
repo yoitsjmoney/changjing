@@ -1,0 +1,202 @@
+[
+  {
+    "id": "who-is-speaking",
+    "chinese": "请问您是哪位？",
+    "pinyin": "Qǐngwèn nín shì nǎ wèi?",
+    "english": "May I ask who is speaking?",
+    "tags": [
+      "phone",
+      "polite"
+    ]
+  },
+  {
+    "id": "cant-hear",
+    "chinese": "我听不清楚。",
+    "pinyin": "Wǒ tīng bù qīngchu.",
+    "english": "I cannot hear clearly.",
+    "tags": [
+      "phone",
+      "problem"
+    ]
+  },
+  {
+    "id": "speak-slower",
+    "chinese": "请说慢一点。",
+    "pinyin": "Qǐng shuō màn yìdiǎn.",
+    "english": "Please speak a little slower.",
+    "tags": [
+      "phone",
+      "request"
+    ]
+  },
+  {
+    "id": "call-back-later",
+    "chinese": "我等一下给你回电话。",
+    "pinyin": "Wǒ děng yíxià gěi nǐ huí diànhuà.",
+    "english": "I will call you back later.",
+    "tags": [
+      "phone",
+      "response"
+    ]
+  },
+  {
+    "id": "wrong-number",
+    "chinese": "你打错了。",
+    "pinyin": "Nǐ dǎ cuò le.",
+    "english": "You have the wrong number.",
+    "tags": [
+      "phone",
+      "problem"
+    ]
+  },
+  {
+    "id": "line-busy",
+    "chinese": "电话一直占线。",
+    "pinyin": "Diànhuà yìzhí zhànxiàn.",
+    "english": "The line is busy.",
+    "tags": [
+      "phone",
+      "problem"
+    ]
+  },
+  {
+    "id": "leave-message",
+    "chinese": "请留言。",
+    "pinyin": "Qǐng liúyán.",
+    "english": "Please leave a message.",
+    "tags": [
+      "phone",
+      "voicemail"
+    ]
+  },
+  {
+    "id": "send-text",
+    "chinese": "请给我发短信。",
+    "pinyin": "Qǐng gěi wǒ fā duǎnxìn.",
+    "english": "Please send me a text message.",
+    "tags": [
+      "phone",
+      "request"
+    ]
+  },
+  {
+    "id": "battery-low",
+    "chinese": "我的手机快没电了。",
+    "pinyin": "Wǒ de shǒujī kuài méi diàn le.",
+    "english": "My phone battery is almost dead.",
+    "tags": [
+      "phone",
+      "problem"
+    ]
+  },
+  {
+    "id": "signal-bad",
+    "chinese": "这里信号不好。",
+    "pinyin": "Zhèlǐ xìnhào bù hǎo.",
+    "english": "The signal is bad here.",
+    "tags": [
+      "phone",
+      "problem"
+    ]
+  },
+  {
+    "id": "use-wechat",
+    "chinese": "我们用微信说吧。",
+    "pinyin": "Wǒmen yòng Wēixìn shuō ba.",
+    "english": "Let’s talk on WeChat.",
+    "tags": [
+      "phone",
+      "wechat"
+    ]
+  },
+  {
+    "id": "video-call-now",
+    "chinese": "现在方便视频吗？",
+    "pinyin": "Xiànzài fāngbiàn shìpín ma?",
+    "english": "Is now convenient for a video call?",
+    "tags": [
+      "phone",
+      "video"
+    ]
+  },
+  {
+    "id": "mute-on",
+    "chinese": "你是不是静音了？",
+    "pinyin": "Nǐ shì bú shì jìngyīn le?",
+    "english": "Are you muted?",
+    "tags": [
+      "phone",
+      "problem"
+    ]
+  },
+  {
+    "id": "speak-louder",
+    "chinese": "请大声一点。",
+    "pinyin": "Qǐng dàshēng yìdiǎn.",
+    "english": "Please speak louder.",
+    "tags": [
+      "phone",
+      "request"
+    ]
+  },
+  {
+    "id": "not-convenient",
+    "chinese": "现在不太方便。",
+    "pinyin": "Xiànzài bú tài fāngbiàn.",
+    "english": "Now is not very convenient.",
+    "tags": [
+      "phone",
+      "response"
+    ]
+  },
+  {
+    "id": "call-me",
+    "chinese": "请给我打电话。",
+    "pinyin": "Qǐng gěi wǒ dǎ diànhuà.",
+    "english": "Please call me.",
+    "tags": [
+      "phone",
+      "request"
+    ]
+  },
+  {
+    "id": "number-is",
+    "chinese": "我的电话号码是……",
+    "pinyin": "Wǒ de diànhuà hàomǎ shì...",
+    "english": "My phone number is…",
+    "tags": [
+      "phone",
+      "info"
+    ]
+  },
+  {
+    "id": "repeat-number",
+    "chinese": "可以再说一遍号码吗？",
+    "pinyin": "Kěyǐ zài shuō yí biàn hàomǎ ma?",
+    "english": "Could you say the number again?",
+    "tags": [
+      "phone",
+      "request"
+    ]
+  },
+  {
+    "id": "customer-service",
+    "chinese": "我要联系客服。",
+    "pinyin": "Wǒ yào liánxì kèfú.",
+    "english": "I need to contact customer service.",
+    "tags": [
+      "phone",
+      "service"
+    ]
+  },
+  {
+    "id": "hang-up-first",
+    "chinese": "我先挂了。",
+    "pinyin": "Wǒ xiān guà le.",
+    "english": "I will hang up now.",
+    "tags": [
+      "phone",
+      "closing"
+    ]
+  }
+]

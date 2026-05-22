@@ -1,0 +1,324 @@
+[
+  {
+    "id": "read",
+    "chinese": "看书",
+    "pinyin": "kàn shū",
+    "english": "to read (books)",
+    "type": "verb",
+    "hsk": 1,
+    "image": "reading.webp",
+    "example": {
+      "chinese": "我喜欢睡前看书。",
+      "pinyin": "Wǒ xǐhuān shuì qián kàn shū.",
+      "english": "I like reading before bed."
+    }
+  },
+  {
+    "id": "music",
+    "chinese": "音乐",
+    "pinyin": "yīnyuè",
+    "english": "music",
+    "type": "noun",
+    "hsk": 2,
+    "image": "music.webp",
+    "example": {
+      "chinese": "你喜欢听什么音乐？",
+      "pinyin": "Nǐ xǐhuān tīng shénme yīnyuè?",
+      "english": "What kind of music do you like?"
+    }
+  },
+  {
+    "id": "movie",
+    "chinese": "电影",
+    "pinyin": "diànyǐng",
+    "english": "movie / film",
+    "type": "noun",
+    "hsk": 2,
+    "image": "movie.webp",
+    "example": {
+      "chinese": "周末我们去看电影吧。",
+      "pinyin": "Zhōumò wǒmen qù kàn diànyǐng ba.",
+      "english": "Let's go see a movie this weekend."
+    }
+  },
+  {
+    "id": "exercise",
+    "chinese": "运动",
+    "pinyin": "yùndòng",
+    "english": "exercise / sport",
+    "type": "noun",
+    "hsk": 2,
+    "image": "exercise.webp",
+    "example": {
+      "chinese": "你平时喜欢做什么运动？",
+      "pinyin": "Nǐ píngshí xǐhuān zuò shénme yùndòng?",
+      "english": "What sport do you like doing?"
+    }
+  },
+  {
+    "id": "cook",
+    "chinese": "做饭",
+    "pinyin": "zuòfàn",
+    "english": "to cook",
+    "type": "verb",
+    "hsk": 2,
+    "image": "home-cooking.webp",
+    "example": {
+      "chinese": "我喜欢做饭，尤其是做中餐。",
+      "pinyin": "Wǒ xǐhuān zuòfàn, yóuqí shì zuò Zhōngcān.",
+      "english": "I love cooking — especially Chinese food."
+    }
+  },
+  {
+    "id": "sing",
+    "chinese": "唱歌",
+    "pinyin": "chàng gē",
+    "english": "to sing",
+    "type": "verb",
+    "hsk": 2,
+    "image": "singing.webp",
+    "example": {
+      "chinese": "我唱歌唱得不好，但我很享受。",
+      "pinyin": "Wǒ chàng gē chàng de bù hǎo, dàn wǒ hěn xiǎngshòu.",
+      "english": "I don't sing well, but I really enjoy it."
+    }
+  },
+  {
+    "id": "travel",
+    "chinese": "旅游",
+    "pinyin": "lǚyóu",
+    "english": "to travel / travel",
+    "type": "verb",
+    "hsk": 3,
+    "image": "travelling.webp",
+    "example": {
+      "chinese": "我最大的爱好是旅游。",
+      "pinyin": "Wǒ zuì dà de àihào shì lǚyóu.",
+      "english": "My biggest hobby is travelling."
+    }
+  },
+  {
+    "id": "swim",
+    "chinese": "游泳",
+    "pinyin": "yóuyǒng",
+    "english": "to swim",
+    "type": "verb",
+    "hsk": 3,
+    "image": "swimming.webp",
+    "example": {
+      "chinese": "我每周游泳两次，锻炼身体。",
+      "pinyin": "Wǒ měi zhōu yóuyǒng liǎng cì, duànliàn shēntǐ.",
+      "english": "I swim twice a week to keep fit."
+    }
+  },
+  {
+    "id": "hike",
+    "chinese": "爬山",
+    "pinyin": "pá shān",
+    "english": "to hike / to climb mountains",
+    "type": "verb",
+    "hsk": 3,
+    "image": "hiking.webp",
+    "example": {
+      "chinese": "周末我们去爬山怎么样？",
+      "pinyin": "Zhōumò wǒmen qù pá shān zěnmeyàng?",
+      "english": "How about going hiking this weekend?"
+    }
+  },
+  {
+    "id": "draw",
+    "chinese": "画画",
+    "pinyin": "huà huà",
+    "english": "to draw / to paint",
+    "type": "verb",
+    "hsk": 3,
+    "image": "drawing.webp",
+    "example": {
+      "chinese": "我从小就喜欢画画。",
+      "pinyin": "Wǒ cóng xiǎo jiù xǐhuān huà huà.",
+      "english": "I've loved drawing since I was a child."
+    }
+  },
+  {
+    "id": "dance",
+    "chinese": "跳舞",
+    "pinyin": "tiàowǔ",
+    "english": "to dance",
+    "type": "verb",
+    "hsk": 3,
+    "image": "dancing.webp",
+    "example": {
+      "chinese": "她跳舞跳得很好看。",
+      "pinyin": "Tā tiàowǔ tiào de hěn hǎo kàn.",
+      "english": "She dances beautifully."
+    }
+  },
+  {
+    "id": "hobby",
+    "chinese": "爱好",
+    "pinyin": "àihào",
+    "english": "hobby / interest",
+    "type": "noun",
+    "hsk": 3,
+    "image": "hobbies.webp",
+    "example": {
+      "chinese": "你有什么爱好？",
+      "pinyin": "Nǐ yǒu shénme àihào?",
+      "english": "What are your hobbies?"
+    }
+  },
+  {
+    "id": "cycling",
+    "chinese": "骑车",
+    "pinyin": "qí chē",
+    "english": "to cycle",
+    "type": "verb",
+    "hsk": 3,
+    "image": "cycling.webp",
+    "example": {
+      "chinese": "我喜欢骑车上班，省钱又健康。",
+      "pinyin": "Wǒ xǐhuān qí chē shàngbān, shěng qián yòu jiànkāng.",
+      "english": "I like cycling to work — it saves money and is healthy."
+    }
+  },
+  {
+    "id": "play-guitar",
+    "chinese": "弹吉他",
+    "pinyin": "tán jítā",
+    "english": "to play guitar",
+    "type": "verb",
+    "hsk": 4,
+    "image": "playing-guitar.webp",
+    "example": {
+      "chinese": "我学吉他学了三年了。",
+      "pinyin": "Wǒ xué jítā xué le sān nián le.",
+      "english": "I've been learning guitar for three years."
+    }
+  },
+  {
+    "id": "fishing",
+    "chinese": "钓鱼",
+    "pinyin": "diào yú",
+    "english": "to fish / fishing",
+    "type": "verb",
+    "hsk": 4,
+    "image": "fishing.webp",
+    "example": {
+      "chinese": "周末去钓鱼放松一下。",
+      "pinyin": "Zhōumò qù diào yú fàngsōng yīxià.",
+      "english": "Going fishing at the weekend to relax."
+    }
+  },
+  {
+    "id": "chess",
+    "chinese": "下棋",
+    "pinyin": "xià qí",
+    "english": "to play chess",
+    "type": "verb",
+    "hsk": 4,
+    "image": "chess.webp",
+    "example": {
+      "chinese": "我爷爷喜欢下象棋。",
+      "pinyin": "Wǒ yéye xǐhuān xià xiàngqí.",
+      "english": "My grandfather loves playing Chinese chess."
+    }
+  },
+  {
+    "id": "gaming",
+    "chinese": "玩游戏",
+    "pinyin": "wán yóuxì",
+    "english": "to play games / gaming",
+    "type": "verb",
+    "hsk": 4,
+    "image": "gaming.webp",
+    "example": {
+      "chinese": "他每天晚上玩游戏玩到很晚。",
+      "pinyin": "Tā měitiān wǎnshang wán yóuxì wán dào hěn wǎn.",
+      "english": "He plays games very late every evening."
+    }
+  },
+  {
+    "id": "photography",
+    "chinese": "摄影",
+    "pinyin": "shèyǐng",
+    "english": "photography",
+    "type": "noun",
+    "hsk": 5,
+    "image": "photography.webp",
+    "example": {
+      "chinese": "我对摄影很感兴趣。",
+      "pinyin": "Wǒ duì shèyǐng hěn gǎn xìngqù.",
+      "english": "I'm very interested in photography."
+    }
+  },
+  {
+    "id": "yoga",
+    "chinese": "瑜伽",
+    "pinyin": "yújiā",
+    "english": "yoga",
+    "type": "noun",
+    "hsk": 5,
+    "image": "yoga.webp",
+    "example": {
+      "chinese": "她每天早上练瑜伽，很自律。",
+      "pinyin": "Tā měitiān zǎoshang liàn yújiā, hěn zìlǜ.",
+      "english": "She does yoga every morning — very disciplined."
+    }
+  },
+  {
+    "id": "calligraphy",
+    "chinese": "书法",
+    "pinyin": "shūfǎ",
+    "english": "calligraphy",
+    "type": "noun",
+    "hsk": 5,
+    "image": "calligraphy.webp",
+    "example": {
+      "chinese": "中国书法很难，但很美。",
+      "pinyin": "Zhōngguó shūfǎ hěn nán, dàn hěn měi.",
+      "english": "Chinese calligraphy is very difficult, but very beautiful."
+    }
+  },
+  {
+    "id": "baking",
+    "chinese": "烘焙",
+    "pinyin": "hōngbèi",
+    "english": "baking",
+    "type": "noun",
+    "hsk": 6,
+    "image": "baking.webp",
+    "example": {
+      "chinese": "我周末喜欢在家烘焙，做蛋糕。",
+      "pinyin": "Wǒ zhōumò xǐhuān zài jiā hōngbèi, zuò dàngāo.",
+      "english": "I enjoy baking at home on weekends — making cakes."
+    }
+  },
+  {
+    "id": "martial-arts",
+    "chinese": "武术",
+    "pinyin": "wǔshù",
+    "english": "martial arts",
+    "type": "noun",
+    "hsk": 5,
+    "image": "martial-arts.webp",
+    "example": {
+      "chinese": "他从小学武术，打太极拳。",
+      "pinyin": "Tā cóng xiǎo xué wǔshù, dǎ tàijíquán.",
+      "english": "He's practised martial arts since childhood — does Tai Chi."
+    }
+  },
+  {
+    "id": "gardening",
+    "chinese": "园艺",
+    "pinyin": "yuányì",
+    "english": "gardening",
+    "type": "noun",
+    "hsk": 6,
+    "image": "gardening.webp",
+    "example": {
+      "chinese": "退休以后，他开始喜欢园艺。",
+      "pinyin": "Tuìxiū yǐhòu, tā kāishǐ xǐhuān yuányì.",
+      "english": "After retiring, he took up gardening."
+    }
+  }
+]

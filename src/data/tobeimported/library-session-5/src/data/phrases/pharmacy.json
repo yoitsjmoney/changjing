@@ -1,0 +1,142 @@
+[
+  {
+    "id": "need-cold-medicine",
+    "chinese": "我需要买感冒药。",
+    "pinyin": "Wǒ xūyào mǎi gǎnmào yào.",
+    "english": "I need to buy cold medicine.",
+    "tags": ["request", "cold", "essential"]
+  },
+  {
+    "id": "need-painkiller",
+    "chinese": "有没有止痛药？我头很痛。",
+    "pinyin": "Yǒu méiyǒu zhǐtòng yào? Wǒ tóu hěn tòng.",
+    "english": "Do you have painkillers? My head is really sore.",
+    "tags": ["request", "pain"]
+  },
+  {
+    "id": "have-prescription",
+    "chinese": "我有处方，来取药。",
+    "pinyin": "Wǒ yǒu chǔfāng, lái qǔ yào.",
+    "english": "I have a prescription — I'm here to collect medicine.",
+    "tags": ["statement", "prescription"]
+  },
+  {
+    "id": "how-to-take-medicine",
+    "chinese": "这个药怎么吃？",
+    "pinyin": "Zhège yào zěnme chī?",
+    "english": "How do I take this medicine?",
+    "tags": ["question", "dosage"]
+  },
+  {
+    "id": "how-many-times-a-day",
+    "chinese": "一天吃几次？",
+    "pinyin": "Yī tiān chī jǐ cì?",
+    "english": "How many times a day?",
+    "tags": ["question", "dosage"]
+  },
+  {
+    "id": "before-or-after-meals",
+    "chinese": "饭前吃还是饭后吃？",
+    "pinyin": "Fàn qián chī háishi fàn hòu chī?",
+    "english": "Before or after meals?",
+    "tags": ["question", "dosage"]
+  },
+  {
+    "id": "need-bandaid",
+    "chinese": "我需要创可贴，手指破了。",
+    "pinyin": "Wǒ xūyào chuāngkě tiē, shǒuzhǐ pò le.",
+    "english": "I need a plaster — my finger is cut.",
+    "tags": ["request", "first-aid"]
+  },
+  {
+    "id": "any-side-effects",
+    "chinese": "这个药有副作用吗？",
+    "pinyin": "Zhège yào yǒu fùzuòyòng ma?",
+    "english": "Does this medicine have any side effects?",
+    "tags": ["question", "safety"]
+  },
+  {
+    "id": "is-this-otc",
+    "chinese": "这个需要处方吗？",
+    "pinyin": "Zhège xūyào chǔfāng ma?",
+    "english": "Does this require a prescription?",
+    "tags": ["question", "prescription"]
+  },
+  {
+    "id": "allergic-to-this",
+    "chinese": "我对……过敏，这个药有没有……？",
+    "pinyin": "Wǒ duì……guòmǐn, zhège yào yǒu méiyǒu……?",
+    "english": "I'm allergic to… — does this medicine contain…?",
+    "tags": ["allergy", "important"]
+  },
+  {
+    "id": "check-expiry",
+    "chinese": "这个药的保质期是多久？",
+    "pinyin": "Zhège yào de bǎozhìqī shì duōjiǔ?",
+    "english": "What is the expiry date on this medicine?",
+    "tags": ["question", "safety"]
+  },
+  {
+    "id": "can-children-take",
+    "chinese": "小孩可以吃这个药吗？",
+    "pinyin": "Xiǎohái kěyǐ chī zhège yào ma?",
+    "english": "Can children take this medicine?",
+    "tags": ["question", "children"]
+  },
+  {
+    "id": "what-do-you-recommend",
+    "chinese": "有什么推荐的感冒药吗？",
+    "pinyin": "Yǒu shénme tuījiàn de gǎnmào yào ma?",
+    "english": "What cold medicine do you recommend?",
+    "tags": ["question", "recommendation"]
+  },
+  {
+    "id": "need-mask",
+    "chinese": "有没有口罩卖？",
+    "pinyin": "Yǒu méiyǒu kǒuzhào mài?",
+    "english": "Do you have face masks for sale?",
+    "tags": ["question", "stock"]
+  },
+  {
+    "id": "medicine-for-stomach",
+    "chinese": "我肚子不舒服，有什么药吗？",
+    "pinyin": "Wǒ dùzi bù shūfu, yǒu shénme yào ma?",
+    "english": "My stomach is upset — what medicine do you have?",
+    "tags": ["request", "stomach"]
+  },
+  {
+    "id": "need-fever-reducer",
+    "chinese": "我发烧了，需要退烧药。",
+    "pinyin": "Wǒ fāshāo le, xūyào tuìshāo yào.",
+    "english": "I have a fever — I need fever reducer.",
+    "tags": ["request", "fever"]
+  },
+  {
+    "id": "take-with-water",
+    "chinese": "要用水送服吗？",
+    "pinyin": "Yào yòng shuǐ sòng fú ma?",
+    "english": "Should I take it with water?",
+    "tags": ["question", "dosage"]
+  },
+  {
+    "id": "course-of-treatment",
+    "chinese": "这个药要吃几天？",
+    "pinyin": "Zhège yào yào chī jǐ tiān?",
+    "english": "How many days do I take this for?",
+    "tags": ["question", "dosage", "course"]
+  },
+  {
+    "id": "medicine-making-me-sleepy",
+    "chinese": "这个药让我很困，正常吗？",
+    "pinyin": "Zhège yào ràng wǒ hěn kùn, zhèngcháng ma?",
+    "english": "This medicine is making me very sleepy — is that normal?",
+    "tags": ["question", "side-effect"]
+  },
+  {
+    "id": "do-not-drive",
+    "chinese": "服药后不能开车。",
+    "pinyin": "Fú yào hòu bù néng kāichē.",
+    "english": "Do not drive after taking this medicine.",
+    "tags": ["warning", "safety"]
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "expensive",
+    "chinese": "贵",
+    "pinyin": "guì",
+    "english": "expensive",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "expensive.webp",
+    "example": {
+      "chinese": "这个太贵了。",
+      "pinyin": "Zhège tài guì le.",
+      "english": "This is too expensive."
+    }
+  },
+  {
+    "id": "cheap",
+    "chinese": "便宜",
+    "pinyin": "piányí",
+    "english": "cheap / inexpensive",
+    "type": "adjective",
+    "hsk": 2,
+    "image": "cheap.webp",
+    "example": {
+      "chinese": "这个很便宜，买吧。",
+      "pinyin": "Zhège hěn piányí, mǎi ba.",
+      "english": "This is really cheap — let's get it."
+    }
+  },
+  {
+    "id": "watermelon",
+    "chinese": "西瓜",
+    "pinyin": "xīguā",
+    "english": "watermelon",
+    "type": "noun",
+    "hsk": 2,
+    "image": "watermelon.webp",
+    "example": {
+      "chinese": "夏天吃西瓜最好了。",
+      "pinyin": "Xiàtiān chī xīguā zuì hǎo le.",
+      "english": "Watermelon is the best in summer."
+    }
+  },
+  {
+    "id": "apple",
+    "chinese": "苹果",
+    "pinyin": "píngguǒ",
+    "english": "apple",
+    "type": "noun",
+    "hsk": 1,
+    "image": "apple.webp",
+    "example": {
+      "chinese": "来两斤苹果。",
+      "pinyin": "Lái liǎng jīn píngguǒ.",
+      "english": "Give me two jin of apples."
+    }
+  },
+  {
+    "id": "fresh",
+    "chinese": "新鲜",
+    "pinyin": "xīnxiān",
+    "english": "fresh",
+    "type": "adjective",
+    "hsk": 3,
+    "image": "fresh-produce.webp",
+    "example": {
+      "chinese": "这个新鲜吗？",
+      "pinyin": "Zhège xīnxiān ma?",
+      "english": "Is this fresh?"
+    }
+  },
+  {
+    "id": "banana",
+    "chinese": "香蕉",
+    "pinyin": "xiāngjiāo",
+    "english": "banana",
+    "type": "noun",
+    "hsk": 3,
+    "image": "banana.webp",
+    "example": {
+      "chinese": "这串香蕉多少钱？",
+      "pinyin": "Zhè chuàn xiāngjiāo duōshao qián?",
+      "english": "How much is this bunch of bananas?"
+    }
+  },
+  {
+    "id": "orange",
+    "chinese": "橙子",
+    "pinyin": "chéngzi",
+    "english": "orange",
+    "type": "noun",
+    "hsk": 3,
+    "image": "orange.webp",
+    "example": {
+      "chinese": "这个橙子甜不甜？",
+      "pinyin": "Zhège chéngzi tián bu tián?",
+      "english": "Are these oranges sweet?"
+    }
+  },
+  {
+    "id": "jin",
+    "chinese": "斤",
+    "pinyin": "jīn",
+    "english": "jin (500g)",
+    "type": "noun",
+    "hsk": 4,
+    "image": "jin-weight.webp",
+    "example": {
+      "chinese": "一斤多少钱？",
+      "pinyin": "Yī jīn duōshao qián?",
+      "english": "How much per jin?"
+    }
+  },
+  {
+    "id": "gram",
+    "chinese": "克",
+    "pinyin": "kè",
+    "english": "gram",
+    "type": "noun",
+    "hsk": 4,
+    "image": "gram-scale.webp",
+    "example": {
+      "chinese": "给我两百克。",
+      "pinyin": "Gěi wǒ liǎngbǎi kè.",
+      "english": "Give me 200 grams."
+    }
+  },
+  {
+    "id": "kilogram",
+    "chinese": "公斤",
+    "pinyin": "gōngjīn",
+    "english": "kilogram",
+    "type": "noun",
+    "hsk": 4,
+    "image": "kilogram-scale.webp",
+    "example": {
+      "chinese": "一公斤排骨多少钱？",
+      "pinyin": "Yī gōngjīn páigǔ duōshao qián?",
+      "english": "How much is one kilogram of ribs?"
+    }
+  },
+  {
+    "id": "half",
+    "chinese": "半",
+    "pinyin": "bàn",
+    "english": "half",
+    "type": "number",
+    "hsk": 2,
+    "image": "half.webp",
+    "example": {
+      "chinese": "给我半斤就够了。",
+      "pinyin": "Gěi wǒ bàn jīn jiù gòu le.",
+      "english": "Half a jin is enough for me."
+    }
+  },
+  {
+    "id": "corn",
+    "chinese": "玉米",
+    "pinyin": "yùmǐ",
+    "english": "corn / maize",
+    "type": "noun",
+    "hsk": 4,
+    "image": "corn.webp",
+    "example": {
+      "chinese": "玉米今天特别新鲜。",
+      "pinyin": "Yùmǐ jīntiān tèbié xīnxiān.",
+      "english": "The corn is especially fresh today."
+    }
+  },
+  {
+    "id": "eggplant",
+    "chinese": "茄子",
+    "pinyin": "qiézi",
+    "english": "eggplant / aubergine",
+    "type": "noun",
+    "hsk": 5,
+    "image": "eggplant.webp",
+    "example": {
+      "chinese": "红烧茄子很好吃。",
+      "pinyin": "Hóngshāo qiézi hěn hǎo chī.",
+      "english": "Braised eggplant is delicious."
+    }
+  },
+  {
+    "id": "spinach",
+    "chinese": "菠菜",
+    "pinyin": "bōcài",
+    "english": "spinach",
+    "type": "noun",
+    "hsk": 5,
+    "image": "spinach.webp",
+    "example": {
+      "chinese": "菠菜要选叶子嫩的。",
+      "pinyin": "Bōcài yào xuǎn yèzi nèn de.",
+      "english": "Choose spinach with tender leaves."
+    }
+  },
+  {
+    "id": "mango",
+    "chinese": "芒果",
+    "pinyin": "mángguǒ",
+    "english": "mango",
+    "type": "noun",
+    "hsk": 5,
+    "image": "mango.webp",
+    "example": {
+      "chinese": "这个芒果熟了吗？",
+      "pinyin": "Zhège mángguǒ shú le ma?",
+      "english": "Is this mango ripe?"
+    }
+  },
+  {
+    "id": "stall",
+    "chinese": "摊位",
+    "pinyin": "tānwèi",
+    "english": "market stall",
+    "type": "noun",
+    "hsk": 5,
+    "image": "market-stall.webp",
+    "example": {
+      "chinese": "那个摊位的蔬菜最新鲜。",
+      "pinyin": "Nàge tānwèi de shūcài zuì xīnxiān.",
+      "english": "That stall has the freshest vegetables."
+    }
+  },
+  {
+    "id": "vendor",
+    "chinese": "摊主",
+    "pinyin": "tānzhǔ",
+    "english": "vendor / stallholder",
+    "type": "noun",
+    "hsk": 6,
+    "image": "vendor.webp",
+    "example": {
+      "chinese": "摊主说今天的鱼刚刚到货。",
+      "pinyin": "Tānzhǔ shuō jīntiān de yú gānggāng dào huò.",
+      "english": "The vendor says today's fish just arrived."
+    }
+  },
+  {
+    "id": "haggle",
+    "chinese": "讲价",
+    "pinyin": "jiǎng jià",
+    "english": "to haggle / to bargain",
+    "type": "verb",
+    "hsk": 5,
+    "image": "haggling.webp",
+    "example": {
+      "chinese": "在菜市场可以讲价吗？",
+      "pinyin": "Zài càishìchǎng kěyǐ jiǎng jià ma?",
+      "english": "Can you haggle at the wet market?"
+    }
+  },
+  {
+    "id": "weigh",
+    "chinese": "称",
+    "pinyin": "chèng",
+    "english": "to weigh",
+    "type": "verb",
+    "hsk": 5,
+    "image": "weighing-scale.webp",
+    "example": {
+      "chinese": "帮我称一下，看看多重。",
+      "pinyin": "Bāng wǒ chèng yīxià, kànkan duō zhòng.",
+      "english": "Weigh it for me to see how heavy it is."
+    }
+  },
+  {
+    "id": "pork-belly",
+    "chinese": "五花肉",
+    "pinyin": "wǔhuāròu",
+    "english": "pork belly",
+    "type": "noun",
+    "hsk": 6,
+    "image": "pork-belly.webp",
+    "example": {
+      "chinese": "五花肉要肥瘦相间的才好。",
+      "pinyin": "Wǔhuāròu yào féi shòu xiāngjian de cái hǎo.",
+      "english": "Good pork belly should have alternating fat and lean layers."
+    }
+  },
+  {
+    "id": "ribs",
+    "chinese": "排骨",
+    "pinyin": "páigǔ",
+    "english": "pork ribs",
+    "type": "noun",
+    "hsk": 5,
+    "image": "ribs.webp",
+    "example": {
+      "chinese": "排骨汤很营养。",
+      "pinyin": "Páigǔ tāng hěn yíngyǎng.",
+      "english": "Rib soup is very nutritious."
+    }
+  },
+  {
+    "id": "minced-meat",
+    "chinese": "肉末",
+    "pinyin": "ròumò",
+    "english": "minced meat",
+    "type": "noun",
+    "hsk": 6,
+    "image": "minced-meat.webp",
+    "example": {
+      "chinese": "来两百克猪肉末。",
+      "pinyin": "Lái liǎngbǎi kè zhūròu mò.",
+      "english": "Give me 200 grams of minced pork."
+    }
+  },
+  {
+    "id": "squid",
+    "chinese": "鱿鱼",
+    "pinyin": "yóuyú",
+    "english": "squid",
+    "type": "noun",
+    "hsk": 6,
+    "image": "squid.webp",
+    "example": {
+      "chinese": "这个鱿鱼今天捕的吗？",
+      "pinyin": "Zhège yóuyú jīntiān bǔ de ma?",
+      "english": "Was this squid caught today?"
+    }
+  },
+  {
+    "id": "clams",
+    "chinese": "蛤蜊",
+    "pinyin": "gélí",
+    "english": "clams",
+    "type": "noun",
+    "hsk": 6,
+    "image": "clams.webp",
+    "example": {
+      "chinese": "蛤蜊炒辣椒很下饭。",
+      "pinyin": "Gélí chǎo làjiāo hěn xiàfàn.",
+      "english": "Clams stir-fried with chilli goes great with rice."
+    }
+  },
+  {
+    "id": "dragon-fruit",
+    "chinese": "火龙果",
+    "pinyin": "huǒlóngguǒ",
+    "english": "dragon fruit",
+    "type": "noun",
+    "hsk": 6,
+    "image": "dragon-fruit.webp",
+    "example": {
+      "chinese": "火龙果有红心和白心两种。",
+      "pinyin": "Huǒlóngguǒ yǒu hóng xīn hé bái xīn liǎng zhǒng.",
+      "english": "Dragon fruit comes in two types — red flesh and white flesh."
+    }
+  },
+  {
+    "id": "lychee",
+    "chinese": "荔枝",
+    "pinyin": "lìzhī",
+    "english": "lychee",
+    "type": "noun",
+    "hsk": 6,
+    "image": "lychee.webp",
+    "example": {
+      "chinese": "荔枝季节很短，要快买。",
+      "pinyin": "Lìzhī jìjié hěn duǎn, yào kuài mǎi.",
+      "english": "Lychee season is short — buy them quickly."
+    }
+  },
+  {
+    "id": "lotus-root",
+    "chinese": "莲藕",
+    "pinyin": "lián'ǒu",
+    "english": "lotus root",
+    "type": "noun",
+    "hsk": 6,
+    "image": "lotus-root.webp",
+    "example": {
+      "chinese": "莲藕排骨汤很好喝。",
+      "pinyin": "Lián'ǒu páigǔ tāng hěn hǎo hē.",
+      "english": "Lotus root and pork rib soup is delicious."
+    }
+  },
+  {
+    "id": "bitter-melon",
+    "chinese": "苦瓜",
+    "pinyin": "kǔguā",
+    "english": "bitter melon",
+    "type": "noun",
+    "hsk": 6,
+    "image": "bitter-melon.webp",
+    "example": {
+      "chinese": "苦瓜虽然苦，但对身体好。",
+      "pinyin": "Kǔguā suīrán kǔ, dàn duì shēntǐ hǎo.",
+      "english": "Bitter melon is bitter, but it's good for you."
+    }
+  },
+  {
+    "id": "scale",
+    "chinese": "秤",
+    "pinyin": "chèng",
+    "english": "weighing scale",
+    "type": "noun",
+    "hsk": 5,
+    "image": "market-scale.webp",
+    "example": {
+      "chinese": "把苹果放上秤。",
+      "pinyin": "Bǎ píngguǒ fàng shàng chèng.",
+      "english": "Put the apples on the scale."
+    }
+  },
+  {
+    "id": "gut-clean-fish",
+    "chinese": "杀鱼",
+    "pinyin": "shā yú",
+    "english": "to clean / gut a fish",
+    "type": "verb",
+    "hsk": 6,
+    "image": "cleaning-fish.webp",
+    "example": {
+      "chinese": "能帮我杀鱼吗？",
+      "pinyin": "Néng bāng wǒ shā yú ma?",
+      "english": "Could you gut and clean the fish for me?"
+    }
+  }
+]
