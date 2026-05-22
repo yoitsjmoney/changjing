@@ -169,7 +169,7 @@ export default function Home() {
   async function suggestChinese(label) {
     if (!label.trim()) return
     try {
-      const out = await enrichUserInput(label.trim())
+      const out = await enrichUserInput(label.trim(), settings)
       setDraft((d) => ({
         ...d,
         chinese: d.chinese || out.chinese || '',

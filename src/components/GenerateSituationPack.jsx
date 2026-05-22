@@ -42,6 +42,7 @@ export default function GenerateSituationPack({ open, onClose, folders = [] }) {
         hskLevel: settings.hskLevel,
         wordCount: 12,
         phraseCount: 8,
+        settings,
       })
       setPack(result)
     } catch (e) {

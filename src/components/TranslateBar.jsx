@@ -3,6 +3,7 @@ import SpeakButton from './SpeakButton.jsx'
 import SituationPicker from './SituationPicker.jsx'
 import TagPicker from './TagPicker.jsx'
 import { useDB } from '../hooks/useDB.js'
+import { useSettings } from '../hooks/useSettings.js'
 import { enrichUserInput } from '../lib/gemini.js'
 import { saveWordWithProgress } from '../lib/userContent.js'
 
@@ -12,6 +13,7 @@ function emptyResult() {
 
 export default function TranslateBar({ open, onClose, prefill = '', onOpenPhoto }) {
   const db = useDB()
+  const { settings } = useSettings()
   const [input, setInput] = useState(prefill)
   const [loading, setLoading] = useState(false)
   const [result, setResult] = useState(emptyResult())
@@ -34,7 +36,7 @@ export default function TranslateBar({ open, onClose, prefill = '', onOpenPhoto 
     setLoading(true)
     setToast('')
     try {
-      const data = await enrichUserInput(input.trim())
+      const data = await enrichUserInput(input.trim(), settings)
       setResult(data)
       setType(data.detectedType || 'word')
       setTags(Array.isArray(data.suggestedTags) ? data.suggestedTags : [])

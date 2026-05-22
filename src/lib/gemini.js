@@ -9,6 +9,18 @@ function getModelId() {
   return id || 'gemini-2.5-flash'
 }
 
+const MISSING_KEY_MESSAGE =
+  'No Gemini API key. Open Settings and paste your key from Google AI Studio, or add VITE_GEMINI_API_KEY to .env for local dev.'
+
+/** Build-time env (Netlify/local) or per-device key saved in Settings. */
+export function resolveGeminiApiKey(settings = {}) {
+  const fromEnv = import.meta.env.VITE_GEMINI_API_KEY?.trim()
+  if (fromEnv) return fromEnv
+  const fromSettings = settings.geminiApiKey?.trim()
+  if (fromSettings) return fromSettings
+  return ''
+}
+
 function formatApiError(err) {
   const raw = err?.message ?? String(err)
   if (
@@ -151,9 +163,9 @@ export async function sendGeminiMessage({
   history,
   userText,
 }) {
-  const apiKey = import.meta.env.VITE_GEMINI_API_KEY
+  const apiKey = resolveGeminiApiKey(settings)
   if (!apiKey) {
-    throw new Error('Missing VITE_GEMINI_API_KEY. Add it to your .env file.')
+    throw new Error(MISSING_KEY_MESSAGE)
   }
 
   const genAI = new GoogleGenerativeAI(apiKey)
@@ -217,10 +229,11 @@ export async function generateSituationPack({
   hskLevel = null,
   wordCount = 12,
   phraseCount = 8,
+  settings = {},
 }) {
-  const apiKey = import.meta.env.VITE_GEMINI_API_KEY
+  const apiKey = resolveGeminiApiKey(settings)
   if (!apiKey) {
-    throw new Error('Missing VITE_GEMINI_API_KEY. Add it to your .env file.')
+    throw new Error(MISSING_KEY_MESSAGE)
   }
 
   const trimmed = (topic || '').trim()
@@ -327,10 +340,10 @@ Return only JSON.`
   }
 }
 
-export async function enrichUserInput(userText) {
-  const apiKey = import.meta.env.VITE_GEMINI_API_KEY
+export async function enrichUserInput(userText, settings = {}) {
+  const apiKey = resolveGeminiApiKey(settings)
   if (!apiKey) {
-    throw new Error('Missing VITE_GEMINI_API_KEY. Add it to your .env file.')
+    throw new Error(MISSING_KEY_MESSAGE)
   }
   const prompt = `The user has entered the following text: "${userText}"
 

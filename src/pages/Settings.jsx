@@ -1,4 +1,4 @@
-import { useRef } from 'react'
+import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import BottomNav from '../components/BottomNav.jsx'
 import { useDB } from '../hooks/useDB.js'
@@ -30,6 +30,9 @@ export default function Settings() {
   const { settings, updateSettings, resetSettings } = useSettings()
   const db = useDB()
   const fileInputRef = useRef(null)
+  const [apiKeyDraft, setApiKeyDraft] = useState('')
+  const hasSavedKey = Boolean(settings.geminiApiKey?.trim())
+  const hasBuildKey = Boolean(import.meta.env.VITE_GEMINI_API_KEY?.trim())
 
   const handleExport = () => {
     exportData(db)
@@ -101,6 +104,67 @@ export default function Settings() {
                 </button>
               )
             })}
+          </div>
+        </section>
+
+        <section className="card p-4">
+          <h2 className="text-sm font-semibold text-ink">Gemini API key</h2>
+          <p className="mt-1 text-xs text-ink-muted">
+            Powers chat, translate, photo labels, and AI packs. Get a free key at{' '}
+            <a
+              href="https://aistudio.google.com/apikey"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-coral underline"
+            >
+              Google AI Studio
+            </a>
+            . Stored only on this device.
+          </p>
+          {hasBuildKey && (
+            <p className="mt-2 text-xs text-ink-muted">
+              A key is also set for this build (e.g. from Netlify or .env). Your saved key below is used if the build has none.
+            </p>
+          )}
+          {hasSavedKey && !apiKeyDraft && (
+            <p className="mt-2 text-xs font-medium text-ink">Key saved on this device.</p>
+          )}
+          <label className="mt-3 block text-xs font-medium text-subtle" htmlFor="gemini-api-key">
+            API key
+          </label>
+          <input
+            id="gemini-api-key"
+            type="password"
+            autoComplete="off"
+            placeholder={hasSavedKey ? 'Paste a new key to replace' : 'AIza…'}
+            value={apiKeyDraft}
+            onChange={(e) => setApiKeyDraft(e.target.value)}
+            className="mt-1 w-full rounded-lg border border-border px-3 py-2 text-sm"
+          />
+          <div className="mt-2 flex flex-wrap gap-2">
+            <button
+              type="button"
+              className="btn-primary"
+              disabled={!apiKeyDraft.trim()}
+              onClick={() => {
+                updateSettings({ geminiApiKey: apiKeyDraft.trim() })
+                setApiKeyDraft('')
+              }}
+            >
+              Save key
+            </button>
+            {hasSavedKey && (
+              <button
+                type="button"
+                className="btn-secondary"
+                onClick={() => {
+                  updateSettings({ geminiApiKey: '' })
+                  setApiKeyDraft('')
+                }}
+              >
+                Remove saved key
+              </button>
+            )}
           </div>
         </section>
 

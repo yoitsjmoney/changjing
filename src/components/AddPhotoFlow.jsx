@@ -3,12 +3,14 @@ import SpeakButton from './SpeakButton.jsx'
 import SituationPicker from './SituationPicker.jsx'
 import TagPicker from './TagPicker.jsx'
 import { useDB } from '../hooks/useDB.js'
+import { useSettings } from '../hooks/useSettings.js'
 import { enrichUserInput } from '../lib/gemini.js'
 import { processImageFile } from '../lib/photoBlob.js'
 import { saveWordWithProgress } from '../lib/userContent.js'
 
 export default function AddPhotoFlow({ open, onClose, defaultSituationId }) {
   const db = useDB()
+  const { settings } = useSettings()
   const cameraInputRef = useRef(null)
   const libraryInputRef = useRef(null)
   const [step, setStep] = useState('pick')
@@ -78,7 +80,7 @@ export default function AddPhotoFlow({ open, onClose, defaultSituationId }) {
     setLoading(true)
     setToast('')
     try {
-      const data = await enrichUserInput(label.trim())
+      const data = await enrichUserInput(label.trim(), settings)
       setResult(data)
       setType(data.detectedType || 'word')
       setTags(Array.isArray(data.suggestedTags) ? data.suggestedTags : [])
